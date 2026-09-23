@@ -1,0 +1,43 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+config.local.*
+
+# Training assets and generated outputs (keep source manifests in Git)
+data/raw/
+data/processed/
+data/private/
+checkpoints/
+weights/
+runs/
+outputs/
+logs/
+.cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# OS and editor files
+.DS_Store
+*.swp

@@ -1,0 +1,54 @@
+{
+  "status": "completed_downloaded_and_verified",
+  "date_local": "2026-10-22",
+  "remote_root": "/home/sandb/argus-qwen/experiments/qwen8b-vision-v4",
+  "driver_sha256": "9afd86ce5edf3523c4843540b9ad8eb1f7d44a86e0d50f2c32bb9d0bea93ac81",
+  "orchestrator_sha256": "f15dfd043dbe0390c40b1c5668d099e52bf57a98fb8c0e036bf5bcddcdd753c6",
+  "tiny_qwen_video_warm_start_gradient_reload_test_passed": true,
+  "verification": "data/evaluations/qwen8b-vision-v4-pair-001-verification.json",
+  "transfer": {
+    "archive_sha256": "aa59011d782c3f3d6cb19d4b488f1a10dd2cdbede794d1c214e156f086b460de",
+    "archive_bytes": 997535401,
+    "snapshot_manifest_sha256": "a041fae88909fd45988660e7a204ff7b3d7a11cfa5007da0f7855fc4a4b2dd0a",
+    "both_fresh_gpu_replays_passed": true
+  },
+  "arms": {
+    "language": {
+      "selected_epoch": 2,
+      "validation_correct": 27,
+      "validation_total": 57,
+      "validation_macro_f1": 0.5503045492519177,
+      "training_correct": 127,
+      "training_total": 137,
+      "optimizer_updates": 54,
+      "fresh_gpu_replay_exact_logits": true,
+      "selected_adapter_sha256": "1b631b9c416e7ada3b58434bef378bde29e726f4c3d1b19dadfa0c83d5eae575",
+      "elapsed_seconds": 493.082909,
+      "peak_reserved_gib": 13.115234375
+    },
+    "vision": {
+      "selected_epoch": 2,
+      "validation_correct": 28,
+      "validation_total": 57,
+      "validation_macro_f1": 0.5738735728209412,
+      "training_correct": 127,
+      "training_total": 137,
+      "optimizer_updates": 54,
+      "fresh_gpu_replay_exact_logits": true,
+      "selected_adapter_sha256": "dd1b4628f1a35ef558d53d06680ad396b50b7591dcd204506cf97290b24479c2",
+      "elapsed_seconds": 550.109382,
+      "peak_reserved_gib": 13.140625
+    }
+  },
+  "vision_gate": {
+    "passed": true,
+    "checks": {
+      "beats_incumbent_correct": true,
+      "beats_control_correct": true,
+      "beats_incumbent_macro_f1": true,
+      "beats_control_macro_f1": true,
+      "all_nine_classes_correct": true
+    }
+  },
+  "reserved_test_accessed": false
+}

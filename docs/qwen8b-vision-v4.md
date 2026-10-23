@@ -1,0 +1,15 @@
+# Qwen8B v4: paired visual-attention continuation
+
+Started October 22, 2026 after locally verifying v3. The hypothesis is that adapting visual attention can improve transfer beyond language-only optimization. V3 fits 118/137 training clips but only 24/57 validation clips, with finger backs at 17/22 training and 0/8 validation. A language-only continuation control separates additional training budget from the added visual adapters.
+
+Both arms start from exactly the verified v3 epoch-6 language weights (`899db2fa5ce521118f6f6e481e8a14cf8f6a75d28b6a65a708e29ee942fc0ac4`). Vision adds rank-8 LoRA to each visual block's attention `qkv` and `proj`; new B matrices are zero, preserving the initial function. Language adapters remain trainable in both arms; all pretrained parameters remain frozen. Full baseline validation logits must exactly reproduce v3 before either arm trains.
+
+Each arm receives three epochs / 54 AdamW updates, learning rate 1e-5, weight decay 0.01, accumulation eight, clipping 1.0, rank 8, alpha 16 and dropout 0.05. Both use seed 17 and identical clip order. Extra visual adapters consume extra dropout randomness, so this is one paired seed rather than a variance estimate. The 137/57 inputs, exact timestamps, pixels, prompt, nine-choice loss and inference are unchanged. The existing all-194 CPU proof binds each actual input hash.
+
+Each arm selects highest macro F1, then correct count, then lowest conditional choice CE, with the incumbent as epoch zero. The vision candidate must beat both the incumbent and language control in correct count and macro F1, and recognize at least one example in every validation class. This remains development tuning; PAHO is unopened.
+
+An actual tiny Qwen video test verifies function-preserving warm start, frozen base parameters, finite/nonzero gradients in the intended language/vision groups and adapter save/reload. Each real arm runs a disposable GPU smoke on the longest approved training prefix, then starts training in a fresh process. Both selected checkpoints receive another fresh-process replay before packaging. All runs use the existing pinned offline Hopper environment and gradient checkpointing.
+
+Frozen code: `scripts/refine_qwen8b_vision.py` (SHA-256 `9afd86ce5edf3523c4843540b9ad8eb1f7d44a86e0d50f2c32bb9d0bea93ac81`). Orchestrator: `scripts/hopper/run_qwen8b_vision_pair.py`. Plans and execution metadata: `data/experiments/qwen8b-vision-v4/`. Remote root: `~/argus-qwen/experiments/qwen8b-vision-v4/`. The serial pipeline runs under nohup and writes its progress log outside the eventual stable snapshot.
+
+Completed, downloaded and verified on October 22. Both arms select continuation epoch 2: language control **27/57, macro F1 0.55030**; visual candidate **28/57, macro F1 0.57387**. Both score 127/137 training. The visual candidate passes the minimum development gate, with finger backs still only 1/8. Both fresh GPU replays reproduce all saved logits exactly. See [the verified run review](qwen8b-vision-v4-pair-001-review.md) and `data/evaluations/qwen8b-vision-v4-pair-001-verification.json`.

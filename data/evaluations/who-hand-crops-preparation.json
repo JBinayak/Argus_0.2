@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "experiment": "who_hand_crops_v1",
+  "prepared_client_date": "2026-10-08",
+  "status": "local_cpu_preparation_verified_gpu_run_pending",
+  "training_approved": false,
+  "review_type": "assistant inspection of all sampled full-frame/cropped views; human crop review not claimed",
+  "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+  "plan_sha256": "ee27eb86fad275ced2f95b7c01f9bbbfdb1082fd36535dcbb0726a568fe35f99",
+  "crop_plan_sha256": "bae8a261ffee2e0742fcdc43311cb05b9df146511506a640874d62c22478a8ab",
+  "source_files_sha256": {
+    "qwen_who_crop_experiment.py": "3776be94eed757c393801f1656bfcfece3b051c8a8912a993e1e3233dc0de606",
+    "who_crop_inputs.py": "de45f900a4b122828bf860eb1dbac9cedd357a1db8d08413a61a6a9e40df3fd4",
+    "qwen_who_sampling_experiment.py": "44b39f7bd69e407fd4623a52c8924fc7c5cdd8ca4bbbac92ac08c7a39a227d7d",
+    "qwen_who_technique_excerpts.py": "37fb1ae03e4283b2d2701b913a09392cd7ac05e6654cebb4234c06cec077b4a0",
+    "qwen_who_resolution_experiment.py": "1bf363b92e63a2fff8104b5860c5e5d3da5b2909dd45214a0a3b2f2a58983759",
+    "qwen_label_who_pilot.py": "4c4bc437beeda07dcc13079b2406a4666c032093540d451acb0524ea84937d08",
+    "qwen_video_smoke_test.py": "45f24cb2c53ca5008b1ed16da41f6d49546797718e67d82af475046d9ffc62f8"
+  },
+  "analysis_files_sha256": {
+    "compare_who_crops.py": "d5f32c1b4735b98c51c1e038dff8e92e1152b3e4b8c1ee25d7035ca9ad279505",
+    "compare_who_sampling.py": "e41bb075eadcdfc4a5d79fb85f25e9691bdd11228a14e938aa66100b9e2b4d88",
+    "evaluate_who_technique_excerpts.py": "2df038f1090d662319d98954a245f6bccad91c52f58ccee24a19e64842423eae"
+  },
+  "decoder_provenance": {
+    "python_version": "3.13.0",
+    "platform": "Darwin",
+    "machine": "arm64",
+    "av_version": "18.1.0",
+    "pillow_version": "12.3.0",
+    "av_library_versions": {
+      "libavutil": [
+        60,
+        26,
+        102
+      ],
+      "libavcodec": [
+        62,
+        28,
+        102
+      ],
+      "libavformat": [
+        62,
+        12,
+        102
+      ],
+      "libavdevice": [
+        62,
+        3,
+        102
+      ],
+      "libavfilter": [
+        11,
+        14,
+        102
+      ],
+      "libswscale": [
+        9,
+        5,
+        102
+      ],
+      "libswresample": [
+        6,
+        3,
+        102
+      ]
+    },
+    "video_codec": "h264",
+    "native_frame_size": [
+      1920,
+      1080
+    ]
+  },
+  "geometry": [
+    {
+      "id": "E01",
+      "operation": "roi_fit_black_pad",
+      "roi_xyxy": [
+        420,
+        100,
+        1840,
+        1080
+      ],
+      "resize_size": [
+        464,
+        320
+      ],
+      "padding_ltrb": [
+        56,
+        0,
+        56,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.1020408163265305
+    },
+    {
+      "id": "E02",
+      "operation": "full_frame_resize",
+      "roi_xyxy": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "resize_size": [
+        576,
+        320
+      ],
+      "padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.0
+    },
+    {
+      "id": "E03",
+      "operation": "roi_fit_black_pad",
+      "roi_xyxy": [
+        820,
+        100,
+        1920,
+        1050
+      ],
+      "resize_size": [
+        371,
+        320
+      ],
+      "padding_ltrb": [
+        102,
+        0,
+        103,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.1368421052631579
+    },
+    {
+      "id": "E04",
+      "operation": "roi_fit_black_pad",
+      "roi_xyxy": [
+        320,
+        250,
+        1680,
+        1080
+      ],
+      "resize_size": [
+        524,
+        320
+      ],
+      "padding_ltrb": [
+        26,
+        0,
+        26,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.3012048192771086
+    },
+    {
+      "id": "E05",
+      "operation": "roi_fit_black_pad",
+      "roi_xyxy": [
+        380,
+        0,
+        1760,
+        1080
+      ],
+      "resize_size": [
+        409,
+        320
+      ],
+      "padding_ltrb": [
+        83,
+        0,
+        84,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.0
+    },
+    {
+      "id": "E06",
+      "operation": "full_frame_resize",
+      "roi_xyxy": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "resize_size": [
+        576,
+        320
+      ],
+      "padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.0
+    },
+    {
+      "id": "E07",
+      "operation": "roi_fit_black_pad",
+      "roi_xyxy": [
+        480,
+        0,
+        1640,
+        820
+      ],
+      "resize_size": [
+        453,
+        320
+      ],
+      "padding_ltrb": [
+        61,
+        0,
+        62,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.3170731707317074
+    },
+    {
+      "id": "E08",
+      "operation": "full_frame_resize",
+      "roi_xyxy": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "resize_size": [
+        576,
+        320
+      ],
+      "padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.0
+    },
+    {
+      "id": "E09",
+      "operation": "roi_fit_black_pad",
+      "roi_xyxy": [
+        400,
+        0,
+        1920,
+        1080
+      ],
+      "resize_size": [
+        450,
+        320
+      ],
+      "padding_ltrb": [
+        63,
+        0,
+        63,
+        0
+      ],
+      "vertical_scale_relative_to_control": 1.0
+    }
+  ],
+  "checks": {
+    "native_25fps_decoding_and_metadata_verified": true,
+    "two_conditions_48_samples_each": true,
+    "full_frame_inputs_match_prior_local_baseline": true,
+    "same_native_frame_pixels_in_both_conditions": true,
+    "pass_through_control_pixels_identical": true,
+    "ninety_six_input_png_roundtrips_verified": true,
+    "native_probe_png_verified": true,
+    "all_crop_contact_sheets_inspected": true,
+    "no_additional_visible_digit_removal_observed_on_sampled_frames": true,
+    "processor_and_cuda_preflight_completed": false
+  },
+  "input_preview": {
+    "directory": "videos/review/who-hand-crops-v1",
+    "sheets_sha256": {
+      "E01.jpg": "804ade0bae4e292b136bf6bc9a015e301917feaa52c125db67a0c21be859e08a",
+      "E02.jpg": "8e681712df99c8d07cb1feb4c63515e1d05802c32b44e64834adea865fb1ffcd",
+      "E03.jpg": "809f0c01af870c5a2f1fec2eb9ca0b5dcd024dbe058bac6bc0bd4b48cd10b34f",
+      "E04.jpg": "96dd938175b5e325c510bf0f68871fde141c19d2756ca8bf89c39ae0e0dbfd3d",
+      "E05.jpg": "6b801d1f8da88ec86ef15292d50fbabd27249d5be35a59d9d5e32dc06d31adee",
+      "E06.jpg": "5c59f737979658a68603aa13ba2d09878b023e68e0bdbe9c6e94dff7e7dffd80",
+      "E07.jpg": "0ed4c084455489ed8a539603a34c37845a701eb749be566954fc5f503de8a43c",
+      "E08.jpg": "a46578b57165fbe7074834a6c02320eb4f7feacb75339d9ed039a47c8c93c939",
+      "E09.jpg": "5725cb66eb725275a921c481b17faba07a829553140b77b0542f8dc8f2f00958"
+    }
+  },
+  "limitations": [
+    "Manual regions on a known development clip; not an automatic crop detector or blind annotation.",
+    "Source-edge truncation and motion blur persist; crops do not restore hidden detail.",
+    "Cropping changes background, padding and relative scale together. E05/E09 retain full native height and gain no vertical scale.",
+    "Mac/Hopper RGB equivalence is not assumed; the new run captures lossless source-input PNGs and decoder/resizer provenance."
+  ]
+}

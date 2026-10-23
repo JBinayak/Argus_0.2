@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "id": "metc",
+      "record": "5808789",
+      "archive": "Interface_number_3.zip",
+      "bytes": 461137453,
+      "md5": "0932ff5e68d527a43a1bb925d3cf56ed",
+      "license": "cc-by-4.0",
+      "split": "train_development"
+    },
+    {
+      "id": "pskus",
+      "record": "4537209",
+      "archive": "DataSet4.zip",
+      "bytes": 112424959,
+      "md5": "e6fd9a7890ba0ab59d47eab64ee0f151",
+      "license": "cc-by-sa-4.0",
+      "split": "validation_development"
+    }
+  ],
+  "collection_roles_locked": true,
+  "participant_identity_available": false,
+  "policy": "Entire METC collection training-only, entire PSKUS collection development-validation-only; future archives inherit these roles. No participant-disjoint claim.",
+  "existing_roles": {
+    "who": "train_development",
+    "jhu": "train_development",
+    "safe_hands": "validation_development",
+    "paho": "test_reserved"
+  },
+  "source_code_0": "Unmapped; includes other/incorrect movements, not an Argus negative class.",
+  "source_code_7": "Unmapped; faucet closure is outside the nine-class probe.",
+  "training_approved": false,
+  "reserved_test_accessed": false
+}

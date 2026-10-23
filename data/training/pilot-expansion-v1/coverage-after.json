@@ -1,0 +1,96 @@
+{
+  "base_dataset": "pilot-text-clean-v1",
+  "expansion_dataset": "pilot-expansion-v1",
+  "classes": [
+    {
+      "action": "dry_hands",
+      "train_development": 1,
+      "validation_development": 0,
+      "added_train": 0,
+      "added_validation": 0,
+      "combined_train": 1,
+      "combined_validation": 0
+    },
+    {
+      "action": "insufficient_visibility",
+      "train_development": 4,
+      "validation_development": 0,
+      "added_train": 0,
+      "added_validation": 0,
+      "combined_train": 4,
+      "combined_validation": 0
+    },
+    {
+      "action": "rub_dorsum",
+      "train_development": 4,
+      "validation_development": 0,
+      "added_train": 9,
+      "added_validation": 4,
+      "combined_train": 13,
+      "combined_validation": 4
+    },
+    {
+      "action": "rub_finger_backs",
+      "train_development": 4,
+      "validation_development": 0,
+      "added_train": 5,
+      "added_validation": 4,
+      "combined_train": 9,
+      "combined_validation": 4
+    },
+    {
+      "action": "rub_fingertips",
+      "train_development": 4,
+      "validation_development": 0,
+      "added_train": 5,
+      "added_validation": 0,
+      "combined_train": 9,
+      "combined_validation": 0
+    },
+    {
+      "action": "rub_interlaced_palms",
+      "train_development": 1,
+      "validation_development": 1,
+      "added_train": 1,
+      "added_validation": 0,
+      "combined_train": 2,
+      "combined_validation": 1
+    },
+    {
+      "action": "rub_palms",
+      "train_development": 2,
+      "validation_development": 1,
+      "added_train": 7,
+      "added_validation": 4,
+      "combined_train": 9,
+      "combined_validation": 5
+    },
+    {
+      "action": "rub_thumb",
+      "train_development": 4,
+      "validation_development": 1,
+      "added_train": 8,
+      "added_validation": 4,
+      "combined_train": 12,
+      "combined_validation": 5
+    },
+    {
+      "action": "water_contact",
+      "train_development": 3,
+      "validation_development": 0,
+      "added_train": 0,
+      "added_validation": 0,
+      "combined_train": 3,
+      "combined_validation": 0
+    }
+  ],
+  "totals": {
+    "base_train": 27,
+    "base_validation": 3,
+    "added_train": 35,
+    "added_validation": 16,
+    "combined_train": 62,
+    "combined_validation": 19
+  },
+  "reserved_test_accessed": false
+}

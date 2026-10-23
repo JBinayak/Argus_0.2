@@ -1,0 +1,51 @@
+{
+  "dataset_id": "pilot-text-clean-v1",
+  "manifest_sha256": "be5afa4f7c3c801eed5025e5f5b25b45e11bcc4e3dcde82ee7d1c65cca06d28b",
+  "verification": "passed",
+  "source_hashes": "all originals and trims match",
+  "split_integrity": "one fixed split per complete performance; all targets and split exports match reviewed references",
+  "decoded_frames": 2570,
+  "lossless_rgb": "every output frame matches the masked source RGB digest recorded during encoding",
+  "mask_pixels": "all masked pixels in every decoded frame are exactly black",
+  "timing": "all selected source indices consecutive, inside approved interiors; all output timestamps exactly native cadence",
+  "splits": {
+    "test_reserved": {
+      "clips": 7,
+      "seconds": 14.4,
+      "frames": 432,
+      "class_counts": {
+        "rub_dorsum": 2,
+        "rub_fingertips": 2,
+        "rub_thumb": 1,
+        "water_contact": 2
+      }
+    },
+    "train_development": {
+      "clips": 27,
+      "seconds": 73.8909,
+      "frames": 2001,
+      "class_counts": {
+        "dry_hands": 1,
+        "insufficient_visibility": 4,
+        "rub_dorsum": 4,
+        "rub_finger_backs": 4,
+        "rub_fingertips": 4,
+        "rub_interlaced_palms": 1,
+        "rub_palms": 2,
+        "rub_thumb": 4,
+        "water_contact": 3
+      }
+    },
+    "validation_development": {
+      "clips": 3,
+      "seconds": 5.714042,
+      "frames": 137,
+      "class_counts": {
+        "rub_interlaced_palms": 1,
+        "rub_palms": 1,
+        "rub_thumb": 1
+      }
+    }
+  },
+  "verified_utc": "2026-10-09T20:30:18.094829+00:00"
+}

@@ -1,0 +1,1159 @@
+{
+  "dataset_id": "qwen8b-train-additions-v3",
+  "selection": "Twelve fresh recording clocks, fixed sha256(argus-train-v3|group) ranking, three named actions per recording; longest central consensus interiors with 0.5 second margins.",
+  "parent_manifest_sha256": "401e08246faa6078afd5694f3e1d591bf9a03f73a07981e0991865bc0cdb9eb6",
+  "eligible_recordings": 16,
+  "selected": [
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 836,
+      "end_frame": 868,
+      "consensus_run": [
+        774,
+        930
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-001",
+      "source_id": "metc-2021-07-01_12-14-39-30-1",
+      "performance_group": "metc-2021-07-01_12-14-39",
+      "source_media_sha256": "6a6013957251610dac5790943a956cc0d820cdbcc922f3ec04b11623c09290d4",
+      "media_member": "Interface_number_1/Videos/2021-07-01_12-14-39-30-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-14-39-30-1.json",
+          "sha256": "0e93b199b85db9476ec2357ede327d0952d2a26a600e5720193bd80cbf8fb023"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1554,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 1180,
+      "end_frame": 1212,
+      "consensus_run": [
+        1080,
+        1313
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-002",
+      "source_id": "metc-2021-07-01_12-14-39-30-1",
+      "performance_group": "metc-2021-07-01_12-14-39",
+      "source_media_sha256": "6a6013957251610dac5790943a956cc0d820cdbcc922f3ec04b11623c09290d4",
+      "media_member": "Interface_number_1/Videos/2021-07-01_12-14-39-30-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-14-39-30-1.json",
+          "sha256": "0e93b199b85db9476ec2357ede327d0952d2a26a600e5720193bd80cbf8fb023"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1554,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 681,
+      "end_frame": 713,
+      "consensus_run": [
+        620,
+        774
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-003",
+      "source_id": "metc-2021-07-01_12-14-39-30-1",
+      "performance_group": "metc-2021-07-01_12-14-39",
+      "source_media_sha256": "6a6013957251610dac5790943a956cc0d820cdbcc922f3ec04b11623c09290d4",
+      "media_member": "Interface_number_1/Videos/2021-07-01_12-14-39-30-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-14-39-30-1.json",
+          "sha256": "0e93b199b85db9476ec2357ede327d0952d2a26a600e5720193bd80cbf8fb023"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1554,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 667,
+      "end_frame": 699,
+      "consensus_run": [
+        602,
+        764
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-004",
+      "source_id": "metc-2021-06-30_13-46-48-13-1",
+      "performance_group": "metc-2021-06-30_13-46-48",
+      "source_media_sha256": "cf2a731cf77a9ceef1192730c6dba8030a4c6baa3ae4b93c80607e82cac72f32",
+      "media_member": "Interface_number_1/Videos/2021-06-30_13-46-48-13-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-46-48-13-1.json",
+          "sha256": "a19db0ce9cd94488e6f267c6945a95203eb986a763f6c3d2b29022138972e46a"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 2697,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 1102,
+      "end_frame": 1134,
+      "consensus_run": [
+        906,
+        1331
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-005",
+      "source_id": "metc-2021-06-30_13-46-48-13-1",
+      "performance_group": "metc-2021-06-30_13-46-48",
+      "source_media_sha256": "cf2a731cf77a9ceef1192730c6dba8030a4c6baa3ae4b93c80607e82cac72f32",
+      "media_member": "Interface_number_1/Videos/2021-06-30_13-46-48-13-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-46-48-13-1.json",
+          "sha256": "a19db0ce9cd94488e6f267c6945a95203eb986a763f6c3d2b29022138972e46a"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 2697,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 507,
+      "end_frame": 539,
+      "consensus_run": [
+        445,
+        602
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-006",
+      "source_id": "metc-2021-06-30_13-46-48-13-1",
+      "performance_group": "metc-2021-06-30_13-46-48",
+      "source_media_sha256": "cf2a731cf77a9ceef1192730c6dba8030a4c6baa3ae4b93c80607e82cac72f32",
+      "media_member": "Interface_number_1/Videos/2021-06-30_13-46-48-13-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-46-48-13-1.json",
+          "sha256": "a19db0ce9cd94488e6f267c6945a95203eb986a763f6c3d2b29022138972e46a"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 2697,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 643,
+      "end_frame": 675,
+      "consensus_run": [
+        578,
+        740
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-007",
+      "source_id": "metc-2021-07-01_12-30-23-31-1",
+      "performance_group": "metc-2021-07-01_12-30-23",
+      "source_media_sha256": "db97085cdae430ae5e1968da61bdfed659429fa28201c7a0909f9e12ca4ea405",
+      "media_member": "Interface_number_1/Videos/2021-07-01_12-30-23-31-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-30-23-31-1.json",
+          "sha256": "bbe5819360a990984722c93089219a272b81a3169e20991d45f43589282abe14"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1229,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 1014,
+      "end_frame": 1046,
+      "consensus_run": [
+        900,
+        1161
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-008",
+      "source_id": "metc-2021-07-01_12-30-23-31-1",
+      "performance_group": "metc-2021-07-01_12-30-23",
+      "source_media_sha256": "db97085cdae430ae5e1968da61bdfed659429fa28201c7a0909f9e12ca4ea405",
+      "media_member": "Interface_number_1/Videos/2021-07-01_12-30-23-31-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-30-23-31-1.json",
+          "sha256": "bbe5819360a990984722c93089219a272b81a3169e20991d45f43589282abe14"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1229,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 484,
+      "end_frame": 516,
+      "consensus_run": [
+        422,
+        578
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-009",
+      "source_id": "metc-2021-07-01_12-30-23-31-1",
+      "performance_group": "metc-2021-07-01_12-30-23",
+      "source_media_sha256": "db97085cdae430ae5e1968da61bdfed659429fa28201c7a0909f9e12ca4ea405",
+      "media_member": "Interface_number_1/Videos/2021-07-01_12-30-23-31-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-30-23-31-1.json",
+          "sha256": "bbe5819360a990984722c93089219a272b81a3169e20991d45f43589282abe14"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1229,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 809,
+      "end_frame": 841,
+      "consensus_run": [
+        745,
+        905
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-010",
+      "source_id": "metc-2021-07-01_10-00-01-19-1",
+      "performance_group": "metc-2021-07-01_10-00-01",
+      "source_media_sha256": "3856fa6a45b65581ded3b0752d99e8e04086eed961540622020174f72ef873f0",
+      "media_member": "Interface_number_1/Videos/2021-07-01_10-00-01-19-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-00-01-19-1.json",
+          "sha256": "32fcc15474ef7d1614506bb2ec7a9a8397d6fc9ddc8de2a23a11727e52d990a5"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1407,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 1075,
+      "end_frame": 1107,
+      "consensus_run": [
+        1067,
+        1115
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-011",
+      "source_id": "metc-2021-07-01_10-00-01-19-1",
+      "performance_group": "metc-2021-07-01_10-00-01",
+      "source_media_sha256": "3856fa6a45b65581ded3b0752d99e8e04086eed961540622020174f72ef873f0",
+      "media_member": "Interface_number_1/Videos/2021-07-01_10-00-01-19-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-00-01-19-1.json",
+          "sha256": "32fcc15474ef7d1614506bb2ec7a9a8397d6fc9ddc8de2a23a11727e52d990a5"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1407,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 656,
+      "end_frame": 688,
+      "consensus_run": [
+        600,
+        745
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-012",
+      "source_id": "metc-2021-07-01_10-00-01-19-1",
+      "performance_group": "metc-2021-07-01_10-00-01",
+      "source_media_sha256": "3856fa6a45b65581ded3b0752d99e8e04086eed961540622020174f72ef873f0",
+      "media_member": "Interface_number_1/Videos/2021-07-01_10-00-01-19-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-00-01-19-1.json",
+          "sha256": "32fcc15474ef7d1614506bb2ec7a9a8397d6fc9ddc8de2a23a11727e52d990a5"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1407,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 596,
+      "end_frame": 628,
+      "consensus_run": [
+        533,
+        691
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-013",
+      "source_id": "metc-2021-07-01_10-38-12-22-1",
+      "performance_group": "metc-2021-07-01_10-38-12",
+      "source_media_sha256": "c3ba880dc8ca828e4a1859aca50efa662bfab6f6a4c483933d7abc373ae0c4e0",
+      "media_member": "Interface_number_1/Videos/2021-07-01_10-38-12-22-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-38-12-22-1.json",
+          "sha256": "4e8c226c2c0253333684d7a9c0c8a37e591e3751030472fd5b06caebfa0a4b16"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1514,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 971,
+      "end_frame": 1003,
+      "consensus_run": [
+        953,
+        1021
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-014",
+      "source_id": "metc-2021-07-01_10-38-12-22-1",
+      "performance_group": "metc-2021-07-01_10-38-12",
+      "source_media_sha256": "c3ba880dc8ca828e4a1859aca50efa662bfab6f6a4c483933d7abc373ae0c4e0",
+      "media_member": "Interface_number_1/Videos/2021-07-01_10-38-12-22-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-38-12-22-1.json",
+          "sha256": "4e8c226c2c0253333684d7a9c0c8a37e591e3751030472fd5b06caebfa0a4b16"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1514,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 441,
+      "end_frame": 473,
+      "consensus_run": [
+        381,
+        533
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-015",
+      "source_id": "metc-2021-07-01_10-38-12-22-1",
+      "performance_group": "metc-2021-07-01_10-38-12",
+      "source_media_sha256": "c3ba880dc8ca828e4a1859aca50efa662bfab6f6a4c483933d7abc373ae0c4e0",
+      "media_member": "Interface_number_1/Videos/2021-07-01_10-38-12-22-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-38-12-22-1.json",
+          "sha256": "4e8c226c2c0253333684d7a9c0c8a37e591e3751030472fd5b06caebfa0a4b16"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1514,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 758,
+      "end_frame": 790,
+      "consensus_run": [
+        702,
+        847
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-016",
+      "source_id": "metc-2021-07-01_11-13-13-25-1",
+      "performance_group": "metc-2021-07-01_11-13-13",
+      "source_media_sha256": "70655c8c85159dbc9a9b7d49de7837209588da227bd60f4b41f11b6fdee8d38a",
+      "media_member": "Interface_number_1/Videos/2021-07-01_11-13-13-25-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_11-13-13-25-1.json",
+          "sha256": "c938b7b1dd7af330e69f9be89b375cd5324c96b34df135ceb8ef6b8324eeb7bd"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1183,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 1081,
+      "end_frame": 1113,
+      "consensus_run": [
+        1011,
+        1183
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-017",
+      "source_id": "metc-2021-07-01_11-13-13-25-1",
+      "performance_group": "metc-2021-07-01_11-13-13",
+      "source_media_sha256": "70655c8c85159dbc9a9b7d49de7837209588da227bd60f4b41f11b6fdee8d38a",
+      "media_member": "Interface_number_1/Videos/2021-07-01_11-13-13-25-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_11-13-13-25-1.json",
+          "sha256": "c938b7b1dd7af330e69f9be89b375cd5324c96b34df135ceb8ef6b8324eeb7bd"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1183,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 606,
+      "end_frame": 638,
+      "consensus_run": [
+        542,
+        702
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-018",
+      "source_id": "metc-2021-07-01_11-13-13-25-1",
+      "performance_group": "metc-2021-07-01_11-13-13",
+      "source_media_sha256": "70655c8c85159dbc9a9b7d49de7837209588da227bd60f4b41f11b6fdee8d38a",
+      "media_member": "Interface_number_1/Videos/2021-07-01_11-13-13-25-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_11-13-13-25-1.json",
+          "sha256": "c938b7b1dd7af330e69f9be89b375cd5324c96b34df135ceb8ef6b8324eeb7bd"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1183,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 623,
+      "end_frame": 655,
+      "consensus_run": [
+        559,
+        719
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-019",
+      "source_id": "metc-2021-06-30_13-19-00-12-1",
+      "performance_group": "metc-2021-06-30_13-19-00",
+      "source_media_sha256": "a9886faeffa653077b69fad00d8ea30bde33fbaa7f6f4b3664acafed289ec6f2",
+      "media_member": "Interface_number_1/Videos/2021-06-30_13-19-00-12-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-19-00-12-1.json",
+          "sha256": "0eee5f8a3ec43f832eedfeda63d51e0069a4e5b519b52863c86739df605bcf93"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1231,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 994,
+      "end_frame": 1026,
+      "consensus_run": [
+        901,
+        1120
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-020",
+      "source_id": "metc-2021-06-30_13-19-00-12-1",
+      "performance_group": "metc-2021-06-30_13-19-00",
+      "source_media_sha256": "a9886faeffa653077b69fad00d8ea30bde33fbaa7f6f4b3664acafed289ec6f2",
+      "media_member": "Interface_number_1/Videos/2021-06-30_13-19-00-12-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-19-00-12-1.json",
+          "sha256": "0eee5f8a3ec43f832eedfeda63d51e0069a4e5b519b52863c86739df605bcf93"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1231,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 461,
+      "end_frame": 493,
+      "consensus_run": [
+        396,
+        559
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-021",
+      "source_id": "metc-2021-06-30_13-19-00-12-1",
+      "performance_group": "metc-2021-06-30_13-19-00",
+      "source_media_sha256": "a9886faeffa653077b69fad00d8ea30bde33fbaa7f6f4b3664acafed289ec6f2",
+      "media_member": "Interface_number_1/Videos/2021-06-30_13-19-00-12-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-19-00-12-1.json",
+          "sha256": "0eee5f8a3ec43f832eedfeda63d51e0069a4e5b519b52863c86739df605bcf93"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1231,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 605,
+      "end_frame": 637,
+      "consensus_run": [
+        528,
+        715
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-022",
+      "source_id": "metc-2021-08-10_12-02-19-50-1",
+      "performance_group": "metc-2021-08-10_12-02-19",
+      "source_media_sha256": "1becace2cb2ac69c1e1de546fb52d539016dc716ffaef7a750a52f97568eba20",
+      "media_member": "Interface_number_1/Videos/2021-08-10_12-02-19-50-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_12-02-19-50-1.json",
+          "sha256": "9ab2f90fdabf54c7f0ce9124375482cff13401d8f7bd5b632df421482fa7688c"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1276,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 973,
+      "end_frame": 1005,
+      "consensus_run": [
+        907,
+        1071
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-023",
+      "source_id": "metc-2021-08-10_12-02-19-50-1",
+      "performance_group": "metc-2021-08-10_12-02-19",
+      "source_media_sha256": "1becace2cb2ac69c1e1de546fb52d539016dc716ffaef7a750a52f97568eba20",
+      "media_member": "Interface_number_1/Videos/2021-08-10_12-02-19-50-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_12-02-19-50-1.json",
+          "sha256": "9ab2f90fdabf54c7f0ce9124375482cff13401d8f7bd5b632df421482fa7688c"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1276,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 432,
+      "end_frame": 464,
+      "consensus_run": [
+        368,
+        528
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-024",
+      "source_id": "metc-2021-08-10_12-02-19-50-1",
+      "performance_group": "metc-2021-08-10_12-02-19",
+      "source_media_sha256": "1becace2cb2ac69c1e1de546fb52d539016dc716ffaef7a750a52f97568eba20",
+      "media_member": "Interface_number_1/Videos/2021-08-10_12-02-19-50-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_12-02-19-50-1.json",
+          "sha256": "9ab2f90fdabf54c7f0ce9124375482cff13401d8f7bd5b632df421482fa7688c"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1276,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 639,
+      "end_frame": 671,
+      "consensus_run": [
+        582,
+        729
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-025",
+      "source_id": "metc-2021-08-10_11-28-22-46-1",
+      "performance_group": "metc-2021-08-10_11-28-22",
+      "source_media_sha256": "c8c805537dec7cf9d5705a4d3c8bf349ac9f81d544a2e5798811f79441127d5a",
+      "media_member": "Interface_number_1/Videos/2021-08-10_11-28-22-46-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_11-28-22-46-1.json",
+          "sha256": "bb6206b3642cfbec1a0b7465acb0d87a1ef0daba92491bd2fd3d31ea4d1a9ebb"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1255,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 929,
+      "end_frame": 961,
+      "consensus_run": [
+        881,
+        1010
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-026",
+      "source_id": "metc-2021-08-10_11-28-22-46-1",
+      "performance_group": "metc-2021-08-10_11-28-22",
+      "source_media_sha256": "c8c805537dec7cf9d5705a4d3c8bf349ac9f81d544a2e5798811f79441127d5a",
+      "media_member": "Interface_number_1/Videos/2021-08-10_11-28-22-46-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_11-28-22-46-1.json",
+          "sha256": "bb6206b3642cfbec1a0b7465acb0d87a1ef0daba92491bd2fd3d31ea4d1a9ebb"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1255,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 492,
+      "end_frame": 524,
+      "consensus_run": [
+        434,
+        582
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-027",
+      "source_id": "metc-2021-08-10_11-28-22-46-1",
+      "performance_group": "metc-2021-08-10_11-28-22",
+      "source_media_sha256": "c8c805537dec7cf9d5705a4d3c8bf349ac9f81d544a2e5798811f79441127d5a",
+      "media_member": "Interface_number_1/Videos/2021-08-10_11-28-22-46-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_11-28-22-46-1.json",
+          "sha256": "bb6206b3642cfbec1a0b7465acb0d87a1ef0daba92491bd2fd3d31ea4d1a9ebb"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1255,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 701,
+      "end_frame": 733,
+      "consensus_run": [
+        637,
+        797
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-028",
+      "source_id": "metc-2021-07-01_13-16-33-36-1",
+      "performance_group": "metc-2021-07-01_13-16-33",
+      "source_media_sha256": "78375e499d07b83220e25873929cfb958f1dcb4ed033799b7d7f81745af4f348",
+      "media_member": "Interface_number_1/Videos/2021-07-01_13-16-33-36-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_13-16-33-36-1.json",
+          "sha256": "4262794d96470b5c9fa649f9f25629442369dffd7dfd4b51da89a4784c3d8512"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1232,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 1077,
+      "end_frame": 1109,
+      "consensus_run": [
+        954,
+        1232
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-029",
+      "source_id": "metc-2021-07-01_13-16-33-36-1",
+      "performance_group": "metc-2021-07-01_13-16-33",
+      "source_media_sha256": "78375e499d07b83220e25873929cfb958f1dcb4ed033799b7d7f81745af4f348",
+      "media_member": "Interface_number_1/Videos/2021-07-01_13-16-33-36-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_13-16-33-36-1.json",
+          "sha256": "4262794d96470b5c9fa649f9f25629442369dffd7dfd4b51da89a4784c3d8512"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1232,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 543,
+      "end_frame": 575,
+      "consensus_run": [
+        482,
+        637
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-030",
+      "source_id": "metc-2021-07-01_13-16-33-36-1",
+      "performance_group": "metc-2021-07-01_13-16-33",
+      "source_media_sha256": "78375e499d07b83220e25873929cfb958f1dcb4ed033799b7d7f81745af4f348",
+      "media_member": "Interface_number_1/Videos/2021-07-01_13-16-33-36-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_13-16-33-36-1.json",
+          "sha256": "4262794d96470b5c9fa649f9f25629442369dffd7dfd4b51da89a4784c3d8512"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1232,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 793,
+      "end_frame": 825,
+      "consensus_run": [
+        731,
+        888
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-031",
+      "source_id": "metc-2021-08-10_10-22-30-37-1",
+      "performance_group": "metc-2021-08-10_10-22-30",
+      "source_media_sha256": "b99221214e8da14f14970a478d53b03c3464df8b141f29c1aa11b59ece4906d0",
+      "media_member": "Interface_number_1/Videos/2021-08-10_10-22-30-37-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_10-22-30-37-1.json",
+          "sha256": "24d353b8e9a8005bff3eb340da64f42a4236af32a86cb3720fb4a5d67dad215b"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1538,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 1098,
+      "end_frame": 1130,
+      "consensus_run": [
+        1047,
+        1182
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-032",
+      "source_id": "metc-2021-08-10_10-22-30-37-1",
+      "performance_group": "metc-2021-08-10_10-22-30",
+      "source_media_sha256": "b99221214e8da14f14970a478d53b03c3464df8b141f29c1aa11b59ece4906d0",
+      "media_member": "Interface_number_1/Videos/2021-08-10_10-22-30-37-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_10-22-30-37-1.json",
+          "sha256": "24d353b8e9a8005bff3eb340da64f42a4236af32a86cb3720fb4a5d67dad215b"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1538,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 632,
+      "end_frame": 664,
+      "consensus_run": [
+        565,
+        731
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-033",
+      "source_id": "metc-2021-08-10_10-22-30-37-1",
+      "performance_group": "metc-2021-08-10_10-22-30",
+      "source_media_sha256": "b99221214e8da14f14970a478d53b03c3464df8b141f29c1aa11b59ece4906d0",
+      "media_member": "Interface_number_1/Videos/2021-08-10_10-22-30-37-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_10-22-30-37-1.json",
+          "sha256": "24d353b8e9a8005bff3eb340da64f42a4236af32a86cb3720fb4a5d67dad215b"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 1538,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 4,
+      "action": "rub_finger_backs",
+      "start_frame": 713,
+      "end_frame": 745,
+      "consensus_run": [
+        660,
+        799
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-034",
+      "source_id": "metc-2021-06-30_11-18-05-3-1",
+      "performance_group": "metc-2021-06-30_11-18-05",
+      "source_media_sha256": "0fdde42658eb5fd33a10251d1fbc24abc298c72229d0750c13e1d17e06260f4e",
+      "media_member": "Interface_number_1/Videos/2021-06-30_11-18-05-3-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_11-18-05-3-1.json",
+          "sha256": "75be607ff26ba9b9edba229e3284d8a5893895515d25a62e67681748f6bc7d62"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 2183,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 6,
+      "action": "rub_fingertips",
+      "start_frame": 956,
+      "end_frame": 986,
+      "consensus_run": [
+        948,
+        994
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-035",
+      "source_id": "metc-2021-06-30_11-18-05-3-1",
+      "performance_group": "metc-2021-06-30_11-18-05",
+      "source_media_sha256": "0fdde42658eb5fd33a10251d1fbc24abc298c72229d0750c13e1d17e06260f4e",
+      "media_member": "Interface_number_1/Videos/2021-06-30_11-18-05-3-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_11-18-05-3-1.json",
+          "sha256": "75be607ff26ba9b9edba229e3284d8a5893895515d25a62e67681748f6bc7d62"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 2183,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    },
+    {
+      "code": 3,
+      "action": "rub_interlaced_palms",
+      "start_frame": 313,
+      "end_frame": 345,
+      "consensus_run": [
+        291,
+        368
+      ],
+      "boundary_margin_frames": 8,
+      "id": "t3-036",
+      "source_id": "metc-2021-06-30_11-18-05-3-1",
+      "performance_group": "metc-2021-06-30_11-18-05",
+      "source_media_sha256": "0fdde42658eb5fd33a10251d1fbc24abc298c72229d0750c13e1d17e06260f4e",
+      "media_member": "Interface_number_1/Videos/2021-06-30_11-18-05-3-1.mp4",
+      "annotations": [
+        {
+          "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_11-18-05-3-1.json",
+          "sha256": "75be607ff26ba9b9edba229e3284d8a5893895515d25a62e67681748f6bc7d62"
+        }
+      ],
+      "native_fps": 16.0,
+      "reported_frames": 2183,
+      "split": "train_development",
+      "source_collection": "metc",
+      "human_confirmed": false,
+      "training_approved": false
+    }
+  ],
+  "excluded_performance_groups": [
+    "cdc-fight-germs-2016-all-scenes",
+    "jhu",
+    "metc-2021-06-30_09-50-42",
+    "metc-2021-06-30_09-56-19",
+    "metc-2021-06-30_10-28-33",
+    "metc-2021-06-30_11-13-08",
+    "metc-2021-06-30_11-31-30",
+    "metc-2021-06-30_11-37-29",
+    "metc-2021-06-30_11-53-53",
+    "metc-2021-06-30_11-59-58",
+    "metc-2021-06-30_12-04-00",
+    "metc-2021-06-30_12-11-01",
+    "metc-2021-06-30_12-14-47",
+    "metc-2021-06-30_12-22-20",
+    "metc-2021-06-30_12-33-17",
+    "metc-2021-06-30_12-44-02",
+    "metc-2021-06-30_12-55-18",
+    "metc-2021-06-30_13-00-50",
+    "metc-2021-06-30_13-06-51",
+    "metc-2021-06-30_13-12-53",
+    "metc-2021-06-30_13-51-53",
+    "metc-2021-06-30_13-59-07",
+    "metc-2021-06-30_14-11-35",
+    "metc-2021-06-30_14-21-46",
+    "metc-2021-07-01_09-23-37",
+    "metc-2021-07-01_09-54-07",
+    "metc-2021-07-01_09-58-35",
+    "metc-2021-07-01_10-05-51",
+    "metc-2021-07-01_10-45-15",
+    "metc-2021-07-01_10-53-38",
+    "metc-2021-07-01_11-02-52",
+    "metc-2021-07-01_11-21-15",
+    "metc-2021-07-01_11-27-19",
+    "metc-2021-07-01_11-39-12",
+    "metc-2021-07-01_11-44-37",
+    "metc-2021-07-01_12-00-21",
+    "metc-2021-07-01_12-32-30",
+    "metc-2021-07-01_12-38-40",
+    "metc-2021-07-01_12-45-16",
+    "metc-2021-07-01_12-53-14",
+    "metc-2021-07-01_12-56-17",
+    "metc-2021-07-01_13-05-06",
+    "metc-2021-08-10_10-26-27",
+    "metc-2021-08-10_10-32-25",
+    "metc-2021-08-10_10-41-34",
+    "metc-2021-08-10_10-43-16",
+    "metc-2021-08-10_10-50-38",
+    "metc-2021-08-10_10-59-01",
+    "metc-2021-08-10_11-07-55",
+    "metc-2021-08-10_11-16-45",
+    "metc-2021-08-10_11-23-04",
+    "metc-2021-08-10_11-35-45",
+    "metc-2021-08-10_11-42-22",
+    "metc-2021-08-10_11-44-52",
+    "metc-2021-08-10_11-59-44",
+    "metc-2021-08-10_12-12-11",
+    "metc-2021-08-10_13-35-41",
+    "metc-2021-08-10_13-44-44",
+    "metc-2021-08-10_13-46-10",
+    "metc-2021-08-10_13-52-05",
+    "metc-2021-08-12_08-47-10",
+    "metc-2021-08-12_08-57-02",
+    "metc-2021-08-12_08-58-30",
+    "metc-2021-08-12_11-10-01",
+    "metc-2021-08-12_11-15-13",
+    "metc-2021-08-12_13-32-52",
+    "metc-2021-08-12_13-34-20",
+    "metc-2021-08-12_13-42-57",
+    "metc-2021-08-12_13-46-45",
+    "metc-2021-08-12_13-49-41",
+    "metc-2021-08-12_14-01-21",
+    "metc-2021-08-12_14-03-22",
+    "metc-2021-08-13_12-17-39",
+    "metc-2021-08-13_12-24-40",
+    "metc-2021-08-13_12-33-02",
+    "metc-2021-08-13_12-51-24",
+    "metc-2021-08-13_13-27-37",
+    "metc-2021-08-13_13-28-54",
+    "pskus-2020-06-26_18-28-10",
+    "pskus-2020-06-26_19-05-32",
+    "pskus-2020-06-26_19-39-32",
+    "pskus-2020-06-26_20-09-27",
+    "pskus-2020-06-26_20-40-27",
+    "pskus-2020-06-26_21-26-56",
+    "pskus-2020-06-26_22-23-10",
+    "pskus-2020-06-26_22-24-01",
+    "pskus-2020-06-26_23-24-05",
+    "pskus-2020-06-27_07-57-26",
+    "pskus-2020-06-27_08-56-39",
+    "pskus-2020-06-27_09-11-56",
+    "pskus-2020-06-27_09-45-07",
+    "pskus-2020-06-27_10-46-03",
+    "pskus-2020-06-27_10-48-37",
+    "pskus-2020-06-27_11-59-31",
+    "pskus-2020-06-27_12-20-16",
+    "pskus-2020-06-27_15-09-50",
+    "pskus-2020-06-27_15-14-23",
+    "pskus-2020-06-27_15-59-17",
+    "pskus-2020-06-27_21-22-07",
+    "pskus-2020-06-27_23-47-30",
+    "pskus-2020-06-28_03-33-35",
+    "pskus-2020-06-28_03-34-43",
+    "pskus-2020-06-28_08-30-42",
+    "pskus-2020-06-28_11-05-06",
+    "pskus-2020-06-28_11-15-03",
+    "pskus-2020-06-28_12-16-28",
+    "pskus-2020-06-28_14-22-04",
+    "pskus-2020-06-29_05-23-22",
+    "pskus-2020-06-29_09-30-54",
+    "pskus-2020-06-29_12-36-16",
+    "pskus-2020-06-29_13-18-15",
+    "pskus-2020-06-29_14-02-47",
+    "pskus-2020-06-29_15-21-02",
+    "pskus-2020-06-29_23-15-54",
+    "pskus-2020-06-30_00-49-50",
+    "pskus-2020-06-30_02-21-14",
+    "pskus-2020-06-30_03-29-53",
+    "pskus-2020-06-30_04-10-00",
+    "pskus-2020-06-30_05-39-33",
+    "pskus-2020-06-30_09-22-35",
+    "pskus-2020-06-30_13-08-45",
+    "pskus-2020-07-01_07-13-30",
+    "pskus-2020-07-09_04-10-08",
+    "pskus-2020-07-11_05-30-48",
+    "pskus-2020-07-11_06-43-43",
+    "pskus-2020-07-16_03-42-45",
+    "pskus-2020-07-19_06-14-50",
+    "pskus-2020-07-20_07-13-40",
+    "safe_hands",
+    "who"
+  ],
+  "source": {
+    "archive": "Interface_number_1.zip",
+    "bytes": 945598972,
+    "md5": "ac5fb8cf8614963ff2f0463dec596399",
+    "archive_sha256": "43d2a676a0e1a673d8b2c7d1fe1678c861de0be9d87277ab28ebe206cb745757",
+    "license": "cc-by-4.0",
+    "record": "5808789"
+  },
+  "reserved_test_accessed": false,
+  "validation_changes": false,
+  "status": "unapproved_review_candidates"
+}

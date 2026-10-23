@@ -1,0 +1,50 @@
+{
+  "experiment": "pilot-supervised-v1",
+  "seed": 17,
+  "backbone": "V-JEPA 2.1 ViT-B/16, frozen, final-layer tokens",
+  "checkpoint_url": "https://dl.fbaipublicfiles.com/vjepa2/vjepa2_1_vitb_dist_vitG_384.pt",
+  "frames": 16,
+  "input_size": 384,
+  "sampling": "16 distinct indices uniformly covering the complete approved clip, endpoints included",
+  "spatial_transform": "aspect-preserving bilinear fit into centered 384x384 black canvas; no crop/flip",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "pooling": "concatenate tokenwise mean and population standard deviation",
+  "standardization": "per-feature mean/std from training clips only; std floor 1e-3",
+  "head": "linear 1536-to-9 classifier; trainable bias",
+  "optimizer": "AdamW",
+  "learning_rate": 0.003,
+  "weight_decay": 0.01,
+  "epochs": 250,
+  "batch": "all 27 training clips",
+  "loss": "cross entropy, inverse training class-frequency weights",
+  "selection": "lowest unweighted validation cross entropy; exact ties retain earliest epoch",
+  "comparison": "training-majority classifier; initial untrained head reported separately",
+  "reserved_test_access": false,
+  "hyperparameter_search": false,
+  "scope": "Internal supervised feasibility probe; not backbone fine-tuning or deployment validation.",
+  "classes": [
+    "dry_hands",
+    "insufficient_visibility",
+    "rub_dorsum",
+    "rub_finger_backs",
+    "rub_fingertips",
+    "rub_interlaced_palms",
+    "rub_palms",
+    "rub_thumb",
+    "water_contact"
+  ],
+  "trainval_archive_sha256": "11c3554af434ed7057f03132acf7fff0e28854e121c8bc9fed7607ea8776c1d9",
+  "trainval_manifest_sha256": "17081e66a54131ee45b17a2663e48a4c4c589ef7cb5269c70cec672348f3540e",
+  "source_release_sha256": "ea7c106e97febc40d1a99b4972aa9d070dd111634933d0981826b9fd134b2bae"
+}

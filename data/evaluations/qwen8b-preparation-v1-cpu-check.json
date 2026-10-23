@@ -1,0 +1,981 @@
+{
+  "passed": true,
+  "examples": 81,
+  "checks": [
+    {
+      "id": "jhu-001",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-002",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-003",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-004",
+      "input_tokens": 1740,
+      "answer_tokens": 8,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-005",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-006",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-007",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-008",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-009",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-010",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-011",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "jhu-012",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "safe_hands-eval-001",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "safe_hands-eval-002",
+      "input_tokens": 1740,
+      "answer_tokens": 8,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "safe_hands-eval-003",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-013",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-014",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-015",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-016",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-017",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-018",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-019",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-020",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-021",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-022",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-023",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-024",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-025",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-026",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "who-027",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-019",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-048",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-054",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-016",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-010",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-017",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-063",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-052",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-068",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-026",
+      "input_tokens": 1740,
+      "answer_tokens": 8,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-051",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-020",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-038",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-012",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-066",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-024",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-002",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-007",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-022",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-057",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-005",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-070",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-037",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-060",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-071",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-056",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-023",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-011",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-013",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-045",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-053",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-015",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-040",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-055",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-001",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-076",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-078",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-084",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-080",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-077",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-088",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-079",
+      "input_tokens": 1738,
+      "answer_tokens": 6,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-087",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-074",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-083",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-086",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-082",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-085",
+      "input_tokens": 1736,
+      "answer_tokens": 4,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-075",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-073",
+      "input_tokens": 1737,
+      "answer_tokens": 5,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "edi-081",
+      "input_tokens": 1739,
+      "answer_tokens": 7,
+      "grid": [
+        [
+          8,
+          20,
+          36
+        ]
+      ]
+    }
+  ],
+  "weights_loaded": false,
+  "training_started": false,
+  "transformers": "4.57.6"
+}

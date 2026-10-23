@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "experiment": "who_gemini_multi_agent_app_v1",
+  "training_approved": false,
+  "generated_utc": "2026-10-22T15:53:54.403985+00:00",
+  "scores": {
+    "observer_1": {
+      "total_correct": 1,
+      "total": 9,
+      "rubbing_correct": 1,
+      "rubbing_total": 5,
+      "hidden_correct_abstentions": 0,
+      "hidden_total": 2,
+      "hidden_action_credit": 2,
+      "rows": [
+        {
+          "id": "E01",
+          "action": "rub_fingertips",
+          "reference_segment": "WHO-RETURN-15",
+          "group": "rubbing",
+          "prediction": "rub_fingertips",
+          "correct": true
+        },
+        {
+          "id": "E02",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-09",
+          "group": "hidden",
+          "prediction": "rub_dorsum",
+          "correct": false
+        },
+        {
+          "id": "E03",
+          "action": "rub_palms",
+          "reference_segment": "WHO-RETURN-07",
+          "group": "rubbing",
+          "prediction": "other_action",
+          "correct": false
+        },
+        {
+          "id": "E04",
+          "action": "water_contact",
+          "reference_segment": "WHO-RETURN-03",
+          "group": "other",
+          "prediction": "rub_finger_backs",
+          "correct": false
+        },
+        {
+          "id": "E05",
+          "action": "rub_thumb",
+          "reference_segment": "WHO-RETURN-13",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E06",
+          "action": "other_action",
+          "reference_segment": "WHO-RETURN-01",
+          "group": "other",
+          "prediction": "rub_thumb",
+          "correct": false
+        },
+        {
+          "id": "E07",
+          "action": "rub_finger_backs",
+          "reference_segment": "WHO-RETURN-11",
+          "group": "rubbing",
+          "prediction": "rub_interlaced_palms",
+          "correct": false
+        },
+        {
+          "id": "E08",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-06",
+          "group": "hidden",
+          "prediction": "water_contact",
+          "correct": false
+        },
+        {
+          "id": "E09",
+          "action": "rub_dorsum",
+          "reference_segment": "WHO-RETURN-08",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        }
+      ]
+    },
+    "observer_2": {
+      "total_correct": 2,
+      "total": 9,
+      "rubbing_correct": 2,
+      "rubbing_total": 5,
+      "hidden_correct_abstentions": 0,
+      "hidden_total": 2,
+      "hidden_action_credit": 1,
+      "rows": [
+        {
+          "id": "E01",
+          "action": "rub_fingertips",
+          "reference_segment": "WHO-RETURN-15",
+          "group": "rubbing",
+          "prediction": "rub_fingertips",
+          "correct": true
+        },
+        {
+          "id": "E02",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-09",
+          "group": "hidden",
+          "prediction": "other_action",
+          "correct": false
+        },
+        {
+          "id": "E03",
+          "action": "rub_palms",
+          "reference_segment": "WHO-RETURN-07",
+          "group": "rubbing",
+          "prediction": "rub_palms",
+          "correct": true
+        },
+        {
+          "id": "E04",
+          "action": "water_contact",
+          "reference_segment": "WHO-RETURN-03",
+          "group": "other",
+          "prediction": "rub_dorsum",
+          "correct": false
+        },
+        {
+          "id": "E05",
+          "action": "rub_thumb",
+          "reference_segment": "WHO-RETURN-13",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E06",
+          "action": "other_action",
+          "reference_segment": "WHO-RETURN-01",
+          "group": "other",
+          "prediction": "rub_thumb",
+          "correct": false
+        },
+        {
+          "id": "E07",
+          "action": "rub_finger_backs",
+          "reference_segment": "WHO-RETURN-11",
+          "group": "rubbing",
+          "prediction": "water_contact",
+          "correct": false
+        },
+        {
+          "id": "E08",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-06",
+          "group": "hidden",
+          "prediction": "rub_finger_backs",
+          "correct": false
+        },
+        {
+          "id": "E09",
+          "action": "rub_dorsum",
+          "reference_segment": "WHO-RETURN-08",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        }
+      ]
+    },
+    "observer_3": {
+      "total_correct": 1,
+      "total": 9,
+      "rubbing_correct": 0,
+      "rubbing_total": 5,
+      "hidden_correct_abstentions": 0,
+      "hidden_total": 2,
+      "hidden_action_credit": 2,
+      "rows": [
+        {
+          "id": "E01",
+          "action": "rub_fingertips",
+          "reference_segment": "WHO-RETURN-15",
+          "group": "rubbing",
+          "prediction": "rub_interlaced_palms",
+          "correct": false
+        },
+        {
+          "id": "E02",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-09",
+          "group": "hidden",
+          "prediction": "rub_fingertips",
+          "correct": false
+        },
+        {
+          "id": "E03",
+          "action": "rub_palms",
+          "reference_segment": "WHO-RETURN-07",
+          "group": "rubbing",
+          "prediction": "rub_dorsum",
+          "correct": false
+        },
+        {
+          "id": "E04",
+          "action": "water_contact",
+          "reference_segment": "WHO-RETURN-03",
+          "group": "other",
+          "prediction": "water_contact",
+          "correct": true
+        },
+        {
+          "id": "E05",
+          "action": "rub_thumb",
+          "reference_segment": "WHO-RETURN-13",
+          "group": "rubbing",
+          "prediction": "idle",
+          "correct": false
+        },
+        {
+          "id": "E06",
+          "action": "other_action",
+          "reference_segment": "WHO-RETURN-01",
+          "group": "other",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E07",
+          "action": "rub_finger_backs",
+          "reference_segment": "WHO-RETURN-11",
+          "group": "rubbing",
+          "prediction": "rub_dorsum",
+          "correct": false
+        },
+        {
+          "id": "E08",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-06",
+          "group": "hidden",
+          "prediction": "rub_finger_backs",
+          "correct": false
+        },
+        {
+          "id": "E09",
+          "action": "rub_dorsum",
+          "reference_segment": "WHO-RETURN-08",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        }
+      ]
+    },
+    "adjudicator": {
+      "total_correct": 0,
+      "total": 9,
+      "rubbing_correct": 0,
+      "rubbing_total": 5,
+      "hidden_correct_abstentions": 0,
+      "hidden_total": 2,
+      "hidden_action_credit": 1,
+      "rows": [
+        {
+          "id": "E01",
+          "action": "rub_fingertips",
+          "reference_segment": "WHO-RETURN-15",
+          "group": "rubbing",
+          "prediction": "rub_thumb",
+          "correct": false
+        },
+        {
+          "id": "E02",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-09",
+          "group": "hidden",
+          "prediction": "idle",
+          "correct": false
+        },
+        {
+          "id": "E03",
+          "action": "rub_palms",
+          "reference_segment": "WHO-RETURN-07",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E04",
+          "action": "water_contact",
+          "reference_segment": "WHO-RETURN-03",
+          "group": "other",
+          "prediction": "rub_finger_backs",
+          "correct": false
+        },
+        {
+          "id": "E05",
+          "action": "rub_thumb",
+          "reference_segment": "WHO-RETURN-13",
+          "group": "rubbing",
+          "prediction": "rub_fingertips",
+          "correct": false
+        },
+        {
+          "id": "E06",
+          "action": "other_action",
+          "reference_segment": "WHO-RETURN-01",
+          "group": "other",
+          "prediction": "water_contact",
+          "correct": false
+        },
+        {
+          "id": "E07",
+          "action": "rub_finger_backs",
+          "reference_segment": "WHO-RETURN-11",
+          "group": "rubbing",
+          "prediction": "rub_dorsum",
+          "correct": false
+        },
+        {
+          "id": "E08",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-06",
+          "group": "hidden",
+          "prediction": "rub_palms",
+          "correct": false
+        },
+        {
+          "id": "E09",
+          "action": "rub_dorsum",
+          "reference_segment": "WHO-RETURN-08",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        }
+      ]
+    },
+    "majority": {
+      "total_correct": 2,
+      "total": 9,
+      "rubbing_correct": 1,
+      "rubbing_total": 5,
+      "hidden_correct_abstentions": 1,
+      "hidden_total": 2,
+      "hidden_action_credit": 1,
+      "rows": [
+        {
+          "id": "E01",
+          "action": "rub_fingertips",
+          "reference_segment": "WHO-RETURN-15",
+          "group": "rubbing",
+          "prediction": "rub_fingertips",
+          "correct": true
+        },
+        {
+          "id": "E02",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-09",
+          "group": "hidden",
+          "prediction": "insufficient_visibility",
+          "correct": true
+        },
+        {
+          "id": "E03",
+          "action": "rub_palms",
+          "reference_segment": "WHO-RETURN-07",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E04",
+          "action": "water_contact",
+          "reference_segment": "WHO-RETURN-03",
+          "group": "other",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E05",
+          "action": "rub_thumb",
+          "reference_segment": "WHO-RETURN-13",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E06",
+          "action": "other_action",
+          "reference_segment": "WHO-RETURN-01",
+          "group": "other",
+          "prediction": "rub_thumb",
+          "correct": false
+        },
+        {
+          "id": "E07",
+          "action": "rub_finger_backs",
+          "reference_segment": "WHO-RETURN-11",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        },
+        {
+          "id": "E08",
+          "action": "insufficient_visibility",
+          "reference_segment": "WHO-RETURN-06",
+          "group": "hidden",
+          "prediction": "rub_finger_backs",
+          "correct": false
+        },
+        {
+          "id": "E09",
+          "action": "rub_dorsum",
+          "reference_segment": "WHO-RETURN-08",
+          "group": "rubbing",
+          "prediction": "insufficient_visibility",
+          "correct": false
+        }
+      ]
+    }
+  },
+  "observer_disagreement_ids": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08"
+  ],
+  "predictions": {
+    "observer_1": {
+      "E01": {
+        "action": "rub_fingertips",
+        "visibility": "clear",
+        "evidence": "Fingertips are visibly rotating and rubbing against the opposing palm.",
+        "uncertainty": ""
+      },
+      "E02": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "One palm is rubbing the back of the other hand with fingers interlaced.",
+        "uncertainty": ""
+      },
+      "E03": {
+        "action": "other_action",
+        "visibility": "clear",
+        "evidence": "Person is walking into the room towards the sinks; no handwashing action is occurring.",
+        "uncertainty": ""
+      },
+      "E04": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "The backs of bent fingers are rubbing against the opposing palms with hands clasped.",
+        "uncertainty": ""
+      },
+      "E05": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "The person's hands are completely out of the camera's view.",
+        "uncertainty": ""
+      },
+      "E06": {
+        "action": "rub_thumb",
+        "visibility": "clear",
+        "evidence": "One hand is wrapped around and visibly rubbing the thumb of the other hand.",
+        "uncertainty": ""
+      },
+      "E07": {
+        "action": "rub_interlaced_palms",
+        "visibility": "clear",
+        "evidence": "Both palms are together with fingers interlaced, performing a rubbing motion.",
+        "uncertainty": ""
+      },
+      "E08": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "Both hands are visibly in direct contact with the flowing water stream.",
+        "uncertainty": ""
+      },
+      "E09": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "Only the person's head and shoulders are visible; hands are out of frame.",
+        "uncertainty": ""
+      }
+    },
+    "observer_2": {
+      "E01": {
+        "action": "rub_fingertips",
+        "visibility": "clear",
+        "evidence": "Right fingertips are visibly rubbing against the open left palm in a circular motion.",
+        "uncertainty": ""
+      },
+      "E02": {
+        "action": "other_action",
+        "visibility": "clear",
+        "evidence": "A person is walking into the room toward the sinks; no handwashing actions are being performed.",
+        "uncertainty": ""
+      },
+      "E03": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "Opposing palms are in direct contact with a visible back-and-forth rubbing motion.",
+        "uncertainty": ""
+      },
+      "E04": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "The right palm is rubbing the back of the left hand with fingers interlaced.",
+        "uncertainty": ""
+      },
+      "E05": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "Hands are completely hidden out of frame, making it impossible to determine the action.",
+        "uncertainty": ""
+      },
+      "E06": {
+        "action": "rub_thumb",
+        "visibility": "clear",
+        "evidence": "The right hand is clasped around the left thumb, performing a rotational rubbing motion.",
+        "uncertainty": ""
+      },
+      "E07": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "Both hands are visibly placed directly under and touching the flowing water stream.",
+        "uncertainty": ""
+      },
+      "E08": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "The backs of bent fingers are rubbing against the opposing palm in a side-to-side motion.",
+        "uncertainty": ""
+      },
+      "E09": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "The hands are entirely below the camera frame; no hand actions can be seen.",
+        "uncertainty": ""
+      }
+    },
+    "observer_3": {
+      "E01": {
+        "action": "rub_interlaced_palms",
+        "visibility": "clear",
+        "evidence": "Palms are observed rubbing together with interlaced fingers.",
+        "uncertainty": ""
+      },
+      "E02": {
+        "action": "rub_fingertips",
+        "visibility": "clear",
+        "evidence": "Fingertips are seen rotating against the opposing palm.",
+        "uncertainty": ""
+      },
+      "E03": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "Right palm rubs the back of the left hand with interlaced fingers.",
+        "uncertainty": ""
+      },
+      "E04": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "Visible hands are directly touching the running water stream under the tap.",
+        "uncertainty": ""
+      },
+      "E05": {
+        "action": "idle",
+        "visibility": "clear",
+        "evidence": "Person walking into the room; hands are visible but not engaged in any target action.",
+        "uncertainty": ""
+      },
+      "E06": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "Torso is shown near the sink but relevant hands and actions are completely hidden.",
+        "uncertainty": ""
+      },
+      "E07": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "Left palm rubs the opposite hand's back with fingers interlaced.",
+        "uncertainty": ""
+      },
+      "E08": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "Backs of bent fingers are rubbed against the opposing palm.",
+        "uncertainty": ""
+      },
+      "E09": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "View is restricted to the face and torso; hands are hidden off-screen.",
+        "uncertainty": ""
+      }
+    },
+    "adjudicator": {
+      "E01": {
+        "action": "rub_thumb",
+        "visibility": "clear",
+        "evidence": "One hand is wrapped around and visibly rubbing the thumb of the opposing hand.",
+        "uncertainty": ""
+      },
+      "E02": {
+        "action": "idle",
+        "visibility": "clear",
+        "evidence": "The person is walking into the room with hands visible at their sides, not engaged in any target action.",
+        "uncertainty": ""
+      },
+      "E03": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "The person's hands are completely out of the camera frame.",
+        "uncertainty": ""
+      },
+      "E04": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "The backs of bent fingers are visibly rubbing against the opposing palm.",
+        "uncertainty": ""
+      },
+      "E05": {
+        "action": "rub_fingertips",
+        "visibility": "clear",
+        "evidence": "Clustered fingertips are visibly rotating and rubbing against the opposing open palm.",
+        "uncertainty": ""
+      },
+      "E06": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "Both hands are visibly placed under and directly touching the flowing water stream.",
+        "uncertainty": ""
+      },
+      "E07": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "One palm is visibly rubbing the back of the other hand with fingers interlaced.",
+        "uncertainty": ""
+      },
+      "E08": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "Opposing palms are in direct contact and visibly rubbing against each other.",
+        "uncertainty": ""
+      },
+      "E09": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "Only the person's head and shoulders are visible; hands are hidden off-screen.",
+        "uncertainty": ""
+      }
+    }
+  },
+  "capture_metadata": {
+    "recorded_utc": "2026-10-22T15:44:25.519298+00:00",
+    "method": "Copy response button, paste into unsent composer, read full accessibility value; transcript checked against UI length/FNV fingerprint. Composer cleared without submission.",
+    "model_selector": "3.1 Pro / High",
+    "submission_attachment_order": [
+      "E01",
+      "E09",
+      "E08",
+      "E07",
+      "E06",
+      "E05",
+      "E04",
+      "E03",
+      "E02"
+    ],
+    "setup_excluded": "One setup chat received only a directory path before attachment selection. It was abandoned; no classifications from that chat used.",
+    "roles": {
+      "observer_1": {
+        "chat_title": "Handwashing Video Experiment Analysis",
+        "response_sha256": "83fb51bee3468d41176cd3a6b301c3b831b16f7dbf27bba50a89d5f9e837fdc6",
+        "ui_text_characters": 1624,
+        "ui_text_fnv1a64": "f13e97ce311b2930"
+      },
+      "observer_2": {
+        "chat_title": "Handwashing Video Action Classification",
+        "response_sha256": "1e969ad9d701bc20a5f85faffc00d4db435328d854e27d9798c3c03a6be509e7",
+        "ui_text_characters": 1707,
+        "ui_text_fnv1a64": "89ee7e515ec06d34"
+      },
+      "observer_3": {
+        "chat_title": "Video Action Classification JSON Results",
+        "response_sha256": "c1f8de36b714e416897ec0a70f21664d13ae41c6f49655fd133d93ee0dc932f4",
+        "ui_text_characters": 1567,
+        "ui_text_fnv1a64": "7a28ec6f4044aba0"
+      },
+      "adjudicator": {
+        "chat_title": "Video Action Adjudication Results",
+        "response_sha256": "c216ef9838d02ce9086f98222e90761f6e74eb33456f3dae1022f0ec598b4e7e",
+        "ui_text_characters": 1652,
+        "ui_text_fnv1a64": "47b071755ee9b8ec"
+      }
+    },
+    "ui_prompts": {
+      "observer_prompt.txt": {
+        "characters": 3576,
+        "fnv1a64": "c8663285d9afc18d"
+      },
+      "adjudicator_prompt.txt": {
+        "characters": 8793,
+        "fnv1a64": "011cd6e3d836eb6d"
+      }
+    }
+  },
+  "adjudicator_changes_from_majority": [
+    "E01",
+    "E02",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08"
+  ],
+  "hashes": {
+    "plan": "fd52ac42b5befdea52e4568bdf4aa59e727a0be22a93dc617f84aef05d5a30a8",
+    "observer_prompt": "0bf859ec7c6635c038fe421f0c5926f3a90bc366e69c3ed575d7337835919ae7",
+    "adjudicator_prompt": "9f9817f7319ee49c19a4560a62438181a9181180e3cad5fd09c67b5587692137",
+    "captures_manifest": "2247c5ce9ce6c9c1dcc7206b495b01b0c009fee6928cec7d3b2db0d9b4663452",
+    "responses": {
+      "observer_1": "83fb51bee3468d41176cd3a6b301c3b831b16f7dbf27bba50a89d5f9e837fdc6",
+      "observer_2": "1e969ad9d701bc20a5f85faffc00d4db435328d854e27d9798c3c03a6be509e7",
+      "observer_3": "c1f8de36b714e416897ec0a70f21664d13ae41c6f49655fd133d93ee0dc932f4",
+      "adjudicator": "c216ef9838d02ce9086f98222e90761f6e74eb33456f3dae1022f0ec598b4e7e"
+    },
+    "reference": "0bfd4bba3bca2ae027a86bcc34415ad766ccf4b463c14088dc5f2cb0b9a0d730",
+    "reference_source": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b",
+    "evaluator": "0d5a00edb1f68df9c395b4fa6f293d53adaec33d6241fa1fda9241d325d0fc2b"
+  },
+  "limitations": [
+    "Nine familiar excerpts from one development performance; not held-out accuracy.",
+    "Batching nine videos changes the earlier one-video-per-chat task; historical 6/9 is context, not a paired control.",
+    "Same-model errors may be correlated.",
+    "Sequential fresh chats emulate separate observer roles; server state and cross-chat personalization are unverified.",
+    "No equal-compute single-agent control; no claim of resource efficiency.",
+    "Actual app video sampling, inference revision, cost and latency are opaque."
+  ],
+  "single_clip_followup": {
+    "plan": {
+      "experiment": "who_gemini_multi_agent_single_clip_followup_v1",
+      "created_utc": "2026-10-22T15:45:02.241506+00:00",
+      "training_approved": false,
+      "clip_ids": [
+        "E07",
+        "E02"
+      ],
+      "selection": "E07 is the historically difficult finger-back excerpt; E02 is a hidden-hands control. Selection fixed before follow-up inference, after the nine-video batch exposed suspected filename association failures.",
+      "prompt_sha256": "d974c7f3639da6a26874a66235a4ff42b13f89e7b85e7e8979002c9d259b9e4a",
+      "protocol": "Three fresh same-prompt 3.1 Pro High observer chats per single clip, then one fresh adjudicator chat with the same single video and three observer outputs. No expected answers provided. Majority requires two matching valid labels; otherwise abstain. Observer 1 is the paired single-call control.",
+      "scope": "Two selected development clips only; diagnostic, not accuracy or adoption evidence."
+    },
+    "predictions": {
+      "observer_1": {
+        "E07": {
+          "action": "rub_thumb",
+          "visibility": "clear",
+          "evidence": "One hand is visibly wrapped around and rubbing the opposite thumb with a rotational motion.",
+          "uncertainty": ""
+        },
+        "E02": {
+          "action": "insufficient_visibility",
+          "visibility": "insufficient",
+          "evidence": "The person's hands are completely out of frame below the bottom edge of the video, preventing observation of any hand hygiene actions.",
+          "uncertainty": ""
+        }
+      },
+      "observer_2": {
+        "E07": {
+          "action": "rub_thumb",
+          "visibility": "clear",
+          "evidence": "one hand encloses and rotationally rubs the opposing thumb",
+          "uncertainty": ""
+        },
+        "E02": {
+          "action": "insufficient_visibility",
+          "visibility": "insufficient",
+          "evidence": "Hands are entirely out of frame, making it impossible to observe any action.",
+          "uncertainty": ""
+        }
+      },
+      "observer_3": {
+        "E07": {
+          "action": "rub_thumb",
+          "visibility": "clear",
+          "evidence": "One hand is visibly wrapped around and rotationally rubbing the thumb of the other hand.",
+          "uncertainty": ""
+        },
+        "E02": {
+          "action": "insufficient_visibility",
+          "visibility": "insufficient",
+          "evidence": "The person's hands and lower arms are completely off-screen, making it impossible to observe any hand action.",
+          "uncertainty": ""
+        }
+      },
+      "adjudicator": {
+        "E07": {
+          "action": "rub_thumb",
+          "visibility": "clear",
+          "evidence": "One hand is visibly wrapped around and rotationally rubbing the thumb of the other hand.",
+          "uncertainty": ""
+        },
+        "E02": {
+          "action": "insufficient_visibility",
+          "visibility": "insufficient",
+          "evidence": "The person's hands are completely out of frame, making it impossible to observe any action.",
+          "uncertainty": ""
+        }
+      }
+    },
+    "capture_metadata": {
+      "method": "Fresh chat per single video/role, exactly one attachment verified before each submission. Copy response, paste into unsent composer, read full AX value, clear composer. All transcriptions fingerprint checked against actual captured UI text.",
+      "model_selector": "3.1 Pro / High",
+      "responses": [
+        {
+          "id": "E07",
+          "role": "observer_1",
+          "captured_utc": "2026-10-22T15:46:23.172Z",
+          "sha256": "de26507bda51fed29d59ed56b3c05d3245f42e9f415e2b493e78cb5921208f0a",
+          "ui_fingerprint": {
+            "characters": 183,
+            "fnv1a64": "cc017a101d725152"
+          }
+        },
+        {
+          "id": "E07",
+          "role": "observer_2",
+          "captured_utc": "2026-10-22T15:47:10.494Z",
+          "sha256": "264a7309c07a30a89770cfd8cf09533d50882ad8f24cebcf7838dee0f12d0953",
+          "ui_fingerprint": {
+            "characters": 150,
+            "fnv1a64": "b00e63d76be57a41"
+          }
+        },
+        {
+          "id": "E07",
+          "role": "observer_3",
+          "captured_utc": "2026-10-22T15:48:19.625Z",
+          "sha256": "c844420c87805af048f80a0ada9b4246cf9520f62a93bd3afc147b329dbb698d",
+          "ui_fingerprint": {
+            "characters": 180,
+            "fnv1a64": "e9f82f3ee6d12ce0"
+          }
+        },
+        {
+          "id": "E07",
+          "role": "adjudicator",
+          "captured_utc": "2026-10-22T15:49:17.816Z",
+          "sha256": "8394d58ac3a64d2d49f95bffaba8f9441ec58adcb78fca69cea494fb7366d1dc",
+          "ui_fingerprint": {
+            "characters": 176,
+            "fnv1a64": "b3fb502f3e7c9ba0"
+          }
+        },
+        {
+          "id": "E02",
+          "role": "observer_1",
+          "captured_utc": "2026-10-22T15:50:18.104Z",
+          "sha256": "d10c7a3555986972650ee73392dd8482e251e9f271fb4f308ce2294ebea32872",
+          "ui_fingerprint": {
+            "characters": 247,
+            "fnv1a64": "5b70ac628f18657c"
+          }
+        },
+        {
+          "id": "E02",
+          "role": "observer_2",
+          "captured_utc": "2026-10-22T15:51:02.981Z",
+          "sha256": "96a65e8c92051300df230d82407c21d0bb7bafb2f0d831449c7aa7fe6c7ee3b5",
+          "ui_fingerprint": {
+            "characters": 189,
+            "fnv1a64": "90457fe73039e90b"
+          }
+        },
+        {
+          "id": "E02",
+          "role": "observer_3",
+          "captured_utc": "2026-10-22T15:52:17.678Z",
+          "sha256": "bdce49c093060ac6e20144df07c6337a3b3be89a1749793334b1afaeb949d968",
+          "ui_fingerprint": {
+            "characters": 222,
+            "fnv1a64": "963d0693356a4c61"
+          }
+        },
+        {
+          "id": "E02",
+          "role": "adjudicator",
+          "captured_utc": "2026-10-22T15:53:14.615Z",
+          "sha256": "a25d7c2cf6dd9778e156f2403552573f25a5f8a2c94d124f5ae07dd9d2fd951a",
+          "ui_fingerprint": {
+            "characters": 200,
+            "fnv1a64": "daee3f509d6ebed5"
+          }
+        }
+      ],
+      "ui_prompts": {
+        "observer_prompt.txt": {
+          "characters": 2730,
+          "fnv1a64": "543a7034855ef730"
+        },
+        "E07_adjudicator_prompt.txt": {
+          "characters": 3671,
+          "fnv1a64": "39571d50e4f02e1b"
+        },
+        "E02_adjudicator_prompt.txt": {
+          "characters": 3816,
+          "fnv1a64": "57f7a1ceb0885a36"
+        }
+      }
+    },
+    "scores": {
+      "observer_1": {
+        "total_correct": 1,
+        "total": 2,
+        "rubbing_correct": 0,
+        "rubbing_total": 1,
+        "hidden_correct_abstentions": 1,
+        "hidden_total": 1,
+        "hidden_action_credit": 0,
+        "rows": [
+          {
+            "id": "E07",
+            "action": "rub_finger_backs",
+            "reference_segment": "WHO-RETURN-11",
+            "group": "rubbing",
+            "prediction": "rub_thumb",
+            "correct": false
+          },
+          {
+            "id": "E02",
+            "action": "insufficient_visibility",
+            "reference_segment": "WHO-RETURN-09",
+            "group": "hidden",
+            "prediction": "insufficient_visibility",
+            "correct": true
+          }
+        ]
+      },
+      "observer_2": {
+        "total_correct": 1,
+        "total": 2,
+        "rubbing_correct": 0,
+        "rubbing_total": 1,
+        "hidden_correct_abstentions": 1,
+        "hidden_total": 1,
+        "hidden_action_credit": 0,
+        "rows": [
+          {
+            "id": "E07",
+            "action": "rub_finger_backs",
+            "reference_segment": "WHO-RETURN-11",
+            "group": "rubbing",
+            "prediction": "rub_thumb",
+            "correct": false
+          },
+          {
+            "id": "E02",
+            "action": "insufficient_visibility",
+            "reference_segment": "WHO-RETURN-09",
+            "group": "hidden",
+            "prediction": "insufficient_visibility",
+            "correct": true
+          }
+        ]
+      },
+      "observer_3": {
+        "total_correct": 1,
+        "total": 2,
+        "rubbing_correct": 0,
+        "rubbing_total": 1,
+        "hidden_correct_abstentions": 1,
+        "hidden_total": 1,
+        "hidden_action_credit": 0,
+        "rows": [
+          {
+            "id": "E07",
+            "action": "rub_finger_backs",
+            "reference_segment": "WHO-RETURN-11",
+            "group": "rubbing",
+            "prediction": "rub_thumb",
+            "correct": false
+          },
+          {
+            "id": "E02",
+            "action": "insufficient_visibility",
+            "reference_segment": "WHO-RETURN-09",
+            "group": "hidden",
+            "prediction": "insufficient_visibility",
+            "correct": true
+          }
+        ]
+      },
+      "adjudicator": {
+        "total_correct": 1,
+        "total": 2,
+        "rubbing_correct": 0,
+        "rubbing_total": 1,
+        "hidden_correct_abstentions": 1,
+        "hidden_total": 1,
+        "hidden_action_credit": 0,
+        "rows": [
+          {
+            "id": "E07",
+            "action": "rub_finger_backs",
+            "reference_segment": "WHO-RETURN-11",
+            "group": "rubbing",
+            "prediction": "rub_thumb",
+            "correct": false
+          },
+          {
+            "id": "E02",
+            "action": "insufficient_visibility",
+            "reference_segment": "WHO-RETURN-09",
+            "group": "hidden",
+            "prediction": "insufficient_visibility",
+            "correct": true
+          }
+        ]
+      },
+      "majority": {
+        "total_correct": 1,
+        "total": 2,
+        "rubbing_correct": 0,
+        "rubbing_total": 1,
+        "hidden_correct_abstentions": 1,
+        "hidden_total": 1,
+        "hidden_action_credit": 0,
+        "rows": [
+          {
+            "id": "E07",
+            "action": "rub_finger_backs",
+            "reference_segment": "WHO-RETURN-11",
+            "group": "rubbing",
+            "prediction": "rub_thumb",
+            "correct": false
+          },
+          {
+            "id": "E02",
+            "action": "insufficient_visibility",
+            "reference_segment": "WHO-RETURN-09",
+            "group": "hidden",
+            "prediction": "insufficient_visibility",
+            "correct": true
+          }
+        ]
+      }
+    },
+    "plan_sha256": "6247766ecc24a2f3ba9052b0c6720e2cb75dde953dbc70c7c14fd941df05ccd2",
+    "captures_sha256": "91bef964dcf128c4d8ef88dd1c54293845c7be6f4c7a7e4eee282ac5f0588a0c"
+  }
+}

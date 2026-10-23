@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "experiment": "who_technique_excerpts_v1",
+  "training_approved": false,
+  "status": "development_reference_pending_adjudication",
+  "source_reference": "who-reviewer-return.json",
+  "source_reference_sha256": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b",
+  "boundary_margin_seconds_for_rubbing": 0.5,
+  "note": "One excerpt per supported rubbing class; this does not measure receiving-hand coverage or held-out accuracy. Water phase is unscored. Interlaced-palms class has no supported reference excerpt.",
+  "expected": {
+    "E01": {"action": "rub_fingertips", "reference_segment": "WHO-RETURN-15", "group": "rubbing"},
+    "E02": {"action": "insufficient_visibility", "reference_segment": "WHO-RETURN-09", "group": "hidden"},
+    "E03": {"action": "rub_palms", "reference_segment": "WHO-RETURN-07", "group": "rubbing"},
+    "E04": {"action": "water_contact", "reference_segment": "WHO-RETURN-03", "group": "other"},
+    "E05": {"action": "rub_thumb", "reference_segment": "WHO-RETURN-13", "group": "rubbing"},
+    "E06": {"action": "other_action", "reference_segment": "WHO-RETURN-01", "group": "other"},
+    "E07": {"action": "rub_finger_backs", "reference_segment": "WHO-RETURN-11", "group": "rubbing"},
+    "E08": {"action": "insufficient_visibility", "reference_segment": "WHO-RETURN-06", "group": "hidden"},
+    "E09": {"action": "rub_dorsum", "reference_segment": "WHO-RETURN-08", "group": "rubbing"}
+  }
+}

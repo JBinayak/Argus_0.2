@@ -1,0 +1,14 @@
+{
+  "dataset_id": "pilot-text-clean-v1",
+  "files_sha256": {
+    "recipe.json": "6cb1276477d4affebed70bbda53d128b73a89513e5bd4a0d20e4307e29f3a16d",
+    "dataset.json": "801d0ffd9e3e7b69d1dc2a4e8448d630363a4f86c1264d0c491f74ee46d2a02b",
+    "test_reserved.jsonl": "fc677e75c37fd32ee2aa2ca3eadd6736f526d1403e31f19854fe80a4132227ea",
+    "train_development.jsonl": "5355fced6a4f523176bc101d88c9e6a877edfec633fbf80bc9c693b56cd3b1ac",
+    "validation_development.jsonl": "f4794f40c511099aa6ad0bd499f0d2b26020826954e2dc4fa6998d33090fd06f",
+    "initial-preparation-review.json": "c4911a3fda4ca99448768561283041d97d96d7dfc6e2393a46e021183e32142c"
+  },
+  "approved_training_manifest_sha256": "e3df1c3328871d26cc382da36bb8e9e80f7ce0a2bd5a5a9ecf265ea966852e13",
+  "evaluation_manifest_sha256": "719eb8c2dff989a9d9f4df4def3a9bc695154497cbe13cd0066a64633f11a9a4",
+  "builder_sha256": "6aff9b74b2f6b4abeb70099be770bb7058f917774e82d388798fac805004faa1"
+}

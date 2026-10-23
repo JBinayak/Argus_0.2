@@ -1,0 +1,15 @@
+{
+  "id": "cdc_fight_germs",
+  "source": "Centers for Disease Control and Prevention (CDC), Fight Germs. Wash Your Hands! (2016)",
+  "source_page": "https://archive.cdc.gov/www_cdc_gov/digital-social-media-tools/cdctv/fight-germs-wash-hands/fight-germs-wash-hands.html",
+  "download_url": "https://www.cdc.gov/video/cdctv/handwashing/Handwashing-English.mp4",
+  "media_sha256": "a474ffdd9f14e67aafa9bd59be0900c1784eafdb4a690870100952e20b7eee00",
+  "bytes": 336360116,
+  "split": "validation_development",
+  "performance_group": "cdc-fight-germs-2016-all-scenes",
+  "reuse_policy": "https://www.cdc.gov/other/agencymaterials.html",
+  "reuse_scope": "Selected government demonstration excerpts for internal development; attribution and non-endorsement included. Original free from CDC. No title/logo frames selected.",
+  "source_page_sha256": "b32a347a519cecfe9d2208cdbd900312aba22f6927314210858675838220013a",
+  "policy_snapshot_sha256": "213845d3cbbe12535b8d1492141e1497c91477fd4a9f9a9f96cbdce48c88d04f",
+  "timing_note": "Presentation timestamps are irregular despite nominal 59.94 FPS; retain exact relative source PTS for processor timing."
+}

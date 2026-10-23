@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "started_date_local": "2026-10-22",
+  "host": "hopper",
+  "access": "Existing authenticated VS Code SSH terminal",
+  "remote_root": "/home/sandb/argus-qwen/experiments/qwen8b-data-v5",
+  "pipeline_pid": 2179376,
+  "remote_pipeline_log": "/home/sandb/argus-qwen/experiments/qwen8b-data-v5-pipeline-001.log",
+  "local_cpu_examples": 226,
+  "local_hopper_cpu_inputs_exact": true,
+  "reserved_test_accessed": false,
+  "validation_changes": false
+}

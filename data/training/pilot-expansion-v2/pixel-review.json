@@ -1,0 +1,37 @@
+{
+  "decision": "approve",
+  "decision_author": "assistant_under_user_authorization",
+  "draft_manifest_sha256": "ec00ae5bbcde9d38676d32448f0938e1668ddc02cd92998b43f627881479f5ca",
+  "method": "Five native samples spanning each of 149 candidates, then a prepared midpoint for each of the 113 accepted additions. All 19 prepared contact sheets directly inspected; aspect fit/padding preserve reviewed contact. Sampled semantic inspection is distinct from full interval mechanical hash verification.",
+  "prepared_review_sheets_sha256": {
+    "outputs/experiments/expansion-v2-review/prepared/page-01.jpg": "471e5d4473a1733140d5d4509acebe8bbd075099074f67da1494e54aedc03774",
+    "outputs/experiments/expansion-v2-review/prepared/page-02.jpg": "2f95099e4f6ca46563e7f1e0c10c61cb15e7eccb7a3a079d1f42b39da49ba344",
+    "outputs/experiments/expansion-v2-review/prepared/page-03.jpg": "ed1d5fd02656ba34d5eeea13831d6aca06575f5a6f6e9c958774ecbce808f4d6",
+    "outputs/experiments/expansion-v2-review/prepared/page-04.jpg": "4261f09e362390b868e9483d8e40bb0013eeb1e1a84e9881d1452177b76a957c",
+    "outputs/experiments/expansion-v2-review/prepared/page-05.jpg": "8b9f26e2e6cbb0484c3fc00016ec8460a8e52386fcf471b81dba4a93a9296c5e",
+    "outputs/experiments/expansion-v2-review/prepared/page-06.jpg": "a0955809b51ed0593ab17fe539badf24201691321a0c13f442e40c0c4a0c66cf",
+    "outputs/experiments/expansion-v2-review/prepared/page-07.jpg": "c76b1cfdd680bd7135cfde6852e834702872bbff1e3392b70ab2a8ed1c02dcd9",
+    "outputs/experiments/expansion-v2-review/prepared/page-08.jpg": "4eb1451d71a16b9e0bd527a600ca709bd3a498b5ff4846db63cfc50125013a2b",
+    "outputs/experiments/expansion-v2-review/prepared/page-09.jpg": "c7bb729975fa6b1223d4fd78f87ce5998e4ba3a05166e48550a3e805e3e4a0c8",
+    "outputs/experiments/expansion-v2-review/prepared/page-10.jpg": "599bd7e82ed070c2f7705fd20aeb8fa2b73905b35bd4d82251d201fe51733898",
+    "outputs/experiments/expansion-v2-review/prepared/page-11.jpg": "f53452e737386926cb34a3b28d97e80e30eb1d000b2ebbe9d2bdbbc11d00f23f",
+    "outputs/experiments/expansion-v2-review/prepared/page-12.jpg": "d49face0047a57b59f2dda988a2d33b39d610c6a40460bf0987c850b6023769e",
+    "outputs/experiments/expansion-v2-review/prepared/page-13.jpg": "4487fae8ef9cf62c2ca5e98bbcfa13587024d1e14f0c1a2ff753aa56409e0105",
+    "outputs/experiments/expansion-v2-review/prepared/page-14.jpg": "1ba2f0317c5a20b1e43463511138df3e0f72da3a71e023fa62ea3605e2edbfff",
+    "outputs/experiments/expansion-v2-review/prepared/page-15.jpg": "430bb868a5f75a1c2deffc509b48adbe67b4b291c9ed83c7c2e9c815f201d650",
+    "outputs/experiments/expansion-v2-review/prepared/page-16.jpg": "f4e22b3c693da5791e10d8e6755d06c2161aebe5d77164f7ec6467775c2631e3",
+    "outputs/experiments/expansion-v2-review/prepared/page-17.jpg": "7911e6897c5af789a2bfcf1da9699e30495b702e5eecef22b129580f178e81cc",
+    "outputs/experiments/expansion-v2-review/prepared/page-18.jpg": "5add0e35736d39a4a9fbc5eeaccc880fffac2e36844637e2485642837f2b573b",
+    "outputs/experiments/expansion-v2-review/prepared/page-19.jpg": "90db9ff17a3c98a4f20a6b42755000b026fb2dd9ed7ab9253e08bc7e6f7f703f"
+  },
+  "accepted_additions": 113,
+  "excluded_rubbing_candidates": 36,
+  "limitations": [
+    "Drying and water contact have only one validation example each.",
+    "New insufficient-visibility controls are three empty-sink tails from one camera, not occluded-hand examples.",
+    "Repeated recording backgrounds and unverified participant independence limit generalization."
+  ],
+  "processor_check_sha256": "faf50881d63639ad64c084c1fb201b6341e0653599d89d5a6adbaa901459b4fc",
+  "new_training_started": false,
+  "reserved_test_accessed": false
+}

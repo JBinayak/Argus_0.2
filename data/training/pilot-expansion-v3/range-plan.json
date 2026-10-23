@@ -1,0 +1,253 @@
+{
+  "source": {
+    "archive": "Interface_number_1.zip",
+    "bytes": 945598972,
+    "md5": "ac5fb8cf8614963ff2f0463dec596399",
+    "archive_sha256": "43d2a676a0e1a673d8b2c7d1fe1678c861de0be9d87277ab28ebe206cb745757",
+    "license": "cc-by-4.0",
+    "record": "5808789"
+  },
+  "selection_sha256": "7ec6ef29a4c810f877b6a90d330c4e2775e7fa1e0e8e0973ba65a1e80a17bf04",
+  "members": [
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_11-18-05-3-1.json",
+      "offset": 1247,
+      "compressed_bytes": 312,
+      "uncompressed_bytes": 65577,
+      "compression": 8,
+      "compressed_sha256": "2b1f98dd1ddc1e0c050c80836a2bb718ec7a06ddd4e1122ebc712725f1a57bca",
+      "sha256": "75be607ff26ba9b9edba229e3284d8a5893895515d25a62e67681748f6bc7d62",
+      "crc32": 3741362688
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-19-00-12-1.json",
+      "offset": 4551,
+      "compressed_bytes": 212,
+      "uncompressed_bytes": 37017,
+      "compression": 8,
+      "compressed_sha256": "d18101b4dd62140b2406b206b5312a7251bb449f3a2c7564c0dd08fed4656277",
+      "sha256": "0eee5f8a3ec43f832eedfeda63d51e0069a4e5b519b52863c86739df605bcf93",
+      "crc32": 1852203461
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-06-30_13-46-48-13-1.json",
+      "offset": 4865,
+      "compressed_bytes": 373,
+      "uncompressed_bytes": 80997,
+      "compression": 8,
+      "compressed_sha256": "06164b5f1f347c3780492bc1f464ced281157e21dd35e76811c0a1c383b496fc",
+      "sha256": "a19db0ce9cd94488e6f267c6945a95203eb986a763f6c3d2b29022138972e46a",
+      "crc32": 2110199923
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-00-01-19-1.json",
+      "offset": 6540,
+      "compressed_bytes": 252,
+      "uncompressed_bytes": 42297,
+      "compression": 8,
+      "compressed_sha256": "ac9e39c474203d6dc8cd13db1d29d90d78199a402109f5bcdaa9def00c1d2e38",
+      "sha256": "32fcc15474ef7d1614506bb2ec7a9a8397d6fc9ddc8de2a23a11727e52d990a5",
+      "crc32": 332668510
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_10-38-12-22-1.json",
+      "offset": 7609,
+      "compressed_bytes": 238,
+      "uncompressed_bytes": 45507,
+      "compression": 8,
+      "compressed_sha256": "9b0a7091726920ccc5f5460a36c7635f86f24f4171e001bfb6a567884b5483b9",
+      "sha256": "4e8c226c2c0253333684d7a9c0c8a37e591e3751030472fd5b06caebfa0a4b16",
+      "crc32": 3085425606
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_11-13-13-25-1.json",
+      "offset": 8321,
+      "compressed_bytes": 220,
+      "uncompressed_bytes": 35577,
+      "compression": 8,
+      "compressed_sha256": "f0abcf95818ae624a550a269f4fc9bcbca2ed3e7c3ff00641116d1921f5baa33",
+      "sha256": "c938b7b1dd7af330e69f9be89b375cd5324c96b34df135ceb8ef6b8324eeb7bd",
+      "crc32": 286794853
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-14-39-30-1.json",
+      "offset": 10257,
+      "compressed_bytes": 234,
+      "uncompressed_bytes": 46707,
+      "compression": 8,
+      "compressed_sha256": "59021cbe8d35e8cb19914c63b9b930269db013871a0d086e662f3e14c322dbd2",
+      "sha256": "0e93b199b85db9476ec2357ede327d0952d2a26a600e5720193bd80cbf8fb023",
+      "crc32": 2763740386
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_12-30-23-31-1.json",
+      "offset": 10593,
+      "compressed_bytes": 212,
+      "uncompressed_bytes": 36957,
+      "compression": 8,
+      "compressed_sha256": "383c28d7aa903f26f1ad40f05df41b9f026208665bde49542d25a59ba3f97f28",
+      "sha256": "bbe5819360a990984722c93089219a272b81a3169e20991d45f43589282abe14",
+      "crc32": 2478509915
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-07-01_13-16-33-36-1.json",
+      "offset": 12441,
+      "compressed_bytes": 207,
+      "uncompressed_bytes": 37047,
+      "compression": 8,
+      "compressed_sha256": "7c0b32e1aab264aa10118b11ba005679319fc078169370753a6bc2dfd9fe6f7f",
+      "sha256": "4262794d96470b5c9fa649f9f25629442369dffd7dfd4b51da89a4784c3d8512",
+      "crc32": 3188709401
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_10-22-30-37-1.json",
+      "offset": 12750,
+      "compressed_bytes": 233,
+      "uncompressed_bytes": 46227,
+      "compression": 8,
+      "compressed_sha256": "df3733f1af28c2a6c6db0ff2a4332fdac207fa65a0708e309f5ce8a17dc74fa5",
+      "sha256": "24d353b8e9a8005bff3eb340da64f42a4236af32a86cb3720fb4a5d67dad215b",
+      "crc32": 2039805733
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_11-28-22-46-1.json",
+      "offset": 15436,
+      "compressed_bytes": 214,
+      "uncompressed_bytes": 37737,
+      "compression": 8,
+      "compressed_sha256": "4b431bf290c2db09e20a68f43e7e18dc50f21869756e9b6b8a6d335384a9faba",
+      "sha256": "bb6206b3642cfbec1a0b7465acb0d87a1ef0daba92491bd2fd3d31ea4d1a9ebb",
+      "crc32": 799962400
+    },
+    {
+      "member": "Interface_number_1/Annotations/Annotator_1/2021-08-10_12-02-19-50-1.json",
+      "offset": 16930,
+      "compressed_bytes": 214,
+      "uncompressed_bytes": 38367,
+      "compression": 8,
+      "compressed_sha256": "9aaeaf30549133d047ed64cdb3c96610385e04cd81d9c29210d8f6239006268d",
+      "sha256": "9ab2f90fdabf54c7f0ce9124375482cff13401d8f7bd5b632df421482fa7688c",
+      "crc32": 2582936004
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-06-30_11-18-05-3-1.mp4",
+      "offset": 41005167,
+      "compressed_bytes": 17442078,
+      "uncompressed_bytes": 17458780,
+      "compression": 8,
+      "compressed_sha256": "539f0044ed39219e08bc26e4d0e8369e47d68d3f4056896921bea361e6ac6f1f",
+      "sha256": "0fdde42658eb5fd33a10251d1fbc24abc298c72229d0750c13e1d17e06260f4e",
+      "crc32": 166690791
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-06-30_13-19-00-12-1.mp4",
+      "offset": 180693785,
+      "compressed_bytes": 13149703,
+      "uncompressed_bytes": 13158359,
+      "compression": 8,
+      "compressed_sha256": "74fa08f6e6449633e71c3070d67d38cc2437decc285c65fa0f21cbfbecc46803",
+      "sha256": "a9886faeffa653077b69fad00d8ea30bde33fbaa7f6f4b3664acafed289ec6f2",
+      "crc32": 3111147648
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-06-30_13-46-48-13-1.mp4",
+      "offset": 193843572,
+      "compressed_bytes": 23764430,
+      "uncompressed_bytes": 23783869,
+      "compression": 8,
+      "compressed_sha256": "b82382219eeafe18cd874ae59bfbca8831cc72df2c9906e2655ac947e2222ca4",
+      "sha256": "cf2a731cf77a9ceef1192730c6dba8030a4c6baa3ae4b93c80607e82cac72f32",
+      "crc32": 2323377314
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-07-01_10-00-01-19-1.mp4",
+      "offset": 269956187,
+      "compressed_bytes": 14628178,
+      "uncompressed_bytes": 14638170,
+      "compression": 8,
+      "compressed_sha256": "e118df7fed27abc5fea829dd7ff650d863ec8d9691ccc17413b4382674f0f453",
+      "sha256": "3856fa6a45b65581ded3b0752d99e8e04086eed961540622020174f72ef873f0",
+      "crc32": 1047503583
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-07-01_10-38-12-22-1.mp4",
+      "offset": 313870877,
+      "compressed_bytes": 14530952,
+      "uncompressed_bytes": 14541984,
+      "compression": 8,
+      "compressed_sha256": "3ca49a620034ccc62f529e52b889011dc2fcd04d9ef47a323c5f66b7784a8bb2",
+      "sha256": "c3ba880dc8ca828e4a1859aca50efa662bfab6f6a4c483933d7abc373ae0c4e0",
+      "crc32": 2052620288
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-07-01_11-13-13-25-1.mp4",
+      "offset": 344167213,
+      "compressed_bytes": 11017891,
+      "uncompressed_bytes": 11026727,
+      "compression": 8,
+      "compressed_sha256": "f64b58bf33b2800d667c02c4dbcce86484795c6c72ceca19c809c81d8bd8221f",
+      "sha256": "70655c8c85159dbc9a9b7d49de7837209588da227bd60f4b41f11b6fdee8d38a",
+      "crc32": 2111322308
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-07-01_12-14-39-30-1.mp4",
+      "offset": 419675829,
+      "compressed_bytes": 13443342,
+      "uncompressed_bytes": 13454826,
+      "compression": 8,
+      "compressed_sha256": "8608afdacad992d659a83d90c4d06f277363b1fa780c11eafdc8b031734ea716",
+      "sha256": "6a6013957251610dac5790943a956cc0d820cdbcc922f3ec04b11623c09290d4",
+      "crc32": 2103376575
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-07-01_12-30-23-31-1.mp4",
+      "offset": 433119255,
+      "compressed_bytes": 12204133,
+      "uncompressed_bytes": 12213050,
+      "compression": 8,
+      "compressed_sha256": "198ec7cf30fce1c549989ea321ecb70d0976eb9a071eb24ba004865db937a7e0",
+      "sha256": "db97085cdae430ae5e1968da61bdfed659429fa28201c7a0909f9e12ca4ea405",
+      "crc32": 3477037191
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-07-01_13-16-33-36-1.mp4",
+      "offset": 510836957,
+      "compressed_bytes": 11361502,
+      "uncompressed_bytes": 11370609,
+      "compression": 8,
+      "compressed_sha256": "3621c6bee119a037dd75037c09d2428a136a02f422d4adf557e12fd90c43a87e",
+      "sha256": "78375e499d07b83220e25873929cfb958f1dcb4ed033799b7d7f81745af4f348",
+      "crc32": 1673884819
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-08-10_10-22-30-37-1.mp4",
+      "offset": 522198543,
+      "compressed_bytes": 14043558,
+      "uncompressed_bytes": 14054977,
+      "compression": 8,
+      "compressed_sha256": "acff11543117928a26e1c1ea6dbd83fff39ea5926fb1a6a1b86b3bc86ef58586",
+      "sha256": "b99221214e8da14f14970a478d53b03c3464df8b141f29c1aa11b59ece4906d0",
+      "crc32": 1787631604
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-08-10_11-28-22-46-1.mp4",
+      "offset": 628651235,
+      "compressed_bytes": 13221311,
+      "uncompressed_bytes": 13230257,
+      "compression": 8,
+      "compressed_sha256": "3f41ed0c84faf78e6e1bfcd5f3471bdfecde320b154ec0936c1ecb0ff1de95d4",
+      "sha256": "c8c805537dec7cf9d5705a4d3c8bf349ac9f81d544a2e5798811f79441127d5a",
+      "crc32": 1301711718
+    },
+    {
+      "member": "Interface_number_1/Videos/2021-08-10_12-02-19-50-1.mp4",
+      "offset": 694773367,
+      "compressed_bytes": 13417105,
+      "uncompressed_bytes": 13426162,
+      "compression": 8,
+      "compressed_sha256": "1012517816e562ead704aa32732663bf2d68744a27935e7e81242cb910f953f4",
+      "sha256": "1becace2cb2ac69c1e1de546fb52d539016dc716ffaef7a750a52f97568eba20",
+      "crc32": 482594441
+    }
+  ]
+}

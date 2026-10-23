@@ -1,0 +1,23 @@
+{
+  "experiment": "qwen8b-vision-v4",
+  "arm": "language",
+  "epochs": 3,
+  "learning_rate": 1e-05,
+  "seed": 17,
+  "gradient_accumulation": 8,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "target_modules": ".*language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))",
+  "incumbent_adapter_sha256": "899db2fa5ce521118f6f6e481e8a14cf8f6a75d28b6a65a708e29ee942fc0ac4",
+  "v3_driver_sha256": "30ff5c51c71c7e3cd46f95c8e28f13f092dea0bf108ad226e76271d4954b1f79",
+  "initialization": "Same verified v3 epoch-6 language adapter; additional vision LoRA B matrices start at zero. Fresh optimizer in each arm.",
+  "inputs_objective_inference": "Reuse all frozen v3 encoding, exact PTS, choice mapping and nine-choice loss/inference unchanged.",
+  "selection": "Highest validation macro F1, then correct count, then lowest choice CE; incumbent epoch zero eligible; exact ties retain earlier epoch.",
+  "comparison": "Language continuation control versus language plus visual-attention continuation; same three-epoch budget, learning rate and training order. One seed; extra adapters consume extra dropout randomness.",
+  "candidate_gate": "Vision must beat both incumbent and language control in correct count and macro F1, and have at least one correct in all nine validation classes.",
+  "reserved_test_accessed": false,
+  "scope": "Development tuning on the existing 137/57 split; no untouched test or deployment claim."
+}

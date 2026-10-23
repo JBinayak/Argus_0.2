@@ -1,0 +1,1689 @@
+{
+  "dataset_id": "pilot-text-clean-v1",
+  "media_approved": true,
+  "training_media_ready": true,
+  "approved_utc": "2026-10-09T20:30:19.869422+00:00",
+  "approval_authority": "Assistant decision under explicit user authorization to approve labels and prepare the next step",
+  "assistant_reviewed": true,
+  "human_confirmed": false,
+  "dataset_manifest_sha256": "be5afa4f7c3c801eed5025e5f5b25b45e11bcc4e3dcde82ee7d1c65cca06d28b",
+  "approved_clip_ids": [
+    "jhu-001",
+    "jhu-002",
+    "jhu-003",
+    "jhu-004",
+    "jhu-005",
+    "jhu-006",
+    "jhu-007",
+    "jhu-008",
+    "jhu-009",
+    "jhu-010",
+    "jhu-011",
+    "jhu-012",
+    "paho-eval-005",
+    "paho-eval-006",
+    "paho-eval-007",
+    "paho-eval-008",
+    "paho-eval-009",
+    "paho-eval-010",
+    "paho-eval-011",
+    "safe_hands-eval-001",
+    "safe_hands-eval-002",
+    "safe_hands-eval-003",
+    "who-013",
+    "who-014",
+    "who-015",
+    "who-016",
+    "who-017",
+    "who-018",
+    "who-019",
+    "who-020",
+    "who-021",
+    "who-022",
+    "who-023",
+    "who-024",
+    "who-025",
+    "who-026",
+    "who-027"
+  ],
+  "training_approved_clip_ids": [
+    "jhu-001",
+    "jhu-002",
+    "jhu-003",
+    "jhu-004",
+    "jhu-005",
+    "jhu-006",
+    "jhu-007",
+    "jhu-008",
+    "jhu-009",
+    "jhu-010",
+    "jhu-011",
+    "jhu-012",
+    "who-013",
+    "who-014",
+    "who-015",
+    "who-016",
+    "who-017",
+    "who-018",
+    "who-019",
+    "who-020",
+    "who-021",
+    "who-022",
+    "who-023",
+    "who-024",
+    "who-025",
+    "who-026",
+    "who-027"
+  ],
+  "evaluation_only_clip_ids": [
+    "paho-eval-005",
+    "paho-eval-006",
+    "paho-eval-007",
+    "paho-eval-008",
+    "paho-eval-009",
+    "paho-eval-010",
+    "paho-eval-011",
+    "safe_hands-eval-001",
+    "safe_hands-eval-002",
+    "safe_hands-eval-003"
+  ],
+  "training_label_approval_unchanged": true,
+  "visual_review": {
+    "training_sample_step_seconds": 0.5,
+    "evaluation_sample_step_seconds": 0.25,
+    "last_frame_included": true,
+    "continuous_playback": false,
+    "review_sheets": [
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/test_reserved-01.jpg",
+        "sha256": "3a1fbac8e1ad360fd203398198687a30f88d97e60d93b24fed9c82023dea6c61",
+        "frames": [
+          {
+            "id": "paho-eval-005",
+            "output_index": 0,
+            "source_time_seconds": 2.8
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 8,
+            "source_time_seconds": 3.066666666666667
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 15,
+            "source_time_seconds": 3.3
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 23,
+            "source_time_seconds": 3.566666666666667
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 30,
+            "source_time_seconds": 3.8
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 38,
+            "source_time_seconds": 4.066666666666666
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 45,
+            "source_time_seconds": 4.3
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 53,
+            "source_time_seconds": 4.566666666666666
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 60,
+            "source_time_seconds": 4.8
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 68,
+            "source_time_seconds": 5.066666666666666
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 75,
+            "source_time_seconds": 5.3
+          },
+          {
+            "id": "paho-eval-005",
+            "output_index": 83,
+            "source_time_seconds": 5.566666666666666
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/test_reserved-01.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/test_reserved-02.jpg",
+        "sha256": "eb213baad473c55292d833d2d4c52ca6a9e98814bc02f6d711b316011ef302ed",
+        "frames": [
+          {
+            "id": "paho-eval-005",
+            "output_index": 86,
+            "source_time_seconds": 5.666666666666667
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 0,
+            "source_time_seconds": 10.8
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 8,
+            "source_time_seconds": 11.066666666666666
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 15,
+            "source_time_seconds": 11.3
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 23,
+            "source_time_seconds": 11.566666666666666
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 30,
+            "source_time_seconds": 11.8
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 38,
+            "source_time_seconds": 12.066666666666666
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 45,
+            "source_time_seconds": 12.3
+          },
+          {
+            "id": "paho-eval-006",
+            "output_index": 53,
+            "source_time_seconds": 12.566666666666666
+          },
+          {
+            "id": "paho-eval-007",
+            "output_index": 0,
+            "source_time_seconds": 13.5
+          },
+          {
+            "id": "paho-eval-007",
+            "output_index": 8,
+            "source_time_seconds": 13.766666666666667
+          },
+          {
+            "id": "paho-eval-007",
+            "output_index": 15,
+            "source_time_seconds": 14.0
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/test_reserved-02.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/test_reserved-03.jpg",
+        "sha256": "e8f7f9803385a2b78b6618c67199303e12ede4432b0ff4ea020175c728770781",
+        "frames": [
+          {
+            "id": "paho-eval-007",
+            "output_index": 23,
+            "source_time_seconds": 14.266666666666667
+          },
+          {
+            "id": "paho-eval-007",
+            "output_index": 30,
+            "source_time_seconds": 14.5
+          },
+          {
+            "id": "paho-eval-007",
+            "output_index": 38,
+            "source_time_seconds": 14.766666666666667
+          },
+          {
+            "id": "paho-eval-008",
+            "output_index": 0,
+            "source_time_seconds": 18.5
+          },
+          {
+            "id": "paho-eval-008",
+            "output_index": 8,
+            "source_time_seconds": 18.766666666666666
+          },
+          {
+            "id": "paho-eval-008",
+            "output_index": 15,
+            "source_time_seconds": 19.0
+          },
+          {
+            "id": "paho-eval-008",
+            "output_index": 23,
+            "source_time_seconds": 19.266666666666666
+          },
+          {
+            "id": "paho-eval-008",
+            "output_index": 30,
+            "source_time_seconds": 19.5
+          },
+          {
+            "id": "paho-eval-008",
+            "output_index": 38,
+            "source_time_seconds": 19.766666666666666
+          },
+          {
+            "id": "paho-eval-008",
+            "output_index": 44,
+            "source_time_seconds": 19.966666666666665
+          },
+          {
+            "id": "paho-eval-009",
+            "output_index": 0,
+            "source_time_seconds": 26.1
+          },
+          {
+            "id": "paho-eval-009",
+            "output_index": 8,
+            "source_time_seconds": 26.366666666666667
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/test_reserved-03.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/test_reserved-04.jpg",
+        "sha256": "1cff52b78729b147e9ee74b9a25c927f36466f917232403ac6dab754d706a3c1",
+        "frames": [
+          {
+            "id": "paho-eval-009",
+            "output_index": 15,
+            "source_time_seconds": 26.6
+          },
+          {
+            "id": "paho-eval-009",
+            "output_index": 23,
+            "source_time_seconds": 26.866666666666667
+          },
+          {
+            "id": "paho-eval-009",
+            "output_index": 30,
+            "source_time_seconds": 27.1
+          },
+          {
+            "id": "paho-eval-009",
+            "output_index": 38,
+            "source_time_seconds": 27.366666666666667
+          },
+          {
+            "id": "paho-eval-009",
+            "output_index": 45,
+            "source_time_seconds": 27.6
+          },
+          {
+            "id": "paho-eval-009",
+            "output_index": 53,
+            "source_time_seconds": 27.866666666666667
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 0,
+            "source_time_seconds": 29.5
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 8,
+            "source_time_seconds": 29.766666666666666
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 15,
+            "source_time_seconds": 30.0
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 23,
+            "source_time_seconds": 30.266666666666666
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 30,
+            "source_time_seconds": 30.5
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 38,
+            "source_time_seconds": 30.766666666666666
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/test_reserved-04.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/test_reserved-05.jpg",
+        "sha256": "40550aaa223ad9664d101de51dba187aa4e459a202cb00a11480197692bbdeef",
+        "frames": [
+          {
+            "id": "paho-eval-010",
+            "output_index": 45,
+            "source_time_seconds": 31.0
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 53,
+            "source_time_seconds": 31.266666666666666
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 60,
+            "source_time_seconds": 31.5
+          },
+          {
+            "id": "paho-eval-010",
+            "output_index": 68,
+            "source_time_seconds": 31.766666666666666
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 0,
+            "source_time_seconds": 40.1
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 8,
+            "source_time_seconds": 40.36666666666667
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 15,
+            "source_time_seconds": 40.6
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 23,
+            "source_time_seconds": 40.86666666666667
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 30,
+            "source_time_seconds": 41.1
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 38,
+            "source_time_seconds": 41.36666666666667
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 45,
+            "source_time_seconds": 41.6
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 53,
+            "source_time_seconds": 41.86666666666667
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/test_reserved-05.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/test_reserved-06.jpg",
+        "sha256": "f411351f7783634f37ed9fb880a1d98e4a3c053a407347b9eb825db45d7ded94",
+        "frames": [
+          {
+            "id": "paho-eval-011",
+            "output_index": 60,
+            "source_time_seconds": 42.1
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 68,
+            "source_time_seconds": 42.36666666666667
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 75,
+            "source_time_seconds": 42.6
+          },
+          {
+            "id": "paho-eval-011",
+            "output_index": 83,
+            "source_time_seconds": 42.86666666666667
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/test_reserved-06.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-01.jpg",
+        "sha256": "15fb331dd2b248f3b793f098c61f46e704a61fef004d6f48f38553a0b2b47ddc",
+        "frames": [
+          {
+            "id": "who-013",
+            "output_index": 0,
+            "source_time_seconds": 6.24
+          },
+          {
+            "id": "who-013",
+            "output_index": 13,
+            "source_time_seconds": 6.76
+          },
+          {
+            "id": "who-013",
+            "output_index": 25,
+            "source_time_seconds": 7.24
+          },
+          {
+            "id": "who-013",
+            "output_index": 38,
+            "source_time_seconds": 7.76
+          },
+          {
+            "id": "who-013",
+            "output_index": 50,
+            "source_time_seconds": 8.24
+          },
+          {
+            "id": "who-013",
+            "output_index": 63,
+            "source_time_seconds": 8.76
+          },
+          {
+            "id": "who-013",
+            "output_index": 73,
+            "source_time_seconds": 9.16
+          },
+          {
+            "id": "who-014",
+            "output_index": 0,
+            "source_time_seconds": 13.68
+          },
+          {
+            "id": "who-014",
+            "output_index": 13,
+            "source_time_seconds": 14.2
+          },
+          {
+            "id": "who-014",
+            "output_index": 25,
+            "source_time_seconds": 14.68
+          },
+          {
+            "id": "who-014",
+            "output_index": 35,
+            "source_time_seconds": 15.08
+          },
+          {
+            "id": "who-015",
+            "output_index": 0,
+            "source_time_seconds": 15.92
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-01.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-02.jpg",
+        "sha256": "fc50c38ce46688396d49e77aa098449eb3ebd2750955485b6d93a0c7eccdca67",
+        "frames": [
+          {
+            "id": "who-015",
+            "output_index": 13,
+            "source_time_seconds": 16.44
+          },
+          {
+            "id": "who-015",
+            "output_index": 25,
+            "source_time_seconds": 16.92
+          },
+          {
+            "id": "who-015",
+            "output_index": 38,
+            "source_time_seconds": 17.44
+          },
+          {
+            "id": "who-015",
+            "output_index": 50,
+            "source_time_seconds": 17.92
+          },
+          {
+            "id": "who-015",
+            "output_index": 63,
+            "source_time_seconds": 18.44
+          },
+          {
+            "id": "who-015",
+            "output_index": 75,
+            "source_time_seconds": 18.92
+          },
+          {
+            "id": "who-015",
+            "output_index": 88,
+            "source_time_seconds": 19.44
+          },
+          {
+            "id": "who-015",
+            "output_index": 92,
+            "source_time_seconds": 19.6
+          },
+          {
+            "id": "who-016",
+            "output_index": 0,
+            "source_time_seconds": 20.56
+          },
+          {
+            "id": "who-016",
+            "output_index": 13,
+            "source_time_seconds": 21.08
+          },
+          {
+            "id": "who-016",
+            "output_index": 25,
+            "source_time_seconds": 21.56
+          },
+          {
+            "id": "who-016",
+            "output_index": 38,
+            "source_time_seconds": 22.08
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-02.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-03.jpg",
+        "sha256": "eb079b8dfb49c9ebf0b89e9f67c54c94b1e53a0ed037c02a6bc2c602e27150bd",
+        "frames": [
+          {
+            "id": "who-016",
+            "output_index": 50,
+            "source_time_seconds": 22.56
+          },
+          {
+            "id": "who-016",
+            "output_index": 63,
+            "source_time_seconds": 23.08
+          },
+          {
+            "id": "who-017",
+            "output_index": 0,
+            "source_time_seconds": 23.92
+          },
+          {
+            "id": "who-017",
+            "output_index": 13,
+            "source_time_seconds": 24.44
+          },
+          {
+            "id": "who-017",
+            "output_index": 25,
+            "source_time_seconds": 24.92
+          },
+          {
+            "id": "who-017",
+            "output_index": 38,
+            "source_time_seconds": 25.44
+          },
+          {
+            "id": "who-017",
+            "output_index": 50,
+            "source_time_seconds": 25.92
+          },
+          {
+            "id": "who-017",
+            "output_index": 63,
+            "source_time_seconds": 26.44
+          },
+          {
+            "id": "who-017",
+            "output_index": 75,
+            "source_time_seconds": 26.92
+          },
+          {
+            "id": "who-017",
+            "output_index": 88,
+            "source_time_seconds": 27.44
+          },
+          {
+            "id": "who-017",
+            "output_index": 100,
+            "source_time_seconds": 27.92
+          },
+          {
+            "id": "who-017",
+            "output_index": 113,
+            "source_time_seconds": 28.44
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-03.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-04.jpg",
+        "sha256": "67a0764e73ae175427a5619257d45474e90b999be2e9fdb9e42f12034f558130",
+        "frames": [
+          {
+            "id": "who-017",
+            "output_index": 125,
+            "source_time_seconds": 28.92
+          },
+          {
+            "id": "who-017",
+            "output_index": 138,
+            "source_time_seconds": 29.44
+          },
+          {
+            "id": "who-018",
+            "output_index": 0,
+            "source_time_seconds": 30.08
+          },
+          {
+            "id": "who-018",
+            "output_index": 13,
+            "source_time_seconds": 30.6
+          },
+          {
+            "id": "who-018",
+            "output_index": 25,
+            "source_time_seconds": 31.08
+          },
+          {
+            "id": "who-018",
+            "output_index": 38,
+            "source_time_seconds": 31.6
+          },
+          {
+            "id": "who-018",
+            "output_index": 50,
+            "source_time_seconds": 32.08
+          },
+          {
+            "id": "who-018",
+            "output_index": 62,
+            "source_time_seconds": 32.56
+          },
+          {
+            "id": "who-019",
+            "output_index": 0,
+            "source_time_seconds": 33.64
+          },
+          {
+            "id": "who-019",
+            "output_index": 13,
+            "source_time_seconds": 34.16
+          },
+          {
+            "id": "who-019",
+            "output_index": 25,
+            "source_time_seconds": 34.64
+          },
+          {
+            "id": "who-019",
+            "output_index": 38,
+            "source_time_seconds": 35.16
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-04.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-05.jpg",
+        "sha256": "21bca266c24dd145eaecf05f9a9203dc89b9377e19e06ff83734cad91c0519af",
+        "frames": [
+          {
+            "id": "who-019",
+            "output_index": 50,
+            "source_time_seconds": 35.64
+          },
+          {
+            "id": "who-019",
+            "output_index": 63,
+            "source_time_seconds": 36.16
+          },
+          {
+            "id": "who-019",
+            "output_index": 66,
+            "source_time_seconds": 36.28
+          },
+          {
+            "id": "who-020",
+            "output_index": 0,
+            "source_time_seconds": 37.24
+          },
+          {
+            "id": "who-020",
+            "output_index": 13,
+            "source_time_seconds": 37.76
+          },
+          {
+            "id": "who-020",
+            "output_index": 25,
+            "source_time_seconds": 38.24
+          },
+          {
+            "id": "who-020",
+            "output_index": 38,
+            "source_time_seconds": 38.76
+          },
+          {
+            "id": "who-020",
+            "output_index": 50,
+            "source_time_seconds": 39.24
+          },
+          {
+            "id": "who-020",
+            "output_index": 63,
+            "source_time_seconds": 39.76
+          },
+          {
+            "id": "who-020",
+            "output_index": 74,
+            "source_time_seconds": 40.2
+          },
+          {
+            "id": "who-021",
+            "output_index": 0,
+            "source_time_seconds": 41.28
+          },
+          {
+            "id": "who-021",
+            "output_index": 13,
+            "source_time_seconds": 41.8
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-05.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-06.jpg",
+        "sha256": "bf054582d1a97db2517873c8a453e663c8abdc76ae9581660277d4294398dac8",
+        "frames": [
+          {
+            "id": "who-021",
+            "output_index": 25,
+            "source_time_seconds": 42.28
+          },
+          {
+            "id": "who-021",
+            "output_index": 38,
+            "source_time_seconds": 42.8
+          },
+          {
+            "id": "who-021",
+            "output_index": 50,
+            "source_time_seconds": 43.28
+          },
+          {
+            "id": "who-021",
+            "output_index": 58,
+            "source_time_seconds": 43.6
+          },
+          {
+            "id": "who-022",
+            "output_index": 0,
+            "source_time_seconds": 44.72
+          },
+          {
+            "id": "who-022",
+            "output_index": 13,
+            "source_time_seconds": 45.24
+          },
+          {
+            "id": "who-022",
+            "output_index": 25,
+            "source_time_seconds": 45.72
+          },
+          {
+            "id": "who-022",
+            "output_index": 38,
+            "source_time_seconds": 46.24
+          },
+          {
+            "id": "who-022",
+            "output_index": 50,
+            "source_time_seconds": 46.72
+          },
+          {
+            "id": "who-022",
+            "output_index": 58,
+            "source_time_seconds": 47.04
+          },
+          {
+            "id": "who-023",
+            "output_index": 0,
+            "source_time_seconds": 48.04
+          },
+          {
+            "id": "who-023",
+            "output_index": 13,
+            "source_time_seconds": 48.56
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-06.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-07.jpg",
+        "sha256": "b3f12fc48980531e9fead7b90e818c70fb82252722fea372b78066903b8a5526",
+        "frames": [
+          {
+            "id": "who-023",
+            "output_index": 25,
+            "source_time_seconds": 49.04
+          },
+          {
+            "id": "who-023",
+            "output_index": 38,
+            "source_time_seconds": 49.56
+          },
+          {
+            "id": "who-023",
+            "output_index": 45,
+            "source_time_seconds": 49.84
+          },
+          {
+            "id": "who-024",
+            "output_index": 0,
+            "source_time_seconds": 50.64
+          },
+          {
+            "id": "who-024",
+            "output_index": 13,
+            "source_time_seconds": 51.16
+          },
+          {
+            "id": "who-024",
+            "output_index": 25,
+            "source_time_seconds": 51.64
+          },
+          {
+            "id": "who-024",
+            "output_index": 38,
+            "source_time_seconds": 52.16
+          },
+          {
+            "id": "who-024",
+            "output_index": 50,
+            "source_time_seconds": 52.64
+          },
+          {
+            "id": "who-024",
+            "output_index": 58,
+            "source_time_seconds": 52.96
+          },
+          {
+            "id": "who-025",
+            "output_index": 0,
+            "source_time_seconds": 53.92
+          },
+          {
+            "id": "who-025",
+            "output_index": 13,
+            "source_time_seconds": 54.44
+          },
+          {
+            "id": "who-025",
+            "output_index": 25,
+            "source_time_seconds": 54.92
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-07.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-08.jpg",
+        "sha256": "31e2773351bf2f8ed15c22c8fa29b75d44b75b7d189579880f748b3e5dafcd5e",
+        "frames": [
+          {
+            "id": "who-025",
+            "output_index": 38,
+            "source_time_seconds": 55.44
+          },
+          {
+            "id": "who-025",
+            "output_index": 50,
+            "source_time_seconds": 55.92
+          },
+          {
+            "id": "who-025",
+            "output_index": 63,
+            "source_time_seconds": 56.44
+          },
+          {
+            "id": "who-025",
+            "output_index": 75,
+            "source_time_seconds": 56.92
+          },
+          {
+            "id": "who-025",
+            "output_index": 88,
+            "source_time_seconds": 57.44
+          },
+          {
+            "id": "who-025",
+            "output_index": 100,
+            "source_time_seconds": 57.92
+          },
+          {
+            "id": "who-025",
+            "output_index": 113,
+            "source_time_seconds": 58.44
+          },
+          {
+            "id": "who-025",
+            "output_index": 125,
+            "source_time_seconds": 58.92
+          },
+          {
+            "id": "who-025",
+            "output_index": 138,
+            "source_time_seconds": 59.44
+          },
+          {
+            "id": "who-025",
+            "output_index": 150,
+            "source_time_seconds": 59.92
+          },
+          {
+            "id": "who-025",
+            "output_index": 163,
+            "source_time_seconds": 60.44
+          },
+          {
+            "id": "who-025",
+            "output_index": 175,
+            "source_time_seconds": 60.92
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-08.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-09.jpg",
+        "sha256": "59a5f257bce6dbbb26434a3ae68a6f503c8db807700ec284e05fb8eb62fc45d8",
+        "frames": [
+          {
+            "id": "who-025",
+            "output_index": 179,
+            "source_time_seconds": 61.08
+          },
+          {
+            "id": "who-026",
+            "output_index": 0,
+            "source_time_seconds": 64.96
+          },
+          {
+            "id": "who-026",
+            "output_index": 13,
+            "source_time_seconds": 65.48
+          },
+          {
+            "id": "who-026",
+            "output_index": 25,
+            "source_time_seconds": 65.96
+          },
+          {
+            "id": "who-026",
+            "output_index": 26,
+            "source_time_seconds": 66.0
+          },
+          {
+            "id": "who-027",
+            "output_index": 0,
+            "source_time_seconds": 67.12
+          },
+          {
+            "id": "who-027",
+            "output_index": 13,
+            "source_time_seconds": 67.64
+          },
+          {
+            "id": "who-027",
+            "output_index": 25,
+            "source_time_seconds": 68.12
+          },
+          {
+            "id": "who-027",
+            "output_index": 32,
+            "source_time_seconds": 68.4
+          },
+          {
+            "id": "jhu-001",
+            "output_index": 0,
+            "source_time_seconds": 8.041366666666667
+          },
+          {
+            "id": "jhu-001",
+            "output_index": 15,
+            "source_time_seconds": 8.541866666666667
+          },
+          {
+            "id": "jhu-001",
+            "output_index": 30,
+            "source_time_seconds": 9.042366666666666
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-09.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-10.jpg",
+        "sha256": "b58fc2dfe0e4eebd33acf5c228c0221f8a0107fbff9fe28a9f68260a7f7d159e",
+        "frames": [
+          {
+            "id": "jhu-001",
+            "output_index": 45,
+            "source_time_seconds": 9.542866666666667
+          },
+          {
+            "id": "jhu-001",
+            "output_index": 60,
+            "source_time_seconds": 10.043366666666667
+          },
+          {
+            "id": "jhu-001",
+            "output_index": 75,
+            "source_time_seconds": 10.543866666666666
+          },
+          {
+            "id": "jhu-001",
+            "output_index": 90,
+            "source_time_seconds": 11.044366666666667
+          },
+          {
+            "id": "jhu-001",
+            "output_index": 93,
+            "source_time_seconds": 11.144466666666666
+          },
+          {
+            "id": "jhu-002",
+            "output_index": 0,
+            "source_time_seconds": 11.978633333333333
+          },
+          {
+            "id": "jhu-002",
+            "output_index": 15,
+            "source_time_seconds": 12.479133333333333
+          },
+          {
+            "id": "jhu-002",
+            "output_index": 30,
+            "source_time_seconds": 12.979633333333334
+          },
+          {
+            "id": "jhu-002",
+            "output_index": 45,
+            "source_time_seconds": 13.480133333333333
+          },
+          {
+            "id": "jhu-002",
+            "output_index": 60,
+            "source_time_seconds": 13.980633333333333
+          },
+          {
+            "id": "jhu-002",
+            "output_index": 75,
+            "source_time_seconds": 14.481133333333334
+          },
+          {
+            "id": "jhu-002",
+            "output_index": 90,
+            "source_time_seconds": 14.981633333333333
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-10.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-11.jpg",
+        "sha256": "10e42c3e2704493271ab604e2e5aee7141dacd00b1769694a3e09ced53690f27",
+        "frames": [
+          {
+            "id": "jhu-002",
+            "output_index": 96,
+            "source_time_seconds": 15.181833333333334
+          },
+          {
+            "id": "jhu-003",
+            "output_index": 0,
+            "source_time_seconds": 16.049366666666668
+          },
+          {
+            "id": "jhu-003",
+            "output_index": 15,
+            "source_time_seconds": 16.549866666666667
+          },
+          {
+            "id": "jhu-003",
+            "output_index": 30,
+            "source_time_seconds": 17.050366666666665
+          },
+          {
+            "id": "jhu-003",
+            "output_index": 45,
+            "source_time_seconds": 17.550866666666668
+          },
+          {
+            "id": "jhu-003",
+            "output_index": 60,
+            "source_time_seconds": 18.051366666666667
+          },
+          {
+            "id": "jhu-003",
+            "output_index": 61,
+            "source_time_seconds": 18.084733333333332
+          },
+          {
+            "id": "jhu-004",
+            "output_index": 0,
+            "source_time_seconds": 19.7197
+          },
+          {
+            "id": "jhu-004",
+            "output_index": 15,
+            "source_time_seconds": 20.2202
+          },
+          {
+            "id": "jhu-004",
+            "output_index": 30,
+            "source_time_seconds": 20.7207
+          },
+          {
+            "id": "jhu-004",
+            "output_index": 45,
+            "source_time_seconds": 21.2212
+          },
+          {
+            "id": "jhu-004",
+            "output_index": 60,
+            "source_time_seconds": 21.7217
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-11.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-12.jpg",
+        "sha256": "164e3f156dbab162a613a5a4dc8bcda2107c9fa8d80ea1cd3810e5032b99d412",
+        "frames": [
+          {
+            "id": "jhu-004",
+            "output_index": 75,
+            "source_time_seconds": 22.2222
+          },
+          {
+            "id": "jhu-004",
+            "output_index": 89,
+            "source_time_seconds": 22.689333333333334
+          },
+          {
+            "id": "jhu-005",
+            "output_index": 0,
+            "source_time_seconds": 23.6236
+          },
+          {
+            "id": "jhu-005",
+            "output_index": 15,
+            "source_time_seconds": 24.1241
+          },
+          {
+            "id": "jhu-005",
+            "output_index": 30,
+            "source_time_seconds": 24.6246
+          },
+          {
+            "id": "jhu-005",
+            "output_index": 45,
+            "source_time_seconds": 25.1251
+          },
+          {
+            "id": "jhu-005",
+            "output_index": 60,
+            "source_time_seconds": 25.6256
+          },
+          {
+            "id": "jhu-005",
+            "output_index": 75,
+            "source_time_seconds": 26.1261
+          },
+          {
+            "id": "jhu-005",
+            "output_index": 84,
+            "source_time_seconds": 26.4264
+          },
+          {
+            "id": "jhu-006",
+            "output_index": 0,
+            "source_time_seconds": 27.360666666666667
+          },
+          {
+            "id": "jhu-006",
+            "output_index": 15,
+            "source_time_seconds": 27.861166666666666
+          },
+          {
+            "id": "jhu-006",
+            "output_index": 30,
+            "source_time_seconds": 28.361666666666668
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-12.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-13.jpg",
+        "sha256": "9a2cc731953ec2a0ec30854c9cea0f64a7017dbb4493d0ff50df901ab771e58f",
+        "frames": [
+          {
+            "id": "jhu-006",
+            "output_index": 45,
+            "source_time_seconds": 28.862166666666667
+          },
+          {
+            "id": "jhu-006",
+            "output_index": 60,
+            "source_time_seconds": 29.362666666666666
+          },
+          {
+            "id": "jhu-006",
+            "output_index": 75,
+            "source_time_seconds": 29.863166666666668
+          },
+          {
+            "id": "jhu-006",
+            "output_index": 79,
+            "source_time_seconds": 29.99663333333333
+          },
+          {
+            "id": "jhu-007",
+            "output_index": 0,
+            "source_time_seconds": 30.864166666666666
+          },
+          {
+            "id": "jhu-007",
+            "output_index": 15,
+            "source_time_seconds": 31.36466666666667
+          },
+          {
+            "id": "jhu-007",
+            "output_index": 30,
+            "source_time_seconds": 31.865166666666667
+          },
+          {
+            "id": "jhu-007",
+            "output_index": 45,
+            "source_time_seconds": 32.36566666666667
+          },
+          {
+            "id": "jhu-007",
+            "output_index": 60,
+            "source_time_seconds": 32.866166666666665
+          },
+          {
+            "id": "jhu-007",
+            "output_index": 61,
+            "source_time_seconds": 32.89953333333333
+          },
+          {
+            "id": "jhu-008",
+            "output_index": 0,
+            "source_time_seconds": 33.900533333333335
+          },
+          {
+            "id": "jhu-008",
+            "output_index": 15,
+            "source_time_seconds": 34.40103333333333
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-13.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-14.jpg",
+        "sha256": "d97565eba4d3ed85fbae5205a0acabc1a0f08be710cb35167409dea5cb17ddf7",
+        "frames": [
+          {
+            "id": "jhu-008",
+            "output_index": 30,
+            "source_time_seconds": 34.90153333333333
+          },
+          {
+            "id": "jhu-008",
+            "output_index": 45,
+            "source_time_seconds": 35.402033333333335
+          },
+          {
+            "id": "jhu-008",
+            "output_index": 47,
+            "source_time_seconds": 35.46876666666667
+          },
+          {
+            "id": "jhu-009",
+            "output_index": 0,
+            "source_time_seconds": 36.302933333333335
+          },
+          {
+            "id": "jhu-009",
+            "output_index": 15,
+            "source_time_seconds": 36.80343333333333
+          },
+          {
+            "id": "jhu-009",
+            "output_index": 30,
+            "source_time_seconds": 37.30393333333333
+          },
+          {
+            "id": "jhu-009",
+            "output_index": 45,
+            "source_time_seconds": 37.804433333333336
+          },
+          {
+            "id": "jhu-009",
+            "output_index": 60,
+            "source_time_seconds": 38.30493333333333
+          },
+          {
+            "id": "jhu-009",
+            "output_index": 68,
+            "source_time_seconds": 38.571866666666665
+          },
+          {
+            "id": "jhu-010",
+            "output_index": 0,
+            "source_time_seconds": 39.40603333333333
+          },
+          {
+            "id": "jhu-010",
+            "output_index": 15,
+            "source_time_seconds": 39.906533333333336
+          },
+          {
+            "id": "jhu-010",
+            "output_index": 30,
+            "source_time_seconds": 40.40703333333333
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-14.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-15.jpg",
+        "sha256": "704595caff7c36ca87fccd31cdd03d0d1e7830898d08014e0ca6dbc4c3d5bd7f",
+        "frames": [
+          {
+            "id": "jhu-010",
+            "output_index": 45,
+            "source_time_seconds": 40.90753333333333
+          },
+          {
+            "id": "jhu-010",
+            "output_index": 60,
+            "source_time_seconds": 41.408033333333336
+          },
+          {
+            "id": "jhu-010",
+            "output_index": 75,
+            "source_time_seconds": 41.90853333333333
+          },
+          {
+            "id": "jhu-010",
+            "output_index": 77,
+            "source_time_seconds": 41.97526666666667
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 0,
+            "source_time_seconds": 43.676966666666665
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 15,
+            "source_time_seconds": 44.17746666666667
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 30,
+            "source_time_seconds": 44.67796666666667
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 45,
+            "source_time_seconds": 45.178466666666665
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 60,
+            "source_time_seconds": 45.67896666666667
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 75,
+            "source_time_seconds": 46.17946666666667
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 90,
+            "source_time_seconds": 46.679966666666665
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 105,
+            "source_time_seconds": 47.18046666666667
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-15.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/train_development-16.jpg",
+        "sha256": "617dc294fa4dc61151df5f5e1b884d4afb69b7b7673e86309609531602fc5911",
+        "frames": [
+          {
+            "id": "jhu-011",
+            "output_index": 120,
+            "source_time_seconds": 47.68096666666667
+          },
+          {
+            "id": "jhu-011",
+            "output_index": 135,
+            "source_time_seconds": 48.181466666666665
+          },
+          {
+            "id": "jhu-012",
+            "output_index": 0,
+            "source_time_seconds": 59.059
+          },
+          {
+            "id": "jhu-012",
+            "output_index": 15,
+            "source_time_seconds": 59.5595
+          },
+          {
+            "id": "jhu-012",
+            "output_index": 25,
+            "source_time_seconds": 59.893166666666666
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared/train_development-16.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/validation_development-01.jpg",
+        "sha256": "3b4e20465eeddf95440e57a24493b2bcd2cff9b3d354d5f9961c790ef119adb5",
+        "frames": [
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 0,
+            "source_time_seconds": 9.008291666666667
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 6,
+            "source_time_seconds": 9.258541666666666
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 12,
+            "source_time_seconds": 9.508791666666667
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 18,
+            "source_time_seconds": 9.759041666666667
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 24,
+            "source_time_seconds": 10.009291666666666
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 30,
+            "source_time_seconds": 10.259541666666667
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 36,
+            "source_time_seconds": 10.509791666666667
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 42,
+            "source_time_seconds": 10.760041666666666
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 48,
+            "source_time_seconds": 11.010291666666667
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 54,
+            "source_time_seconds": 11.260541666666667
+          },
+          {
+            "id": "safe_hands-eval-001",
+            "output_index": 59,
+            "source_time_seconds": 11.469083333333334
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 0,
+            "source_time_seconds": 17.016291666666667
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared-final/validation_development-01.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/validation_development-02.jpg",
+        "sha256": "4471dfc68ff429e03a47a75ba51d7030ab707b6ae95a626f0410681c912c7529",
+        "frames": [
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 6,
+            "source_time_seconds": 17.266541666666665
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 12,
+            "source_time_seconds": 17.516791666666666
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 18,
+            "source_time_seconds": 17.767041666666668
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 24,
+            "source_time_seconds": 18.017291666666665
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 30,
+            "source_time_seconds": 18.267541666666666
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 36,
+            "source_time_seconds": 18.517791666666668
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 42,
+            "source_time_seconds": 18.768041666666665
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 48,
+            "source_time_seconds": 19.018291666666666
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 54,
+            "source_time_seconds": 19.268541666666668
+          },
+          {
+            "id": "safe_hands-eval-002",
+            "output_index": 57,
+            "source_time_seconds": 19.393666666666668
+          },
+          {
+            "id": "safe_hands-eval-003",
+            "output_index": 0,
+            "source_time_seconds": 24.732333333333333
+          },
+          {
+            "id": "safe_hands-eval-003",
+            "output_index": 6,
+            "source_time_seconds": 24.982583333333334
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared-final/validation_development-02.jpg"
+      },
+      {
+        "path": "videos/review/text-clean-v1/prepared-release/validation_development-03.jpg",
+        "sha256": "96804ab4326587d7df99fa739e89019c2747431ff82d3d06d5a8f472fbb6587a",
+        "frames": [
+          {
+            "id": "safe_hands-eval-003",
+            "output_index": 12,
+            "source_time_seconds": 25.232833333333332
+          },
+          {
+            "id": "safe_hands-eval-003",
+            "output_index": 18,
+            "source_time_seconds": 25.483083333333333
+          }
+        ],
+        "review_basis": "Identical SHA-256 to the visually inspected working sheet",
+        "prior_reviewed_path": "videos/review/text-clean-v1/prepared-final/validation_development-03.jpg"
+      }
+    ],
+    "rechecked_after_final_footer_fix": [
+      "train_development-14.jpg",
+      "train_development-15.jpg"
+    ],
+    "finding": "No instructional captions visible in reviewed prepared samples; discriminating contact evidence remains visible for selected action clips. Uniform JHU y=904 footer mask covers the complete two-line caption.",
+    "scope": "Sampled semantic visual inspection; exhaustive pixel and timing verification is recorded separately."
+  },
+  "preparation_review_sha256": "c4911a3fda4ca99448768561283041d97d96d7dfc6e2393a46e021183e32142c",
+  "input_policy": "Only decoded pixels are model inputs. IDs, source clock, captions, reference evidence and procedure order are audit metadata, not features.",
+  "split_policy": "Fit only WHO/JHU train_development. Safe Hands validation_development is evaluation only. PAHO test_reserved is reserved evaluation only; never fit or tune on it.",
+  "limitations": [
+    "One performance per evaluation split; incomplete class coverage.",
+    "Assistant sampled review, not independent human confirmation.",
+    "No anatomical-side, precise-boundary, duration, bilateral-completion or compliance targets.",
+    "No deployment-camera evaluation."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "experiment": "jhu_reviewed_excerpts_v1",
+  "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+  "native_fps": 29.97002997002997,
+  "native_frame_size": [
+    1920,
+    1080
+  ],
+  "duration_seconds": 60.2,
+  "original_seconds_offset": 9.6,
+  "controls": {
+    "model_name": "Qwen3-VL-32B-Instruct",
+    "frame_size": [
+      576,
+      320
+    ],
+    "fps": 2,
+    "min_pixels_per_frame": 131072,
+    "max_pixels_per_frame": 196608,
+    "max_input_tokens": 6000,
+    "quantization": "NF4 double quantization, BF16 compute",
+    "dtype": "bfloat16",
+    "device_map": {
+      "": 0
+    },
+    "attention": "sdpa",
+    "generation": {
+      "max_new_tokens": 1536,
+      "do_sample": false
+    },
+    "original_seconds_offset": 9.6,
+    "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c",
+    "task": "one action per excerpt; no boundary discovery"
+  },
+  "excerpts": [
+    {
+      "id": "J01",
+      "start": 2.5,
+      "end": 4.5
+    },
+    {
+      "id": "J02",
+      "start": 8.5,
+      "end": 10.5
+    },
+    {
+      "id": "J03",
+      "start": 12.5,
+      "end": 14.5
+    },
+    {
+      "id": "J04",
+      "start": 16.5,
+      "end": 17.5
+    },
+    {
+      "id": "J05",
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "id": "J06",
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "id": "J07",
+      "start": 28.0,
+      "end": 29.0
+    },
+    {
+      "id": "J08",
+      "start": 31.5,
+      "end": 32.5
+    },
+    {
+      "id": "J09",
+      "start": 36.5,
+      "end": 37.5
+    },
+    {
+      "id": "J10",
+      "start": 40.0,
+      "end": 41.0
+    },
+    {
+      "id": "J11",
+      "start": 44.0,
+      "end": 47.0
+    },
+    {
+      "id": "J12",
+      "start": 51.0,
+      "end": 54.0
+    },
+    {
+      "id": "J13",
+      "start": 59.0,
+      "end": 60.0
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WHO clip · Annotation review</title>
+<style>
+:root{font-family:system-ui,-apple-system,sans-serif;color:#172b32;background:#f2f5f4;--green:#146b5c;--line:#d7e1dd}*{box-sizing:border-box}body{margin:0}header{padding:24px 30px;background:#fff;border-bottom:1px solid var(--line)}h1{font-size:26px;letter-spacing:-.7px;margin:5px 0 10px}p{line-height:1.5;margin:8px 0}.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--green);font-weight:750}.sub{color:#52656d;font-size:14px}.intro{max-width:960px}main{max-width:1500px;margin:auto;padding:22px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(315px,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}video{display:block;width:100%;max-height:480px;background:#101919;border-radius:8px}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}button,select,input,textarea{font:inherit}button{cursor:pointer;border:1px solid #bdcfca;border-radius:7px;padding:9px 12px;background:white;color:#173e36}button:hover{background:#edf5f2}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #78c8bd;outline-offset:2px}button.primary{background:var(--green);color:white;border-color:var(--green)}button.amber{background:#fff3d8;border-color:#ddc087;color:#70500b}button:disabled{opacity:.5;cursor:default}.time{font-variant-numeric:tabular-nums;font-size:13px;color:#52656d}.small{font-size:12px;color:#52656d}.banner{background:#fff5df;border-left:3px solid #cca252;border-radius:4px;padding:10px 12px;font-size:14px}.fieldgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.wide{grid-column:1/-1}label.field{display:block;font-size:13px;color:#405a60;font-weight:650}label.field input,label.field select,label.field textarea{display:block;width:100%;margin-top:6px;padding:8px;border:1px solid #bdcfca;border-radius:6px;background:#fff;color:#172b32}textarea{min-height:65px;resize:vertical}h2{font-size:19px;margin:0 0 10px}h3{font-size:14px;margin:14px 0 5px}.segmentlist{max-height:640px;overflow:auto;display:grid;gap:7px;margin-top:12px}.segment{display:block;text-align:left;padding:12px;line-height:1.35;width:100%;background:#fff}.segment.selected{border:2px solid var(--green);padding:11px;background:#f0f8f5}.rowtop{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#62736e;margin-bottom:4px}.segtitle{font-size:14px;font-weight:650}.pill{font-size:10px;border-radius:12px;background:#f0f2f2;padding:2px 6px}.pill.priority{background:#fff0ce;color:#735100}.pill.confirmed{background:#dcf3e7;color:#176649}.pill.needs_help{background:#fde7e1;color:#903b22}.progress{height:6px;background:#e7eeeb;border-radius:3px;overflow:hidden;margin:12px 0}.progress div{height:100%;background:var(--green)}#feedback{min-height:22px;font-size:13px;color:#176649}.error{color:#a02b20!important}.inlinecheck{font-size:13px;display:flex;gap:6px;align-items:center}.footer{padding:0 30px 24px;max-width:1500px;margin:auto;color:#52656d;font-size:12px}details{font-size:13px;margin:12px 0}summary{cursor:pointer;font-weight:650}.topline{display:flex;justify-content:space-between;gap:8px;align-items:center}#empty{font-size:13px;color:#52656d}#mediaError{display:none}.status{font-size:13px}@media(max-width:900px){main{grid-template-columns:1fr;padding:12px}header{padding:20px}.segmentlist{max-height:360px}}@media(max-width:500px){.fieldgrid{grid-template-columns:1fr}.wide{grid-column:auto}.controls button{padding:8px}.card{padding:12px}}
+</style>
+</head>
+<body>
+<header><div class="intro"><div class="eyebrow">Argus · WHO pilot · 71 seconds</div><h1>A draft to check, one segment at a time.</h1><p>Play each segment, confirm the visible action, or choose <strong>Needs help</strong>. The amber items deserve a closer look. You can leave anatomical side as <strong>unknown</strong>.</p><p class="sub">When finished, choose <strong>Download review</strong> and attach the JSON file in our chat. No Hopper commands are needed.</p></div></header>
+<main>
+<section>
+<div class="card"><video id="video" controls playsinline preload="metadata" src="../trimmed/pilot/01_who_handwash.mp4"></video>
+<p id="mediaError" class="banner">The clip could not load. Keep this page in videos/review beside the videos/trimmed folder, or use the launch command in the review guide.</p>
+<div class="controls"><button id="play" class="primary">Play segment</button><button id="context">Play with context</button><button id="backFrame" title="Move back approximately one native frame">−1 frame</button><button id="forwardFrame" title="Move forward approximately one native frame">+1 frame</button><label class="small">Speed <select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label><label class="inlinecheck"><input id="loop" type="checkbox">Loop</label></div>
+<div class="time" id="clock">Clip 0.00 s · Original 10.00 s</div></div>
+<div class="card"><div class="topline"><h2 id="selectedTitle"></h2><span id="selectedStatus" class="status"></span></div>
+<p class="small" id="selectedTime"></p><p id="question" class="banner"></p>
+<h3>Draft evidence</h3><p id="evidence" class="sub"></p>
+<div class="fieldgrid">
+<label class="field wide">Visible action<select id="action"></select></label>
+<label class="field">Anatomical side<select id="side"><option value="unknown">Unknown / not established</option><option value="left">Left</option><option value="right">Right</option><option value="both">Both</option><option value="not_applicable">Not applicable</option></select></label>
+<label class="field">Hand visibility<select id="visibility"><option value="clear">Clear</option><option value="partial">Partial</option><option value="insufficient">Insufficient</option></select></label>
+<label class="field">Start · clip seconds<input id="start" type="number" min="0" max="71" step="0.01"></label>
+<label class="field">End · clip seconds<input id="end" type="number" min="0" max="71" step="0.01"></label>
+<label class="field wide">Your note (optional)<textarea id="notes" placeholder="Describe what looks different, or say what you cannot tell."></textarea></label></div>
+<p class="small">Changing a boundary also updates its neighbor and returns both to pending review. For a new split or uncertain boundary, leave a note and choose Needs help.</p>
+<div class="controls"><button id="confirm" class="primary">Confirm segment</button><button id="help" class="amber">Needs help</button><button id="previous">Previous</button><button id="next">Next</button></div>
+<div id="feedback" role="status" aria-live="polite"></div>
+</div>
+</section>
+<aside><div class="card"><div class="topline"><h2>Review progress</h2><button id="download" class="primary">Download review</button></div><p id="progressText" class="sub"></p><div class="progress"><div id="progressBar"></div></div><p class="small" id="saveStatus">Changes are saved in this browser. Download a copy before closing.</p>
+<label class="inlinecheck"><input id="priorityOnly" type="checkbox">Show only the 8 closer-look items</label>
+<div id="segmentList" class="segmentlist"></div><p id="empty" hidden>No segments match this filter.</p>
+<details id="exportPanel" hidden><summary>Review JSON · backup copy</summary><p class="small">If no download appears, copy this text and send it in our chat.</p><label class="field">Exported review JSON<textarea id="exportText" readonly rows="6"></textarea></label></details>
+<details><summary>How to judge the draft</summary><p>Confirm what the footage shows. Hidden hands stay unobservable; do not fill a camera cut from the expected handwashing order. For an asymmetric technique, side means the hand receiving that technique. Unknown is acceptable.</p><p>Times are estimates from sampled frames. This edited video does not establish uninterrupted procedure duration, clinical correctness, or an omitted step. Confirmation here does not automatically approve training data.</p><p>To split a technique by hand or add a brief action, write the time and what you see in the note. We can make that edit after you return the review.</p></details>
+<details><summary>Start over</summary><p>This restores the original draft in this browser. Download your review first if you want to keep it.</p><button id="reset">Restore original draft</button></details>
+</div></aside>
+</main><div class="footer">First pass: assistant inspection of 142 sampled frames plus 36 boundary frames. All segments start pending human review. This page works locally and sends no review data to a remote service.</div>
+<script type="application/json" id="draftData">__DRAFT_JSON__</script>
+<script>
+'use strict';
+const draft = JSON.parse(document.getElementById('draftData').textContent);
+const labels = {wet_hands:'Wet hands',apply_soap:'Apply soap',rub_palms:'Rub palms together',rub_dorsum:'Rub back of opposite hand',rub_interlaced_palms:'Rub palms with fingers interlaced',rub_finger_backs:'Rub backs of bent fingers',rub_thumb:'Rub thumb',rub_fingertips:'Rub fingertips in opposite palm',rinse_hands:'Rinse hands',dry_hands:'Dry hands',close_tap_with_towel:'Close tap with towel',idle:'Visible inactivity',transition:'Transition / repositioning',other_action:'Other visible action',insufficient_visibility:'Insufficient visibility'};
+const $ = id => document.getElementById(id), video=$('video');
+const key='argus-review-'+draft.annotation_id+'-'+draft.clip_sha256;
+const clone = value => JSON.parse(JSON.stringify(value));
+let segments=clone(draft.segments), selected=0, playStart=null, playEnd=null;
+function valid(data){
+ if(!Array.isArray(data)||data.length!==draft.segments.length)return false;
+ return data.every((s,i)=>s.id===draft.segments[i].id && Number.isFinite(s.start_seconds)&&Number.isFinite(s.end_seconds)&&s.end_seconds>s.start_seconds && s.start_seconds===(i?data[i-1].end_seconds:0) && s.end_seconds<=draft.duration_seconds && Object.hasOwn(labels,s.action) && ['unknown','left','right','both','not_applicable'].includes(s.side) && ['clear','partial','insufficient'].includes(s.visibility) && ['pending','confirmed','needs_help'].includes(s.review_status) && typeof s.review_notes==='string') && data.at(-1).end_seconds===draft.duration_seconds;
+}
+try {const saved=JSON.parse(localStorage.getItem(key));if(saved&&valid(saved))segments=saved;}catch(e){$('saveStatus').textContent='Browser storage is unavailable. Download your review to keep it.';}
+for(const [value,label] of Object.entries(labels)){const o=document.createElement('option');o.value=value;o.textContent=label;$('action').append(o);}
+function feedback(message,error=false){$('feedback').textContent=message;$('feedback').className=error?'error':'';}
+function save(){try{localStorage.setItem(key,JSON.stringify(segments));$('saveStatus').textContent='Saved in this browser. Download a copy before closing.';}catch(e){$('saveStatus').textContent='Browser storage is unavailable. Download a copy to keep your changes.';}}
+function statusName(s){return {pending:'Pending',confirmed:'Confirmed',needs_help:'Needs help'}[s.review_status];}
+function renderList(){
+ const list=$('segmentList');list.replaceChildren();let shown=0;
+ segments.forEach((s,i)=>{if($('priorityOnly').checked&&!s.priority_review)return;shown++;
+ const b=document.createElement('button');b.className='segment'+(i===selected?' selected':'');b.setAttribute('aria-label',`${s.id}: ${s.start_seconds.toFixed(2)} to ${s.end_seconds.toFixed(2)} seconds, ${labels[s.action]}, ${statusName(s)}`);b.setAttribute('aria-current',i===selected?'true':'false');
+ const top=document.createElement('span');top.className='rowtop';const time=document.createElement('span');time.textContent=`${s.id} · ${s.start_seconds.toFixed(2)}–${s.end_seconds.toFixed(2)} s`;top.append(time);
+ const pill=document.createElement('span');pill.className='pill '+(s.review_status==='pending'&&s.priority_review?'priority':s.review_status);pill.textContent=s.review_status==='pending'&&s.priority_review?'Closer look':statusName(s);top.append(pill);
+ const title=document.createElement('span');title.className='segtitle';title.textContent=labels[s.action];b.append(top,title);b.onclick=()=>select(i,true);list.append(b);});
+ $('empty').hidden=shown>0;const confirmed=segments.filter(s=>s.review_status==='confirmed').length,help=segments.filter(s=>s.review_status==='needs_help').length;
+ $('progressText').textContent=`${confirmed} confirmed · ${help} need help · ${segments.length-confirmed-help} pending`;$('progressBar').style.width=`${(confirmed+help)/segments.length*100}%`;
+}
+function renderDetail(){const s=segments[selected];$('selectedTitle').textContent=`${s.id} · ${labels[s.action]}`;$('selectedStatus').textContent=statusName(s);$('selectedTime').textContent=`Clip ${s.start_seconds.toFixed(2)}–${s.end_seconds.toFixed(2)} s · Original ${(s.start_seconds+10).toFixed(2)}–${(s.end_seconds+10).toFixed(2)} s`;$('question').textContent=s.uncertainty;$('evidence').textContent=s.evidence;$('action').value=s.action;$('side').value=s.side;$('visibility').value=s.visibility;$('start').value=s.start_seconds;$('end').value=s.end_seconds;$('start').disabled=selected===0;$('end').disabled=selected===segments.length-1;$('notes').value=s.review_notes;$('previous').disabled=selected===0;$('next').disabled=selected===segments.length-1;}
+function stop(){video.pause();playStart=null;playEnd=null;}
+function select(i,play=false){stop();selected=i;renderDetail();renderList();feedback('');video.currentTime=segments[i].start_seconds;if(play)playSegment(false);}
+function playSegment(context){const s=segments[selected];playStart=Math.max(0,s.start_seconds-(context?1:0));playEnd=Math.min(draft.duration_seconds,s.end_seconds+(context?1:0));video.currentTime=playStart;video.play().catch(()=>feedback('Use the video play control to start playback.'));}
+$('play').onclick=()=>playSegment(false);$('context').onclick=()=>playSegment(true);
+$('speed').onchange=()=>{video.playbackRate=Number($('speed').value);};
+function step(amount){stop();video.currentTime=Math.min(draft.duration_seconds,Math.max(0,video.currentTime+amount/draft.native_fps));}
+$('backFrame').onclick=()=>step(-1);$('forwardFrame').onclick=()=>step(1);
+video.addEventListener('timeupdate',()=>{$('clock').textContent=`Clip ${video.currentTime.toFixed(2)} s · Original ${(video.currentTime+10).toFixed(2)} s`;if(playEnd!==null && video.currentTime>=playEnd){if($('loop').checked){video.currentTime=playStart;video.play().catch(()=>{});}else{const end=playEnd;stop();video.currentTime=end;}}});
+video.addEventListener('error',()=>{$('mediaError').style.display='block';});
+for(const field of ['action','side','visibility'])$(field).onchange=()=>{const s=segments[selected];s[field]=$(field).value;s.review_status='pending';delete s.reviewed_at;save();renderDetail();renderList();feedback('Change saved. Confirm this segment after checking it.');};
+$('notes').oninput=()=>{segments[selected].review_notes=$('notes').value;save();};
+for(const field of ['start','end'])$(field).onchange=()=>{
+ const s=segments[selected],value=Number($(field).value),copy=clone(segments);const property=field+'_seconds';
+ if($(field).value.trim()===''||!Number.isFinite(value)){renderDetail();feedback('Enter a valid time in seconds.',true);return;}
+ copy[selected][property]=value;
+ if(field==='start'&&selected>0)copy[selected-1].end_seconds=value;
+ if(field==='end'&&selected<segments.length-1)copy[selected+1].start_seconds=value;
+ if(!valid(copy)){renderDetail();feedback('That boundary would remove or overlap a segment. Leave a note if a split or merge is needed.',true);return;}
+ for(const i of [selected,field==='start'?selected-1:selected+1])if(copy[i]){copy[i].review_status='pending';delete copy[i].reviewed_at;}
+ stop();segments=copy;save();renderDetail();renderList();feedback('Boundary and its neighbor updated. Both need confirmation.');
+};
+function review(status){segments[selected].review_status=status;segments[selected].reviewed_at=new Date().toISOString();save();renderDetail();renderList();feedback(status==='confirmed'?'Confirmed. Choose Next to continue.':'Flagged for follow-up. A short note helps; choose Next when ready.');}
+$('confirm').onclick=()=>review('confirmed');$('help').onclick=()=>review('needs_help');$('previous').onclick=()=>select(selected-1);$('next').onclick=()=>select(selected+1);$('priorityOnly').onchange=renderList;
+$('download').onclick=()=>{
+ if(!valid(segments)){feedback('The segment boundaries need correction before export.',true);return;}
+ const exported=clone(draft);exported.review_type='assistant_draft_with_user_review';exported.human_review=segments.every(s=>s.review_status==='confirmed')?'completed':segments.every(s=>s.review_status==='pending')?'pending':'partial';exported.training_approved=false;exported.exported_at=new Date().toISOString();exported.segments=clone(segments).map((s,i)=>({...s,original_proposal:clone(draft.segments[i])}));
+ const exportText=JSON.stringify(exported,null,2)+'\n';$('exportText').value=exportText;$('exportPanel').hidden=false;
+ const blob=new Blob([exportText],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='who-reviewed-annotations.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);feedback('Download requested. Attach who-reviewed-annotations.json in our chat. If no file appears, use the Review JSON backup copy below the segment list.');
+};
+$('reset').onclick=()=>{if(window.confirm('Restore the original draft and remove this browser’s review changes?')){stop();segments=clone(draft.segments);save();select(0);feedback('Original draft restored.');}};
+renderDetail();renderList();
+</script>
+</body></html>

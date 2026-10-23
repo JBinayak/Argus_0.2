@@ -1,0 +1,71 @@
+{
+  "experiment": "pilot-supervised-expanded-v1",
+  "seed": 17,
+  "backbone": "V-JEPA 2.1 ViT-B/16, frozen, final-layer tokens",
+  "checkpoint_url": "https://dl.fbaipublicfiles.com/vjepa2/vjepa2_1_vitb_dist_vitG_384.pt",
+  "frames": 16,
+  "input_size": 384,
+  "sampling": "16 distinct indices uniformly covering the complete approved clip, endpoints included",
+  "spatial_transform": "aspect-preserving bilinear fit into centered 384x384 black canvas; no crop/flip",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "pooling": "concatenate tokenwise mean and population standard deviation",
+  "standardization": "per-feature mean/std from training clips only; std floor 1e-3",
+  "head": "linear 1536-to-9 classifier; trainable bias",
+  "optimizer": "AdamW",
+  "learning_rate": 0.003,
+  "weight_decay": 0.01,
+  "epochs": 250,
+  "batch": "all 62 training clips",
+  "loss": "cross entropy, inverse training class-frequency weights",
+  "selection": "lowest unweighted validation cross entropy; exact ties retain earliest epoch",
+  "comparison": "frozen previous selected head and current-training-majority classifier on the same 19 validation clips; initial head reported separately",
+  "acceptance": "development signal only: validation correct count and represented-class macro F1 strictly exceed both prior head and majority; at least one correct clip in each supported validation class",
+  "trainval_archive_sha256": "11c3554af434ed7057f03132acf7fff0e28854e121c8bc9fed7607ea8776c1d9",
+  "trainval_manifest_sha256": "17081e66a54131ee45b17a2663e48a4c4c589ef7cb5269c70cec672348f3540e",
+  "source_release_sha256": "ea7c106e97febc40d1a99b4972aa9d070dd111634933d0981826b9fd134b2bae",
+  "expansion_archive_sha256": "bccccb2d82e9ed1d5dc03a5ca8c649824bb2402e5fa3783981ca7d46333beb03",
+  "expansion_manifest_sha256": "e9ef4605108a9a41e634872a200929f76eeb66e2d17918e7d7cecc6823b265ea",
+  "previous_head_sha256": "e8c4f8aa323cc23af382a423bcb1be2ba9f7e9f676f273a0dfd00abaaca1043c",
+  "checkpoint_sha256": "848a77c33cc9e6649ed2119c9bea1e2c569bcdab9539ff3e7c02ccc2959ddf4d",
+  "dataset_metadata_sha256": {
+    "base": "de7a0fadd33468207d02c5ec0878f74bfd2c99ba144e305206a8891ccaa19b72",
+    "expansion": "da7ff2f4d9058cd9380c8b0610dc7143a18620627c1ec96a2e92dcc53ce6cd3f"
+  },
+  "expected_counts": {
+    "train_development": 62,
+    "validation_development": 19
+  },
+  "expected_validation_support": {
+    "rub_palms": 5,
+    "rub_dorsum": 4,
+    "rub_interlaced_palms": 1,
+    "rub_finger_backs": 4,
+    "rub_thumb": 5
+  },
+  "input_confounds": "No external metadata features. Native expansion pixels retain clocks/branding and source/camera cues.",
+  "reserved_test_access": false,
+  "hyperparameter_search": false,
+  "scope": "Internal supervised feasibility probe; not backbone fine-tuning or deployment validation.",
+  "classes": [
+    "dry_hands",
+    "insufficient_visibility",
+    "rub_dorsum",
+    "rub_finger_backs",
+    "rub_fingertips",
+    "rub_interlaced_palms",
+    "rub_palms",
+    "rub_thumb",
+    "water_contact"
+  ]
+}

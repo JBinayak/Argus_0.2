@@ -1,0 +1,544 @@
+{
+  "draft_sha256": "f297d703a671a41aafdbcafe4f3a1813c826f510f3068d4e4b5e0623c6f5dfbb",
+  "decision_author": "assistant_under_user_authorization",
+  "review_method": "Assistant inspection of five native-frame samples per selected interior (endpoints and quarter points), alongside publisher human annotations; no model predictions used. This is sampled-frame review, not a new full-video human annotation.",
+  "limitations": [
+    "METC uses one real-time human annotator; latency and residual label noise remain possible.",
+    "Only five sampled frames per candidate were visually reviewed; every output frame is checked for pixel integrity but not semantically reannotated.",
+    "PSKUS hand detail is limited by its wide 320x240 view; two unanimous source annotators are required.",
+    "Collection/site roles are locked, but participant identities and participant independence are not verified.",
+    "Only six rubbing labels are mapped. Source code 0 (other/incorrect) and code 7 (towel tap closure) are excluded.",
+    "No expanded validation interiors qualified for interlaced palms or fingertips. Drying, water and insufficient-visibility gaps remain.",
+    "No side, elapsed-time, order or compliance target is approved. Reserved PAHO test data are untouched."
+  ],
+  "clips": {
+    "edi-019": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 1,
+      "review_row": 1
+    },
+    "edi-048": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses.",
+      "review_page": 1,
+      "review_row": 2
+    },
+    "edi-054": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 1,
+      "review_row": 3
+    },
+    "edi-014": {
+      "decision": "exclude",
+      "reason": "Opposing-palm contact is visible; the dorsum target is not consistently established.",
+      "review_page": 1,
+      "review_row": 4
+    },
+    "edi-016": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 2,
+      "review_row": 1
+    },
+    "edi-010": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses.",
+      "review_page": 2,
+      "review_row": 2
+    },
+    "edi-036": {
+      "decision": "exclude",
+      "reason": "Interlacing cannot be confirmed consistently across the sampled interior.",
+      "review_page": 2,
+      "review_row": 3
+    },
+    "edi-008": {
+      "decision": "exclude",
+      "reason": "The final sample changes contact configuration toward dorsum rubbing.",
+      "review_page": 2,
+      "review_row": 4
+    },
+    "edi-017": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 3,
+      "review_row": 1
+    },
+    "edi-067": {
+      "decision": "exclude",
+      "reason": "Fine contact is ambiguous between thumb clasp and bunched fingertip contact.",
+      "review_page": 3,
+      "review_row": 2
+    },
+    "edi-058": {
+      "decision": "exclude",
+      "reason": "The last sample changes from a thumb clasp to a different palm/finger contact.",
+      "review_page": 3,
+      "review_row": 3
+    },
+    "edi-063": {
+      "decision": "accept",
+      "reason": "Bunched fingertip-to-opposing-palm contact is visible across sampled poses.",
+      "review_page": 3,
+      "review_row": 4
+    },
+    "edi-052": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 4,
+      "review_row": 1
+    },
+    "edi-068": {
+      "decision": "accept",
+      "reason": "Bunched fingertip-to-opposing-palm contact is visible across sampled poses.",
+      "review_page": 4,
+      "review_row": 2
+    },
+    "edi-026": {
+      "decision": "accept",
+      "reason": "Interlaced fingers with opposing-palm contact are visible across sampled poses.",
+      "review_page": 4,
+      "review_row": 3
+    },
+    "edi-051": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 4,
+      "review_row": 4
+    },
+    "edi-062": {
+      "decision": "exclude",
+      "reason": "Thumb-like clasp dominates; fingertip-to-palm evidence is not consistently established.",
+      "review_page": 5,
+      "review_row": 1
+    },
+    "edi-020": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 5,
+      "review_row": 2
+    },
+    "edi-038": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses.",
+      "review_page": 5,
+      "review_row": 3
+    },
+    "edi-049": {
+      "decision": "exclude",
+      "reason": "Hands leave the image before the selected interior ends.",
+      "review_page": 5,
+      "review_row": 4
+    },
+    "edi-047": {
+      "decision": "exclude",
+      "reason": "Early finger-back contact changes to an open-hand contact configuration.",
+      "review_page": 6,
+      "review_row": 1
+    },
+    "edi-059": {
+      "decision": "exclude",
+      "reason": "Sampled contact changes; the thumb target is not consistently established.",
+      "review_page": 6,
+      "review_row": 2
+    },
+    "edi-072": {
+      "decision": "exclude",
+      "reason": "Fine contact is ambiguous across side/grip changes.",
+      "review_page": 6,
+      "review_row": 3
+    },
+    "edi-012": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses.",
+      "review_page": 6,
+      "review_row": 4
+    },
+    "edi-066": {
+      "decision": "accept",
+      "reason": "Bunched fingertip-to-opposing-palm contact is visible across sampled poses.",
+      "review_page": 7,
+      "review_row": 1
+    },
+    "edi-024": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 7,
+      "review_row": 2
+    },
+    "edi-002": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses.",
+      "review_page": 7,
+      "review_row": 3
+    },
+    "edi-007": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses.",
+      "review_page": 7,
+      "review_row": 4
+    },
+    "edi-034": {
+      "decision": "exclude",
+      "reason": "Palms appear to rub with largely parallel fingers; interlacing is not established.",
+      "review_page": 8,
+      "review_row": 1
+    },
+    "edi-022": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 8,
+      "review_row": 2
+    },
+    "edi-035": {
+      "decision": "exclude",
+      "reason": "Sampled interior changes palm/dorsum contact configuration.",
+      "review_page": 8,
+      "review_row": 3
+    },
+    "edi-057": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 8,
+      "review_row": 4
+    },
+    "edi-018": {
+      "decision": "exclude",
+      "reason": "Clasp/rotation is visible but stable dorsum contact cannot be confirmed.",
+      "review_page": 9,
+      "review_row": 1
+    },
+    "edi-005": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses.",
+      "review_page": 9,
+      "review_row": 2
+    },
+    "edi-042": {
+      "decision": "exclude",
+      "reason": "Final sample changes from curled-finger contact to open palms.",
+      "review_page": 9,
+      "review_row": 3
+    },
+    "edi-070": {
+      "decision": "accept",
+      "reason": "Bunched fingertip-to-opposing-palm contact is visible across sampled poses.",
+      "review_page": 9,
+      "review_row": 4
+    },
+    "edi-044": {
+      "decision": "exclude",
+      "reason": "Final sample changes from curled-finger contact to open palms.",
+      "review_page": 10,
+      "review_row": 1
+    },
+    "edi-021": {
+      "decision": "exclude",
+      "reason": "Later samples change away from the initial dorsum contact.",
+      "review_page": 10,
+      "review_row": 2
+    },
+    "edi-050": {
+      "decision": "exclude",
+      "reason": "Later samples show fingertip-to-palm contact rather than thumb clasp.",
+      "review_page": 10,
+      "review_row": 3
+    },
+    "edi-028": {
+      "decision": "exclude",
+      "reason": "Clenched/interlocked grip is visible; palm-to-palm interlacing remains ambiguous.",
+      "review_page": 10,
+      "review_row": 4
+    },
+    "edi-030": {
+      "decision": "exclude",
+      "reason": "Faucet occlusion and changing contact prevent confirmation of palm-to-palm interlacing.",
+      "review_page": 11,
+      "review_row": 1
+    },
+    "edi-029": {
+      "decision": "exclude",
+      "reason": "Interlacing is unclear and the last sample shows separated/open hands.",
+      "review_page": 11,
+      "review_row": 2
+    },
+    "edi-037": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses.",
+      "review_page": 11,
+      "review_row": 3
+    },
+    "edi-060": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 11,
+      "review_row": 4
+    },
+    "edi-071": {
+      "decision": "accept",
+      "reason": "Bunched fingertip-to-opposing-palm contact is visible across sampled poses.",
+      "review_page": 12,
+      "review_row": 1
+    },
+    "edi-027": {
+      "decision": "exclude",
+      "reason": "The relevant hand contact is mostly outside the top of the image.",
+      "review_page": 12,
+      "review_row": 2
+    },
+    "edi-032": {
+      "decision": "exclude",
+      "reason": "Palm-to-palm interlacing is not consistently established across the interior.",
+      "review_page": 12,
+      "review_row": 3
+    },
+    "edi-056": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 12,
+      "review_row": 4
+    },
+    "edi-069": {
+      "decision": "exclude",
+      "reason": "Later samples lose fingertip contact visibility near the image boundary.",
+      "review_page": 13,
+      "review_row": 1
+    },
+    "edi-023": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 13,
+      "review_row": 2
+    },
+    "edi-064": {
+      "decision": "exclude",
+      "reason": "Sampled contact resembles a thumb clasp; fingertip-to-palm evidence is not established.",
+      "review_page": 13,
+      "review_row": 3
+    },
+    "edi-011": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses.",
+      "review_page": 13,
+      "review_row": 4
+    },
+    "edi-013": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 14,
+      "review_row": 1
+    },
+    "edi-039": {
+      "decision": "exclude",
+      "reason": "The last sample changes from curled-finger contact to open fingers.",
+      "review_page": 14,
+      "review_row": 2
+    },
+    "edi-045": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses.",
+      "review_page": 14,
+      "review_row": 3
+    },
+    "edi-053": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 14,
+      "review_row": 4
+    },
+    "edi-061": {
+      "decision": "exclude",
+      "reason": "The faucet occludes fine contact and the final grip is ambiguous for fingertips.",
+      "review_page": 15,
+      "review_row": 1
+    },
+    "edi-025": {
+      "decision": "exclude",
+      "reason": "Contact changes between palm/finger configurations; interlacing is not consistently established.",
+      "review_page": 15,
+      "review_row": 2
+    },
+    "edi-041": {
+      "decision": "exclude",
+      "reason": "The last sample changes from curled-finger contact to open hands.",
+      "review_page": 15,
+      "review_row": 3
+    },
+    "edi-004": {
+      "decision": "exclude",
+      "reason": "Later samples change away from the initial opposing-palm contact.",
+      "review_page": 15,
+      "review_row": 4
+    },
+    "edi-015": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses.",
+      "review_page": 16,
+      "review_row": 1
+    },
+    "edi-033": {
+      "decision": "exclude",
+      "reason": "The palms have largely parallel fingers in later samples; interlacing is not consistently visible.",
+      "review_page": 16,
+      "review_row": 2
+    },
+    "edi-043": {
+      "decision": "exclude",
+      "reason": "Later samples change from curled-finger contact to open fingers.",
+      "review_page": 16,
+      "review_row": 3
+    },
+    "edi-040": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses.",
+      "review_page": 16,
+      "review_row": 4
+    },
+    "edi-055": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses.",
+      "review_page": 17,
+      "review_row": 1
+    },
+    "edi-065": {
+      "decision": "exclude",
+      "reason": "The interior changes from a thumb-like clasp toward bunched fingertip contact.",
+      "review_page": 17,
+      "review_row": 2
+    },
+    "edi-046": {
+      "decision": "exclude",
+      "reason": "The last two samples change from curled-finger contact to open palms.",
+      "review_page": 17,
+      "review_row": 3
+    },
+    "edi-001": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses.",
+      "review_page": 17,
+      "review_row": 4
+    },
+    "edi-031": {
+      "decision": "exclude",
+      "reason": "Motion blur and changing contact prevent consistent confirmation of palm-to-palm interlacing.",
+      "review_page": 18,
+      "review_row": 1
+    },
+    "edi-009": {
+      "decision": "exclude",
+      "reason": "Later samples change from opposing palms toward dorsum contact.",
+      "review_page": 18,
+      "review_row": 2
+    },
+    "edi-006": {
+      "decision": "exclude",
+      "reason": "Hands are separated in multiple samples; opposing-palm contact does not persist.",
+      "review_page": 18,
+      "review_row": 3
+    },
+    "edi-003": {
+      "decision": "exclude",
+      "reason": "The later grip changes and opposing-palm contact is not consistently established.",
+      "review_page": 18,
+      "review_row": 4
+    },
+    "edi-076": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 19,
+      "review_row": 1
+    },
+    "edi-078": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 19,
+      "review_row": 2
+    },
+    "edi-084": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 19,
+      "review_row": 3
+    },
+    "edi-080": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 19,
+      "review_row": 4
+    },
+    "edi-077": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 20,
+      "review_row": 1
+    },
+    "edi-088": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 20,
+      "review_row": 2
+    },
+    "edi-079": {
+      "decision": "accept",
+      "reason": "Palm-over-opposing-hand-back contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 20,
+      "review_row": 3
+    },
+    "edi-087": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 20,
+      "review_row": 4
+    },
+    "edi-074": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 21,
+      "review_row": 1
+    },
+    "edi-083": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 21,
+      "review_row": 2
+    },
+    "edi-086": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 21,
+      "review_row": 3
+    },
+    "edi-082": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 21,
+      "review_row": 4
+    },
+    "edi-085": {
+      "decision": "accept",
+      "reason": "A thumb clasp is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 22,
+      "review_row": 1
+    },
+    "edi-075": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 22,
+      "review_row": 2
+    },
+    "edi-073": {
+      "decision": "accept",
+      "reason": "Opposing-palm contact is visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 22,
+      "review_row": 3
+    },
+    "edi-081": {
+      "decision": "accept",
+      "reason": "Curled finger backs against the opposing palm are visible across sampled poses. Fine detail is limited by the wide view; the source has two unanimous human annotations.",
+      "review_page": 22,
+      "review_row": 4
+    }
+  }
+}

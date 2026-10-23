@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "experiment": "who_gemini_app_excerpts_v1",
+  "reviewed_client_date": "2026-10-08",
+  "generated_utc": "2026-10-08T16:53:39.733211+00:00",
+  "status": "app_responses_validated_development_diagnostic_scored",
+  "training_approved": false,
+  "model": "Gemini app 3.1 Pro (UI label; server revision unverified)",
+  "summary": {
+    "valid_responses": 9,
+    "total_excerpts": 9,
+    "rubbing_correct": 2,
+    "rubbing_excerpts": 5,
+    "remaining_three_correct": 1,
+    "hidden_correct_abstentions": 2,
+    "hidden_excerpts": 2,
+    "hidden_action_credit_excerpts": 0,
+    "other_controls_correct": 2,
+    "other_control_excerpts": 2,
+    "total_correct": 6,
+    "recovered_excerpt_ids": [
+      "E01"
+    ],
+    "regressed_excerpt_ids": [
+      "E03"
+    ]
+  },
+  "qwen_summary": {
+    "valid_responses": 9,
+    "total_excerpts": 9,
+    "rubbing_correct": 2,
+    "rubbing_excerpts": 5,
+    "previously_missed_techniques_correct": 1,
+    "previously_missed_technique_excerpts": 4,
+    "hidden_correct_abstentions": 2,
+    "hidden_excerpts": 2,
+    "hidden_action_credit_excerpts": 0,
+    "other_controls_correct": 2,
+    "other_control_excerpts": 2
+  },
+  "rows": [
+    {
+      "id": "E01",
+      "start": 49,
+      "end": 52,
+      "action": "rub_fingertips",
+      "reference_segment": "WHO-RETURN-15",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_fingertips",
+        "visibility": "clear",
+        "evidence": "Fingertips of one hand are visibly rubbing and rotating against the palm of the other hand.",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "raw_response_sha256": "e59fb3d557d33ac86260cb4a4c00863d68770740e1d595b3636cc1d6eb4a6a8e",
+      "qwen_prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "one hand rubbing the back of the other hand with interlaced fingers and visible motion",
+        "uncertainty": ""
+      },
+      "qwen_correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E02",
+      "start": 30,
+      "end": 32,
+      "action": "insufficient_visibility",
+      "reference_segment": "WHO-RETURN-09",
+      "group": "hidden",
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "Hands are completely out of frame.",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "raw_response_sha256": "e1fdbfef9b4e0f4a4db1ada127fcea60f9570cad5ffd1c36e301c783d8e7297d",
+      "qwen_prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "hands are not visible in the frame",
+        "uncertainty": ""
+      },
+      "qwen_correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E03",
+      "start": 16,
+      "end": 19,
+      "action": "rub_palms",
+      "reference_segment": "WHO-RETURN-07",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "right palm rubbing the back of the left hand",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "raw_response_sha256": "baf06b58a1f4f87f6c59e96ec2165b1a9d99f3b14b4054ae019cd2db352607fe",
+      "qwen_prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "palms are in contact and rubbing each other with visible motion",
+        "uncertainty": ""
+      },
+      "qwen_correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E04",
+      "start": 6,
+      "end": 9,
+      "action": "water_contact",
+      "reference_segment": "WHO-RETURN-03",
+      "group": "other",
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "Hands are visibly positioned under and touching the running water stream.",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "raw_response_sha256": "460bc24ae5e1eb31609c95822c4d2c6c3114200c86da60a6bf100cf8abf88e10",
+      "qwen_prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly touching the running water stream from the faucet",
+        "uncertainty": ""
+      },
+      "qwen_correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E05",
+      "start": 42,
+      "end": 45,
+      "action": "rub_thumb",
+      "reference_segment": "WHO-RETURN-13",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "one palm is visibly rubbing the back of the other hand with fingers interlaced",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "raw_response_sha256": "81fedcd185eed66b83c5a77d89f87caafbd835a1af2a3666eee6e06c9cb67c7f",
+      "qwen_prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "both hands are visibly rubbing palms together with soap foam present",
+        "uncertainty": ""
+      },
+      "qwen_correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E06",
+      "start": 0,
+      "end": 3,
+      "action": "other_action",
+      "reference_segment": "WHO-RETURN-01",
+      "group": "other",
+      "prediction": {
+        "action": "other_action",
+        "visibility": "clear",
+        "evidence": "Person entering the room and walking towards the sinks.",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "raw_response_sha256": "ace4bff4ce0acd197bec42d1ad66d55f35dfe03bacb7768772f2b3f365be5322",
+      "qwen_prediction": {
+        "action": "other_action",
+        "visibility": "clear",
+        "evidence": "woman walks toward sinks and reaches toward faucet, indicating tap operation",
+        "uncertainty": ""
+      },
+      "qwen_correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E07",
+      "start": 35,
+      "end": 38,
+      "action": "rub_finger_backs",
+      "reference_segment": "WHO-RETURN-11",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_interlaced_palms",
+        "visibility": "clear",
+        "evidence": "palms are together and rubbing with fingers interlaced",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "raw_response_sha256": "0e3c007537f8c97bb7769f153a7487f617d68dd5e1289f8e16b07acd77fbd00a",
+      "qwen_prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "hands are actively rubbing together with visible foam, palms facing each other",
+        "uncertainty": ""
+      },
+      "qwen_correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E08",
+      "start": 14,
+      "end": 15,
+      "action": "insufficient_visibility",
+      "reference_segment": "WHO-RETURN-06",
+      "group": "hidden",
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "The person's hands are completely out of the camera frame, hiding any action.",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "raw_response_sha256": "1f15b3d4a511c5087619f0d18387cb716977a64924394d7d9a101e3a28783adc",
+      "qwen_prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "only a portion of a person's torso and a sink are visible; hands are not in view",
+        "uncertainty": ""
+      },
+      "qwen_correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E09",
+      "start": 22,
+      "end": 25,
+      "action": "rub_dorsum",
+      "reference_segment": "WHO-RETURN-08",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "Right palm rubbing the back of the left hand with fingers interlaced.",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "raw_response_sha256": "39e558d3dfc7808ad0bf02ab6874b4454c18a14eccf14f4cb1a1160f711df428",
+      "qwen_prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "one hand rubbing the back of the other hand with fingers interlaced",
+        "uncertainty": ""
+      },
+      "qwen_correct": true,
+      "hidden_action_credit": false
+    }
+  ],
+  "input_sha256": {
+    "manifest": "172418f9ec4542f7c2e606321a690dd25c7072c9f81f17ab163374c479c692f1",
+    "responses": "fba8c3d905b931fe4505907c0d0b74b8ed5389b996d15072b75a458555be0672",
+    "prompt": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c",
+    "reference": "0bfd4bba3bca2ae027a86bcc34415ad766ccf4b463c14088dc5f2cb0b9a0d730",
+    "source_reference": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b",
+    "qwen_evaluation": "4647591b631c9aab6198a29f8e6a06794f8485139fceb5f26043dbca02f4ab6d",
+    "evaluator": "fa4964296b8d95f9f49ae25734b2ee7c0bf0aaa0c0dffa659dfa22f61d7730c9"
+  },
+  "limitations": [
+    "App video sampling, resizing, model revision and generation settings are opaque.",
+    "RGB to YUV420 conversion changes pixels; MP4 inputs are not Qwen input tensors.",
+    "Compare selected development examples, not held-out accuracy or isolated model quality.",
+    "Local RGB samples differ from recorded Hopper RGB hashes; exact cross-machine pixels remain unresolved.",
+    "Responses captured from app accessibility text, not a server API export.",
+    "One prior-inspected development example per supported rubbing class; references pending adjudication.",
+    "No latency, cost or GPU-memory comparison; app/backend resource measurements unavailable.",
+    "Interlaced-palms recall, bilateral coverage and full-video timing are unscored."
+  ]
+}

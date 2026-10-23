@@ -1,0 +1,1039 @@
+{
+  "schema_version": 1,
+  "experiment": "jhu_caption_visibility_v1",
+  "status": "verified_and_scored",
+  "training_approved": false,
+  "generated_utc": "2026-10-09T20:01:39.950649+00:00",
+  "summaries": {
+    "full_original": {
+      "valid": 13,
+      "total": 13,
+      "correct": 10,
+      "rubbing_correct": 7,
+      "rubbing_total": 9,
+      "fingertips_correct": 0,
+      "fingertips_total": 2,
+      "hidden_correct": 0,
+      "hidden_total": 1,
+      "other_correct": 3,
+      "other_total": 3
+    },
+    "masked_original": {
+      "valid": 13,
+      "total": 13,
+      "correct": 4,
+      "rubbing_correct": 0,
+      "rubbing_total": 9,
+      "fingertips_correct": 0,
+      "fingertips_total": 2,
+      "hidden_correct": 1,
+      "hidden_total": 1,
+      "other_correct": 3,
+      "other_total": 3
+    },
+    "full_visibility": {
+      "valid": 13,
+      "total": 13,
+      "correct": 10,
+      "rubbing_correct": 7,
+      "rubbing_total": 9,
+      "fingertips_correct": 0,
+      "fingertips_total": 2,
+      "hidden_correct": 0,
+      "hidden_total": 1,
+      "other_correct": 3,
+      "other_total": 3
+    },
+    "masked_visibility": {
+      "valid": 13,
+      "total": 13,
+      "correct": 4,
+      "rubbing_correct": 0,
+      "rubbing_total": 9,
+      "fingertips_correct": 0,
+      "fingertips_total": 2,
+      "hidden_correct": 1,
+      "hidden_total": 1,
+      "other_correct": 3,
+      "other_total": 3
+    }
+  },
+  "paired_changes": {
+    "mask_original": {
+      "from": "full_original",
+      "to": "masked_original",
+      "gained": [
+        "J13"
+      ],
+      "lost": [
+        "J02",
+        "J03",
+        "J04",
+        "J05",
+        "J06",
+        "J07",
+        "J08"
+      ],
+      "action_changed": [
+        "J02",
+        "J03",
+        "J04",
+        "J05",
+        "J06",
+        "J07",
+        "J08",
+        "J09",
+        "J10",
+        "J13"
+      ]
+    },
+    "mask_visibility": {
+      "from": "full_visibility",
+      "to": "masked_visibility",
+      "gained": [
+        "J13"
+      ],
+      "lost": [
+        "J02",
+        "J03",
+        "J04",
+        "J05",
+        "J06",
+        "J07",
+        "J08"
+      ],
+      "action_changed": [
+        "J02",
+        "J03",
+        "J04",
+        "J05",
+        "J06",
+        "J07",
+        "J08",
+        "J09",
+        "J10",
+        "J13"
+      ]
+    },
+    "prompt_full": {
+      "from": "full_original",
+      "to": "full_visibility",
+      "gained": [],
+      "lost": [],
+      "action_changed": []
+    },
+    "prompt_masked": {
+      "from": "masked_original",
+      "to": "masked_visibility",
+      "gained": [],
+      "lost": [],
+      "action_changed": []
+    }
+  },
+  "fresh_control_action_matches_prior": 13,
+  "rows": [
+    {
+      "id": "J01",
+      "condition": "full_original",
+      "start": 2.5,
+      "end": 4.5,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly touching the running water stream from the faucet",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J01",
+      "condition": "masked_original",
+      "start": 2.5,
+      "end": 4.5,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under the running water stream, with fingers moving through the flow",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J01",
+      "condition": "full_visibility",
+      "start": 2.5,
+      "end": 4.5,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly touching the running water stream from the faucet",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J01",
+      "condition": "masked_visibility",
+      "start": 2.5,
+      "end": 4.5,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly placed under the running water stream from the faucet",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J02",
+      "condition": "masked_original",
+      "start": 8.5,
+      "end": 10.5,
+      "expected": "rub_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly moving under the running water stream, with fingers spread and palms facing each other, indicating direct contact with the water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J02",
+      "condition": "full_visibility",
+      "start": 8.5,
+      "end": 10.5,
+      "expected": "rub_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "palms are in direct contact with visible rubbing motion under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J02",
+      "condition": "masked_visibility",
+      "start": 8.5,
+      "end": 10.5,
+      "expected": "rub_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly moving under the running water stream, with fingers spread and palms facing each other, indicating direct contact with the water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J02",
+      "condition": "full_original",
+      "start": 8.5,
+      "end": 10.5,
+      "expected": "rub_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "palms are in direct contact and rubbing motion is visible",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J03",
+      "condition": "full_visibility",
+      "start": 12.5,
+      "end": 14.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "right palm rubbing over left hand's dorsum with interlaced fingers, visible under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J03",
+      "condition": "masked_visibility",
+      "start": 12.5,
+      "end": 14.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under running water stream with foam present, indicating direct contact with water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J03",
+      "condition": "full_original",
+      "start": 12.5,
+      "end": 14.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "right palm rubbing over left hand's dorsum with interlaced fingers, visible under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J03",
+      "condition": "masked_original",
+      "start": 12.5,
+      "end": 14.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under the running water stream with foam present, indicating direct contact with water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J04",
+      "condition": "masked_visibility",
+      "start": 16.5,
+      "end": 17.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under the running water stream with fingers spread and moving, indicating direct contact with water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J04",
+      "condition": "full_original",
+      "start": 16.5,
+      "end": 17.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "right palm rubbing left hand's dorsum with interlaced fingers, visible under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J04",
+      "condition": "masked_original",
+      "start": 16.5,
+      "end": 17.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under the running water stream with fingers spread and moving, indicating direct contact with water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J04",
+      "condition": "full_visibility",
+      "start": 16.5,
+      "end": 17.5,
+      "expected": "rub_dorsum",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "right palm rubbing left hand's dorsum with interlaced fingers, visible under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J05",
+      "condition": "full_original",
+      "start": 20.0,
+      "end": 22.0,
+      "expected": "rub_interlaced_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_interlaced_palms",
+        "visibility": "clear",
+        "evidence": "palms are together with fingers interlaced and rubbing motion is visible",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J05",
+      "condition": "masked_original",
+      "start": 20.0,
+      "end": 22.0,
+      "expected": "rub_interlaced_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "backs of bent fingers are being rubbed against the opposing palm with visible motion",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J05",
+      "condition": "full_visibility",
+      "start": 20.0,
+      "end": 22.0,
+      "expected": "rub_interlaced_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_interlaced_palms",
+        "visibility": "clear",
+        "evidence": "palms are together with fingers interlaced and rubbing motion is visible",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J05",
+      "condition": "masked_visibility",
+      "start": 20.0,
+      "end": 22.0,
+      "expected": "rub_interlaced_palms",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "hands are interlaced with fingers bent and backs of fingers rubbing against the opposing palm, with visible foam and motion",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J06",
+      "condition": "masked_original",
+      "start": 24.0,
+      "end": 26.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "hands are actively rubbing palms together with visible foam and motion",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J06",
+      "condition": "full_visibility",
+      "start": 24.0,
+      "end": 26.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "backs of fingers are bent and rubbed against the opposing palm with interlocked fingers, visible in motion",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J06",
+      "condition": "masked_visibility",
+      "start": 24.0,
+      "end": 26.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "hands are visibly rubbing palms together with soap foam present",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J06",
+      "condition": "full_original",
+      "start": 24.0,
+      "end": 26.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "backs of fingers are bent and rubbed against the opposing palm with fingers interlocked",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J07",
+      "condition": "full_visibility",
+      "start": 28.0,
+      "end": 29.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "backs of fingers are bent and rubbed against the opposing palm with interlocked fingers",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J07",
+      "condition": "masked_visibility",
+      "start": 28.0,
+      "end": 29.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "hands are visibly rubbing palms together with foam present",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J07",
+      "condition": "full_original",
+      "start": 28.0,
+      "end": 29.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "backs of fingers are bent and rubbed against the opposing palm with interlocked fingers",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J07",
+      "condition": "masked_original",
+      "start": 28.0,
+      "end": 29.0,
+      "expected": "rub_finger_backs",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "hands are actively rubbing palms together with visible foam and motion",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J08",
+      "condition": "masked_visibility",
+      "start": 31.5,
+      "end": 32.5,
+      "expected": "rub_thumb",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under running water stream with foam present, indicating direct contact",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J08",
+      "condition": "full_original",
+      "start": 31.5,
+      "end": 32.5,
+      "expected": "rub_thumb",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_thumb",
+        "visibility": "clear",
+        "evidence": "left thumb clasped in right palm with rotational rubbing motion, and vice versa, under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J08",
+      "condition": "masked_original",
+      "start": 31.5,
+      "end": 32.5,
+      "expected": "rub_thumb",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under a running water stream with foam present, indicating direct contact with water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J08",
+      "condition": "full_visibility",
+      "start": 31.5,
+      "end": 32.5,
+      "expected": "rub_thumb",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_thumb",
+        "visibility": "clear",
+        "evidence": "left thumb clasped in right palm with rotational rubbing motion, and vice versa, under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J09",
+      "condition": "full_original",
+      "start": 36.5,
+      "end": 37.5,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "right hand's clasp fingers rubbing back-and-forth against left palm, with visible motion and foam",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J09",
+      "condition": "masked_original",
+      "start": 36.5,
+      "end": 37.5,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "both hands are visible with palms rubbing together, producing foam, under running water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J09",
+      "condition": "full_visibility",
+      "start": 36.5,
+      "end": 37.5,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "right hand's clasp fingers rubbing back-and-forth against left palm, with visible motion and foam",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J09",
+      "condition": "masked_visibility",
+      "start": 36.5,
+      "end": 37.5,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "both hands are visible with palms facing each other and rubbing motion, producing foam",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J10",
+      "condition": "masked_original",
+      "start": 40.0,
+      "end": 41.0,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under a running water stream with foam present, indicating direct contact with water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J10",
+      "condition": "full_visibility",
+      "start": 40.0,
+      "end": 41.0,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "fingers of one hand are bent and rubbed against the palm of the other hand, with visible rubbing motion and foam",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J10",
+      "condition": "masked_visibility",
+      "start": 40.0,
+      "end": 41.0,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly under a running water stream with foam present, indicating direct contact with water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J10",
+      "condition": "full_original",
+      "start": 40.0,
+      "end": 41.0,
+      "expected": "rub_fingertips",
+      "group": "rubbing",
+      "valid": true,
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "fingers of one hand are bent and rubbed against the palm of the other hand, with visible rubbing motion and foam",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J11",
+      "condition": "full_visibility",
+      "start": 44.0,
+      "end": 47.0,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly moving under the running water stream, with fingers and palms in direct contact with the water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J11",
+      "condition": "masked_visibility",
+      "start": 44.0,
+      "end": 47.0,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly moving under the running water stream, with fingers and palms in contact with the water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J11",
+      "condition": "full_original",
+      "start": 44.0,
+      "end": 47.0,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly moving under the running water stream, with fingers and palms in direct contact with the water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J11",
+      "condition": "masked_original",
+      "start": 44.0,
+      "end": 47.0,
+      "expected": "water_contact",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly moving under the running water stream, with fingers and palms in direct contact with the water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J12",
+      "condition": "masked_visibility",
+      "start": 51.0,
+      "end": 54.0,
+      "expected": "dry_hands",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "dry_hands",
+        "visibility": "clear",
+        "evidence": "hands actively rubbing with a brown paper towel, indicating drying motion",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J12",
+      "condition": "full_original",
+      "start": 51.0,
+      "end": 54.0,
+      "expected": "dry_hands",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "dry_hands",
+        "visibility": "clear",
+        "evidence": "hands are actively rubbing with a single-use towel, removing water",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J12",
+      "condition": "masked_original",
+      "start": 51.0,
+      "end": 54.0,
+      "expected": "dry_hands",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "dry_hands",
+        "visibility": "clear",
+        "evidence": "hands actively rubbing with a brown paper towel, indicating drying motion",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J12",
+      "condition": "full_visibility",
+      "start": 51.0,
+      "end": 54.0,
+      "expected": "dry_hands",
+      "group": "other",
+      "valid": true,
+      "prediction": {
+        "action": "dry_hands",
+        "visibility": "clear",
+        "evidence": "hands are visibly being dried with a single-use paper towel, with motion consistent with drying",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J13",
+      "condition": "full_original",
+      "start": 59.0,
+      "end": 60.0,
+      "expected": "insufficient_visibility",
+      "group": "hidden",
+      "valid": true,
+      "prediction": {
+        "action": "idle",
+        "visibility": "clear",
+        "evidence": "no hands are visible in the frame; the sink and faucet are stationary with no interaction",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J13",
+      "condition": "masked_original",
+      "start": 59.0,
+      "end": 60.0,
+      "expected": "insufficient_visibility",
+      "group": "hidden",
+      "valid": true,
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "no hands or relevant actions are visible in the frame",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    },
+    {
+      "id": "J13",
+      "condition": "full_visibility",
+      "start": 59.0,
+      "end": 60.0,
+      "expected": "insufficient_visibility",
+      "group": "hidden",
+      "valid": true,
+      "prediction": {
+        "action": "idle",
+        "visibility": "clear",
+        "evidence": "no hands are visible in the frame; sink and faucet are stationary with no motion or interaction",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": false
+    },
+    {
+      "id": "J13",
+      "condition": "masked_visibility",
+      "start": 59.0,
+      "end": 60.0,
+      "expected": "insufficient_visibility",
+      "group": "hidden",
+      "valid": true,
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "no hands are visible in the frame; only the sink, faucet, and instructional poster are shown",
+        "uncertainty": ""
+      },
+      "error": null,
+      "correct": true
+    }
+  ],
+  "resources": {
+    "model_load_seconds": 41.782135002024006,
+    "generation_seconds_total": 76.4250670450856,
+    "preprocessing_seconds_total": 1.299366810824722,
+    "peak_allocated_gib": 18.975462913513184,
+    "peak_reserved_gib": 19.376953125
+  },
+  "input_sha256": {
+    "run": "6206ae09f824d43fec2435b144785e83693acf733d528eef203dec6876ff5c6d",
+    "prior_run": "86038b099ccd870d24994dfbbf190238acc710d910050d9c9518a8b94a21e7ca",
+    "packet_manifest": "09f652ab4e9b1d547c8b4a208f8f04d24357c572546837bf80b2d0a1d6c36a7c",
+    "reference": "79c7966ad9ad8b711a13589c1143d3aad8e7094f6b3ab6667a581afe588e52c3"
+  },
+  "checks": {
+    "raw_responses_verified": 52,
+    "captured_pngs_verified": 176,
+    "paired_pixels_exact": true
+  },
+  "limitations": "Selected development test; bottom-footer masking also removes scene/hand pixels within that band. Pixels above row 268 are unchanged. Other scene text remains. One hidden control cannot establish general abstention reliability. Invalid/truncated outputs never receive correct-label or abstention credit. No automatic-label approval, bilateral/compliance scoring or held-out accuracy."
+}

@@ -1,0 +1,21 @@
+{
+  "audit": "pilot-probe-audit-v1",
+  "status": "methods_frozen_before_array_analysis",
+  "result_manifest_sha256": "43002f5b9763ad33df919f846d64d628774a49d3500fb512b4a46ee9f345d6c9",
+  "previous_features_sha256": "e1c3aa8b6d5b0fd853e90971ad6933bc411d8b2ae97d81ae7ce9f86d286a765e",
+  "scope": "Diagnose saved expanded-run features and exactly reenact its recorded first update. No encoder inference, candidate model selection or hyperparameter search.",
+  "methods": [
+    "Verify all result files, approved row order, labels, roles and training-only standardization.",
+    "Reconstruct CPU head RNG via the unchanged encoder constructor; require all initial predictions/losses and selected epoch-1 parameters to match.",
+    "Compare original 30 cached feature vectors to the first probe.",
+    "Measure standardized source centers, outside-training-range fractions and shared-action source/within-source distances.",
+    "Use fixed RMS Euclidean nearest neighbors with whole-recording exclusion on training: all, within-source and across-source candidate sets; disclose unsupported target classes.",
+    "Inspect already-used validation nearest training neighbors descriptively; do not use them to choose a candidate.",
+    "Fit two-component PCA on training features only; project validation.",
+    "Account for per-target training gradients and the actual first-step logit change under the observed AdamW preconditioner, with explicit decay, floating-point residual and cancellation limits."
+  ],
+  "parameter_search": false,
+  "candidate_models_fitted": 0,
+  "reserved_test_accessed": false,
+  "unchanged_releases_and_run": true
+}

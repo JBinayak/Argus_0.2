@@ -1,0 +1,36 @@
+{
+  "reason": "Working-draft media refined by visual QA before release. Originals, friend submissions and training approvals are unchanged.",
+  "excluded_evaluation_candidates": {
+    "rejected_candidates": [
+      {
+        "id": "safe_hands-eval-004",
+        "range_seconds": [
+          26.8,
+          27.6
+        ],
+        "reason": "Campaign-header mask clips the discriminating upper grip; exclude entirely."
+      }
+    ],
+    "refined_candidates": [
+      {
+        "id": "safe_hands-eval-003",
+        "old_range_seconds": [
+          25,
+          25.8
+        ],
+        "final_range_seconds": [
+          24.7,
+          25.5
+        ],
+        "reason": "Avoid the opening/regrip visible near 25.7 seconds."
+      }
+    ]
+  },
+  "initial_media_quarantine": "data/processed/pilot-text-clean-v1/rejected-initial-media",
+  "jhu_footer_refinement": {
+    "rejected_top_y": 960,
+    "final_top_y": 904,
+    "reason": "A narrower working-draft mask left the first line of the two-line fingertip caption visible. Restore the uniform footer mask beginning above the earliest observed caption band.",
+    "training_intervals_changed": false
+  }
+}

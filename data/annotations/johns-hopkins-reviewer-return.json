@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "annotation_id": "johns-hopkins-reviewer-return-v1",
+  "created": "2026-10-02",
+  "review_type": "human_reviewer_submission",
+  "reviewer": "User’s friend; name not supplied",
+  "status": "pending_adjudication",
+  "training_approved": false,
+  "source_video_number": 2,
+  "source_video_id": "johns_hopkins_user_reference",
+  "source_video_path": "videos/Hand-washing Steps Using the WHO Technique - Johns Hopkins Medicine (1080p).mp4",
+  "source_video_sha256": "72de17f3ce4cabf558e0a873a059e5d3b05aee5985ecac3de22ed67fccb1711a",
+  "source_container_duration_seconds": 85.682,
+  "submission": {
+    "original_pdf_path": "/Users/binayakgurubacharya/Downloads/Time stamps.pdf",
+    "archived_pdf_path": "videos/review/02-reviewer-return/time-stamps.pdf",
+    "sha256": "9f300ac92b6ad8e7f28bd503c3cedfdda4b830102a3175989c307bb496f095f3",
+    "extracted_text": "Time  stamps:  (The  clip  is  1:26  minutes  long  (75.6  seconds),  not  71,  as  Qwen  used.)  ●  0:00  to  approx.  0:02:  JHU  intro  screen   ●  0:02  to  0:04  seconds:  Hand  washing  title  ●  0:04  to  0:95:  Instructions/Steps  ●  0:95  to  14:00:  Wet  hands  with  water  ●  0:14  to  0:17:  Apply  soap   ●  0:17  to  0:20:  Palms  are  rubbed  with  soap  ●  0:21  to  0:29:  Backs  and  dorsum  of  hands  rubbed  with  interlaced  fingers  ●  0:28  to  0:33:  Fingers  interlaced  palm  to  palm  ●  0:33  to  0:40:  Back  of  fingers  against  opposing  palms  rubbed  (interlaced  fingers)  ●  0:40  to  0:45:  Rotational  rubbing  of  thumbs   ●  0:45  to  0:52:  Rotational  rubbing  of  fingertips  (clasped  fingers)  ●  0:53  to  0:58:  Rinse  hands   ●  0:58  to  0:59:  Reaching  towards  towel  ●  0:59  to  0:65:  Dry  hands  thoroughly  ●  0:65  to  0:68:  Use  the  towel  to  turn  off  the  sink  ●  0:68  to  0:70:  Hands  withdraw  ●  0:70  to  0:75:  Summary     Important  Notes  ●  29.7–32.9  is  noted  as  \"Hands  hidden—unclear.\"  But  not  unclear  in  the  attached  video.  The  hands  are  \nvisible\n \nenough\n \nto\n \nidentify\n \nthe\n \ntechnique.\n \n ●  Qwen's  predictions  for  24-53  should  not  all  be  treated  as  “palm  rubbing”  "
+  },
+  "timestamp_basis": "Original video seconds, inferred from the inclusion of opening titles and summary; not trimmed-clip seconds.",
+  "trim": {
+    "path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+    "source_start_seconds": 9.6,
+    "source_end_seconds": 69.8,
+    "measured_container_duration_seconds": 60.227,
+    "mapping": "clip_seconds = source_seconds - 9.6; candidate intervals intersect the requested source trim before conversion."
+  },
+  "import_notes": [
+    "Raw time tokens are preserved. Values above 59 following 0: are interpreted as seconds for 0:65, 0:68, 0:70 and 0:75, consistent with surrounding rows.",
+    "Ambiguous 0:95 and 14:00 are left null in numeric fields; plausible interpretations are separate unconfirmed candidates.",
+    "Labels are terminology mappings of the reviewer descriptions, not fresh visual confirmation. No anatomical side or visibility rating was supplied.",
+    "No intervals were merged and no gaps filled. The 28–29-second overlap is intentional, as confirmed by the user; both action intervals are preserved. Derived clip intervals are navigation candidates, not final annotations.",
+    "The full PDF was visually inspected. Existing source-time contact sheets support identification of video 2; no frame-exact boundary review was performed."
+  ],
+  "issues": [
+    {
+      "id": "handoff_mismatch",
+      "detail": "videos/review/who-review-handoff-2 contains the full Johns Hopkins video but Please Do Areeya ty.pdf describes video 1’s 71-second WHO trim and its Qwen output. The reviewer’s comments about 29.7–32.9 and Qwen 24–53 therefore compare different footage and cannot correct the WHO annotation."
+    },
+    {
+      "id": "duration_mismatch",
+      "detail": "Submission says both 1:26 and 75.6 seconds. 1:26 is 86 seconds; the local original container measures 85.682 seconds. The pilot trim is 60.227 seconds; 71 seconds belongs to video 1’s WHO trim."
+    },
+    {
+      "id": "ambiguous_time_tokens",
+      "rows": [
+        "JHU-RETURN-03",
+        "JHU-RETURN-04"
+      ],
+      "detail": "0:95 likely means 9.5 seconds and 14:00 likely means 14 seconds; confirmation or footage review is required."
+    },
+    {
+      "id": "gaps",
+      "source_intervals_seconds": [
+        [
+          20,
+          21
+        ],
+        [
+          52,
+          53
+        ]
+      ],
+      "detail": "No action supplied for these intervals. Review for transitions, visible actions or insufficient visibility; do not fill by expectation."
+    },
+    {
+      "id": "side_visibility_missing",
+      "detail": "Receiving-hand switches and visibility ratings were not supplied; asymmetric technique coverage cannot yet be credited."
+    },
+    {
+      "id": "boundaries_unverified",
+      "detail": "Water contact, dispenser action, towel retrieval versus drying, towel-mediated closure and cessation of flow need direct boundary review."
+    }
+  ],
+  "segments": [
+    {
+      "id": "JHU-RETURN-01",
+      "submitted_start": "0:00",
+      "submitted_end": "0:02",
+      "source_start_seconds": 0,
+      "source_end_seconds": 2,
+      "proposed_action": null,
+      "submitted_description": "JHU intro screen",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false
+    },
+    {
+      "id": "JHU-RETURN-02",
+      "submitted_start": "0:02",
+      "submitted_end": "0:04",
+      "source_start_seconds": 2,
+      "source_end_seconds": 4,
+      "proposed_action": null,
+      "submitted_description": "Hand washing title",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false
+    },
+    {
+      "id": "JHU-RETURN-03",
+      "submitted_start": "0:04",
+      "submitted_end": "0:95",
+      "source_start_seconds": 4,
+      "source_end_seconds": null,
+      "proposed_action": null,
+      "submitted_description": "Instructions/Steps",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "interpretation_candidate": {
+        "source_start_seconds": 4,
+        "source_end_seconds": 9.5,
+        "note": "0:95 may mean 9.5 seconds; not confirmed."
+      }
+    },
+    {
+      "id": "JHU-RETURN-04",
+      "submitted_start": "0:95",
+      "submitted_end": "14:00",
+      "source_start_seconds": null,
+      "source_end_seconds": null,
+      "proposed_action": "wet_hands",
+      "submitted_description": "Wet hands with water",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "interpretation_candidate": {
+        "source_start_seconds": 9.5,
+        "source_end_seconds": 14,
+        "note": "0:95 may mean 9.5 seconds and 14:00 may mean 14 seconds; not confirmed."
+      }
+    },
+    {
+      "id": "JHU-RETURN-05",
+      "submitted_start": "0:14",
+      "submitted_end": "0:17",
+      "source_start_seconds": 14,
+      "source_end_seconds": 17,
+      "proposed_action": "apply_soap",
+      "submitted_description": "Apply soap",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 4.4,
+        "end": 7.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-06",
+      "submitted_start": "0:17",
+      "submitted_end": "0:20",
+      "source_start_seconds": 17,
+      "source_end_seconds": 20,
+      "proposed_action": "rub_palms",
+      "submitted_description": "Palms are rubbed with soap",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 7.4,
+        "end": 10.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-07",
+      "submitted_start": "0:21",
+      "submitted_end": "0:29",
+      "source_start_seconds": 21,
+      "source_end_seconds": 29,
+      "proposed_action": "rub_dorsum",
+      "submitted_description": "Backs and dorsum of hands rubbed with interlaced fingers",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 11.4,
+        "end": 19.4,
+        "clipped_to_manifest": false
+      },
+      "overlap_clarification_id": "intentional_action_overlap"
+    },
+    {
+      "id": "JHU-RETURN-08",
+      "submitted_start": "0:28",
+      "submitted_end": "0:33",
+      "source_start_seconds": 28,
+      "source_end_seconds": 33,
+      "proposed_action": "rub_interlaced_palms",
+      "submitted_description": "Fingers interlaced palm to palm",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 18.4,
+        "end": 23.4,
+        "clipped_to_manifest": false
+      },
+      "overlap_clarification_id": "intentional_action_overlap"
+    },
+    {
+      "id": "JHU-RETURN-09",
+      "submitted_start": "0:33",
+      "submitted_end": "0:40",
+      "source_start_seconds": 33,
+      "source_end_seconds": 40,
+      "proposed_action": "rub_finger_backs",
+      "submitted_description": "Back of fingers against opposing palms rubbed (interlaced fingers)",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 23.4,
+        "end": 30.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-10",
+      "submitted_start": "0:40",
+      "submitted_end": "0:45",
+      "source_start_seconds": 40,
+      "source_end_seconds": 45,
+      "proposed_action": "rub_thumb",
+      "submitted_description": "Rotational rubbing of thumbs",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 30.4,
+        "end": 35.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-11",
+      "submitted_start": "0:45",
+      "submitted_end": "0:52",
+      "source_start_seconds": 45,
+      "source_end_seconds": 52,
+      "proposed_action": "rub_fingertips",
+      "submitted_description": "Rotational rubbing of fingertips (clasped fingers)",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 35.4,
+        "end": 42.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-12",
+      "submitted_start": "0:53",
+      "submitted_end": "0:58",
+      "source_start_seconds": 53,
+      "source_end_seconds": 58,
+      "proposed_action": "rinse_hands",
+      "submitted_description": "Rinse hands",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 43.4,
+        "end": 48.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-13",
+      "submitted_start": "0:58",
+      "submitted_end": "0:59",
+      "source_start_seconds": 58,
+      "source_end_seconds": 59,
+      "proposed_action": "other_action",
+      "submitted_description": "Reaching towards towel",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 48.4,
+        "end": 49.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-14",
+      "submitted_start": "0:59",
+      "submitted_end": "0:65",
+      "source_start_seconds": 59,
+      "source_end_seconds": 65,
+      "proposed_action": "dry_hands",
+      "submitted_description": "Dry hands thoroughly",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 49.4,
+        "end": 55.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-15",
+      "submitted_start": "0:65",
+      "submitted_end": "0:68",
+      "source_start_seconds": 65,
+      "source_end_seconds": 68,
+      "proposed_action": "close_tap_with_towel",
+      "submitted_description": "Use the towel to turn off the sink",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 55.4,
+        "end": 58.4,
+        "clipped_to_manifest": false
+      }
+    },
+    {
+      "id": "JHU-RETURN-16",
+      "submitted_start": "0:68",
+      "submitted_end": "0:70",
+      "source_start_seconds": 68,
+      "source_end_seconds": 70,
+      "proposed_action": "other_action",
+      "submitted_description": "Hands withdraw",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false,
+      "trimmed_clip_candidate_interval_seconds": {
+        "start": 58.4,
+        "end": 60.2,
+        "clipped_to_manifest": true
+      }
+    },
+    {
+      "id": "JHU-RETURN-17",
+      "submitted_start": "0:70",
+      "submitted_end": "0:75",
+      "source_start_seconds": 70,
+      "source_end_seconds": 75,
+      "proposed_action": null,
+      "submitted_description": "Summary",
+      "side": "unknown",
+      "visibility": null,
+      "review_status": "reviewer_submitted_pending_adjudication",
+      "training_approved": false
+    }
+  ],
+  "updated": "2026-10-02",
+  "clarifications": [
+    {
+      "id": "intentional_action_overlap",
+      "confirmed_by": "user",
+      "date": "2026-10-02",
+      "source_interval_seconds": [
+        28,
+        29
+      ],
+      "trimmed_clip_interval_seconds": [
+        18.4,
+        19.4
+      ],
+      "rows": [
+        "JHU-RETURN-07",
+        "JHU-RETURN-08"
+      ],
+      "actions": [
+        "rub_dorsum",
+        "rub_interlaced_palms"
+      ],
+      "detail": "User confirms that actions overlap during this interval. Preserve both submitted intervals; no exclusive boundary is required."
+    },
+    {
+      "id": "reference_message_tail",
+      "confirmed_by": "user",
+      "date": "2026-10-02",
+      "source_interval_seconds": [
+        75,
+        85.682
+      ],
+      "detail": "User confirms the footage after 75 seconds contains references and messages, outside the model annotation scope."
+    }
+  ],
+  "excluded_source_intervals": [
+    {
+      "start_seconds": 75,
+      "end_seconds": 85.682,
+      "reason": "Reference and message screens; excluded from model action annotation.",
+      "confirmed_by": "user"
+    }
+  ]
+}

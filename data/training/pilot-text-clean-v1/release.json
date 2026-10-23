@@ -1,0 +1,20 @@
+{
+  "dataset_id": "pilot-text-clean-v1",
+  "training_media_ready": true,
+  "released_utc": "2026-10-09T20:30:34.956356+00:00",
+  "files_sha256": {
+    "manifest.json": "be5afa4f7c3c801eed5025e5f5b25b45e11bcc4e3dcde82ee7d1c65cca06d28b",
+    "media-approval.json": "1ebc77eed998a9cba287c45eb94b996b9d7c0923c4d2d4259778842d91c59e0c"
+  },
+  "verification_path": "data/evaluations/pilot-text-clean-v1-verification.json",
+  "verification_sha256": "0df0d2edc83e9dff38225d2e86e3cf9fe32adb0b5ff2831c890aa9d6353257f2",
+  "roles": {
+    "train_development": 27,
+    "validation_development": 3,
+    "test_reserved": 7
+  },
+  "training_job_started": false,
+  "scope": "Prepared inputs for an internal supervised feasibility experiment; evaluation-only references are never training targets.",
+  "assistant_reviewed": true,
+  "human_confirmed": false
+}

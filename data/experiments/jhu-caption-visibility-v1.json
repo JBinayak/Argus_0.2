@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "experiment": "jhu_caption_visibility_v1",
+  "training_approved": false,
+  "prior_run_name": "jhu_reviewed_excerpts_7fkt36ng",
+  "prior_run_sha256": "86038b099ccd870d24994dfbbf190238acc710d910050d9c9518a8b94a21e7ca",
+  "plan_sha256": "d00034de3d21ebbcff0ec7ba8c711ad03df5b01bd1468c70a12f02d8d0cb5f58",
+  "conditions": [
+    {
+      "name": "full_original",
+      "caption_masked": false,
+      "explicit_visibility": false,
+      "controls": {
+        "model_name": "Qwen3-VL-32B-Instruct",
+        "frame_size": [
+          576,
+          320
+        ],
+        "fps": 2,
+        "min_pixels_per_frame": 131072,
+        "max_pixels_per_frame": 196608,
+        "max_input_tokens": 6000,
+        "quantization": "NF4 double quantization, BF16 compute",
+        "dtype": "bfloat16",
+        "device_map": {
+          "": 0
+        },
+        "attention": "sdpa",
+        "generation": {
+          "max_new_tokens": 1536,
+          "do_sample": false
+        },
+        "original_seconds_offset": 9.6,
+        "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c",
+        "task": "one action per excerpt; no boundary discovery",
+        "caption_mask_box": null,
+        "caption_mask_rgb": null
+      }
+    },
+    {
+      "name": "masked_original",
+      "caption_masked": true,
+      "explicit_visibility": false,
+      "controls": {
+        "model_name": "Qwen3-VL-32B-Instruct",
+        "frame_size": [
+          576,
+          320
+        ],
+        "fps": 2,
+        "min_pixels_per_frame": 131072,
+        "max_pixels_per_frame": 196608,
+        "max_input_tokens": 6000,
+        "quantization": "NF4 double quantization, BF16 compute",
+        "dtype": "bfloat16",
+        "device_map": {
+          "": 0
+        },
+        "attention": "sdpa",
+        "generation": {
+          "max_new_tokens": 1536,
+          "do_sample": false
+        },
+        "original_seconds_offset": 9.6,
+        "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c",
+        "task": "one action per excerpt; no boundary discovery",
+        "caption_mask_box": [
+          0,
+          268,
+          576,
+          320
+        ],
+        "caption_mask_rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "full_visibility",
+      "caption_masked": false,
+      "explicit_visibility": true,
+      "controls": {
+        "model_name": "Qwen3-VL-32B-Instruct",
+        "frame_size": [
+          576,
+          320
+        ],
+        "fps": 2,
+        "min_pixels_per_frame": 131072,
+        "max_pixels_per_frame": 196608,
+        "max_input_tokens": 6000,
+        "quantization": "NF4 double quantization, BF16 compute",
+        "dtype": "bfloat16",
+        "device_map": {
+          "": 0
+        },
+        "attention": "sdpa",
+        "generation": {
+          "max_new_tokens": 1536,
+          "do_sample": false
+        },
+        "original_seconds_offset": 9.6,
+        "prompt_sha256": "525277aa0b82e5c492cc98f7740c8b50452d7e967af8427cdaef6cc5c7bbac63",
+        "task": "one action per excerpt; no boundary discovery",
+        "caption_mask_box": null,
+        "caption_mask_rgb": null
+      }
+    },
+    {
+      "name": "masked_visibility",
+      "caption_masked": true,
+      "explicit_visibility": true,
+      "controls": {
+        "model_name": "Qwen3-VL-32B-Instruct",
+        "frame_size": [
+          576,
+          320
+        ],
+        "fps": 2,
+        "min_pixels_per_frame": 131072,
+        "max_pixels_per_frame": 196608,
+        "max_input_tokens": 6000,
+        "quantization": "NF4 double quantization, BF16 compute",
+        "dtype": "bfloat16",
+        "device_map": {
+          "": 0
+        },
+        "attention": "sdpa",
+        "generation": {
+          "max_new_tokens": 1536,
+          "do_sample": false
+        },
+        "original_seconds_offset": 9.6,
+        "prompt_sha256": "525277aa0b82e5c492cc98f7740c8b50452d7e967af8427cdaef6cc5c7bbac63",
+        "task": "one action per excerpt; no boundary discovery",
+        "caption_mask_box": [
+          0,
+          268,
+          576,
+          320
+        ],
+        "caption_mask_rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "schedule": [
+    {
+      "id": "J01",
+      "condition": "full_original"
+    },
+    {
+      "id": "J01",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J01",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J01",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J02",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J02",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J02",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J02",
+      "condition": "full_original"
+    },
+    {
+      "id": "J03",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J03",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J03",
+      "condition": "full_original"
+    },
+    {
+      "id": "J03",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J04",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J04",
+      "condition": "full_original"
+    },
+    {
+      "id": "J04",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J04",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J05",
+      "condition": "full_original"
+    },
+    {
+      "id": "J05",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J05",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J05",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J06",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J06",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J06",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J06",
+      "condition": "full_original"
+    },
+    {
+      "id": "J07",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J07",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J07",
+      "condition": "full_original"
+    },
+    {
+      "id": "J07",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J08",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J08",
+      "condition": "full_original"
+    },
+    {
+      "id": "J08",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J08",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J09",
+      "condition": "full_original"
+    },
+    {
+      "id": "J09",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J09",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J09",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J10",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J10",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J10",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J10",
+      "condition": "full_original"
+    },
+    {
+      "id": "J11",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J11",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J11",
+      "condition": "full_original"
+    },
+    {
+      "id": "J11",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J12",
+      "condition": "masked_visibility"
+    },
+    {
+      "id": "J12",
+      "condition": "full_original"
+    },
+    {
+      "id": "J12",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J12",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J13",
+      "condition": "full_original"
+    },
+    {
+      "id": "J13",
+      "condition": "masked_original"
+    },
+    {
+      "id": "J13",
+      "condition": "full_visibility"
+    },
+    {
+      "id": "J13",
+      "condition": "masked_visibility"
+    }
+  ],
+  "target_examples": 13,
+  "target_cases": 52,
+  "limitations": "Selected development test; bottom-footer masking also removes scene/hand pixels within that band. Pixels above row 268 are unchanged. Other scene text remains. One hidden control cannot establish general abstention reliability."
+}

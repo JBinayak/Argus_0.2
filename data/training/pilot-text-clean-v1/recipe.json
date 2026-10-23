@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "dataset_id": "pilot-text-clean-v1",
+  "approved_training_dir": "data/training/pilot-curated-v1",
+  "frozen_training_reference_dir": "data/annotations/pilot-adjudicated-v1",
+  "evaluation_reference_dir": "data/annotations/pilot-evaluation-v1",
+  "evaluation_manifest_sha256": "719eb8c2dff989a9d9f4df4def3a9bc695154497cbe13cd0066a64633f11a9a4",
+  "groups": [
+    {
+      "id": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "original_path": "videos/WHO How to handwash With soap and water - World Health Organization (WHO) (1080p).mp4",
+      "original_sha256": "15a6337152cde256f125e1de035d80f794738e8eb3ec9533f9aeae2b0f6a0eb1",
+      "original_seconds_offset": 10
+    },
+    {
+      "id": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "original_path": "videos/Hand-washing Steps Using the WHO Technique - Johns Hopkins Medicine (1080p).mp4",
+      "original_sha256": "72de17f3ce4cabf558e0a873a059e5d3b05aee5985ecac3de22ed67fccb1711a",
+      "original_seconds_offset": 9.6
+    },
+    {
+      "id": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "original_path": "videos/#SafeHandsChallenge - WHO Regional Director for Africa - World Health Organization African Region (1080p).mp4",
+      "original_sha256": "546c44ac7c4c637ef72736c964327ebe5b0328c12d0279d7c762a7cc5199ebf6",
+      "original_seconds_offset": 23.5
+    },
+    {
+      "id": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "original_path": "videos/YTDown.com_YouTube_Media_-b5hV5PQGv4_Hand-washing-while-conserving-water_001_1080p.mp4",
+      "original_sha256": "8130994d40b0e4fc3be00952930182ffaac1e858b9e167b91beecd3c33b34a2b",
+      "original_seconds_offset": 8.1
+    }
+  ],
+  "profiles": {
+    "who_native": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "boxes": [],
+      "reason": "Selected WHO interiors contain no instructional overlay or visible instruction poster."
+    },
+    "jhu_close": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "boxes": [
+        [
+          0,
+          904,
+          1920,
+          1080
+        ],
+        [
+          0,
+          0,
+          130,
+          180
+        ]
+      ],
+      "reason": "Remove the entire two-line footer, whose top edge begins near native y=907, and the background instruction-poster sliver. Uniform footer mask across all selected close-view actions; sampled discriminating contacts remain visible."
+    },
+    "jhu_wide": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "boxes": [
+        [
+          0,
+          904,
+          1920,
+          1080
+        ],
+        [
+          1020,
+          0,
+          1640,
+          700
+        ]
+      ],
+      "reason": "Remove the entire instruction poster and apply the same footer mask as the close view. The selected insufficient-visibility interval has no hands."
+    },
+    "safe_hands_native": {
+      "resolution": [
+        1080,
+        1080
+      ],
+      "boxes": [
+        [
+          0,
+          690,
+          1080,
+          1080
+        ],
+        [
+          600,
+          0,
+          1080,
+          215
+        ]
+      ],
+      "reason": "Remove instructional banner and campaign/soap lettering; only selected contacts above banner and below header retained."
+    },
+    "paho_native": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "boxes": [
+        [
+          80,
+          620,
+          540,
+          1080
+        ],
+        [
+          1300,
+          870,
+          1920,
+          1080
+        ]
+      ],
+      "reason": "Remove changing countdown and corner campaign text; contacts in selected interiors remain outside these boxes."
+    }
+  },
+  "camera_rules": {
+    "who": [
+      {
+        "range_seconds": [
+          0,
+          71
+        ],
+        "profile": "who_native"
+      }
+    ],
+    "jhu": [
+      {
+        "range_seconds": [
+          7.72,
+          48.5
+        ],
+        "profile": "jhu_close"
+      },
+      {
+        "range_seconds": [
+          58.75,
+          60.2
+        ],
+        "profile": "jhu_wide"
+      }
+    ],
+    "safe_hands": [
+      {
+        "range_seconds": [
+          8.5,
+          28
+        ],
+        "profile": "safe_hands_native"
+      }
+    ],
+    "paho": [
+      {
+        "range_seconds": [
+          2.7,
+          43
+        ],
+        "profile": "paho_native"
+      }
+    ]
+  },
+  "transform": {
+    "mask_fill_rgb": [
+      0,
+      0,
+      0
+    ],
+    "box_convention": "half-open native pixels [left,top,right,bottom]",
+    "resize": false,
+    "spatial_crop": false,
+    "audio": false,
+    "codec": "libx264rgb",
+    "pixel_format": "rgb24",
+    "crf": 0,
+    "preset": "veryfast",
+    "native_cadence": true,
+    "selection": "source frame presentation time >= start and < end; rebase first selected frame to zero; preserve all selected native frames",
+    "model_input_policy": "Only decoded pixels are model inputs. IDs, source clock, captions, reference evidence and procedure order are audit metadata, not features."
+  }
+}

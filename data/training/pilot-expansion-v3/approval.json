@@ -1,0 +1,174 @@
+{
+  "status": "approved_after_native_and_prepared_review",
+  "reviewed_date": "2026-10-22",
+  "reviewer": "Codex assistant; sampled visual review, not new human confirmation",
+  "draft_manifest_sha256": "9aa0a2a9394314630d6f93c6fd61770d3fcf0c1095676bcaa6926f8a573c9b73",
+  "selection_sha256": "7ec6ef29a4c810f877b6a90d330c4e2775e7fa1e0e8e0973ba65a1e80a17bf04",
+  "review_method": "Inspected all twelve native five-frame review pages and six contact sheets showing one exact prepared frame per candidate. Source annotations and frame audits were mechanically verified. This is sampled action review, not exhaustive frame-by-frame or clinical technique review.",
+  "human_confirmed": false,
+  "reserved_test_accessed": false,
+  "validation_changes": false,
+  "approved_targets": [
+    "action"
+  ],
+  "excluded_targets": [
+    "side",
+    "duration",
+    "quality",
+    "compliance"
+  ],
+  "prepared_review_files_sha256": {
+    "page-01.png": "e8a70f327ee77f9356a5d9775358090e1e2ddf7b879bf07491efeb6222ac4623",
+    "page-02.png": "50bf39caa30ca437feda4a573f3b4a178d0eb05ce6f368c7d32a8f545bc6cb29",
+    "page-03.png": "1e2863835f064eeebc569c4ff002eddd8a92c0f65f776f9549096933a9d3177e",
+    "page-04.png": "040d3a97b3135d958c272d1b9b6c707e6cbc4f5a1cfdf09087b0b3010445e559",
+    "page-05.png": "d64d4c13c73f319dd819a7930101b1210fb50f5e319b4501da3fb74483c7c299",
+    "page-06.png": "7d7ffb8ef55f0372abc58a52ecc7d8043b2462332862fb30431069d5dd89aa84"
+  },
+  "clips": {
+    "t3-001": {
+      "decision": "accept",
+      "reason": "Opposed curled fingers visibly lock and rub against the other palm; contact remains in view."
+    },
+    "t3-002": {
+      "decision": "accept",
+      "reason": "Finger ends repeatedly sweep the open opposite palm; blur varies but the contact is visible in the strip."
+    },
+    "t3-003": {
+      "decision": "accept",
+      "reason": "Palms oppose with extended fingers passing between the opposite fingers during the rubbing sequence."
+    },
+    "t3-004": {
+      "decision": "accept",
+      "reason": "Alternating curled-finger backs contact the opposing palm; the folded-finger posture is visible."
+    },
+    "t3-005": {
+      "decision": "accept",
+      "reason": "Grouped finger ends rub within the open opposite palm with the palm-facing surface visible."
+    },
+    "t3-006": {
+      "decision": "accept",
+      "reason": "Extended fingers weave between the opposite fingers while the palms rub together."
+    },
+    "t3-007": {
+      "decision": "accept",
+      "reason": "Curled fingers lock against the opposite palm; knuckles and contact are clearly visible."
+    },
+    "t3-008": {
+      "decision": "accept",
+      "reason": "Finger ends rub across the open opposite palm in repeated positions; contact remains in view."
+    },
+    "t3-009": {
+      "decision": "accept",
+      "reason": "Palms face each other and extended fingers enter the opposite gaps across the sequence."
+    },
+    "t3-010": {
+      "decision": "accept",
+      "reason": "Folded fingers rub into the opposite cupped palm with knuckle contact clearly visible."
+    },
+    "t3-011": {
+      "decision": "accept",
+      "reason": "Grouped finger ends repeatedly contact the open opposite palm."
+    },
+    "t3-012": {
+      "decision": "accept",
+      "reason": "Extended fingers visibly alternate between the opposite fingers with palm-to-palm contact."
+    },
+    "t3-013": {
+      "decision": "accept",
+      "reason": "Curled fingers contact the opposing palm; some upper hand is near the edge but the contact is visible."
+    },
+    "t3-014": {
+      "decision": "accept",
+      "reason": "Finger ends slide against the open opposite palm; the palm and contact are visible."
+    },
+    "t3-015": {
+      "decision": "accept",
+      "reason": "Opposed palms rub with extended fingers passing through the opposite gaps."
+    },
+    "t3-016": {
+      "decision": "accept",
+      "reason": "Folded fingers repeatedly rub against the opposite cupped palm with visible knuckle contact."
+    },
+    "t3-017": {
+      "decision": "accept",
+      "reason": "Grouped fingertips contact the open opposite palm across the sampled positions."
+    },
+    "t3-018": {
+      "decision": "accept",
+      "reason": "Extended fingers interleave while the palms rub together; the weave is visible in several samples."
+    },
+    "t3-019": {
+      "decision": "accept",
+      "reason": "Finger backs rub the opposite palm and change orientation; contact is visible despite the upper framing."
+    },
+    "t3-020": {
+      "decision": "reject",
+      "reason": "Reject: the final sampled native frame loses hand-to-hand contact as the hands separate, so the fixed interval is not a clean single-action example."
+    },
+    "t3-021": {
+      "decision": "accept",
+      "reason": "Extended fingers interleave across opposed palms; a narrow water stream overlaps but the finger arrangement remains visible."
+    },
+    "t3-022": {
+      "decision": "accept",
+      "reason": "Curled-finger backs contact the opposite palm; the faucet partially overlaps but the folded fingers remain visible."
+    },
+    "t3-023": {
+      "decision": "accept",
+      "reason": "Grouped fingertips contact the opposite open palm to the right of the faucet; central contact is visible in several samples."
+    },
+    "t3-024": {
+      "decision": "reject",
+      "reason": "Reject: the faucet masks the central finger arrangement and the samples do not clearly establish interlacing."
+    },
+    "t3-025": {
+      "decision": "accept",
+      "reason": "Curled fingers lock against the opposite palm with visible knuckles and stable contact."
+    },
+    "t3-026": {
+      "decision": "accept",
+      "reason": "Grouped finger ends repeatedly rub within the open opposite palm."
+    },
+    "t3-027": {
+      "decision": "accept",
+      "reason": "Opposed palms rub with extended fingers weaving through the opposite gaps; several samples show the arrangement despite some blur."
+    },
+    "t3-028": {
+      "decision": "accept",
+      "reason": "Folded fingers rub into the opposite cupped palm; knuckle contact is visible in the sharper samples."
+    },
+    "t3-029": {
+      "decision": "accept",
+      "reason": "Grouped fingertips visibly contact the opposite cupped palm."
+    },
+    "t3-030": {
+      "decision": "accept",
+      "reason": "Extended fingers clearly interleave across opposed rubbing palms."
+    },
+    "t3-031": {
+      "decision": "accept",
+      "reason": "Folded fingers lock against the opposite palm; contact remains visible at the right of the frame."
+    },
+    "t3-032": {
+      "decision": "reject",
+      "reason": "Reject: motion blur and bottom/right framing make the fingertip contact hard to distinguish from general palm rubbing."
+    },
+    "t3-033": {
+      "decision": "reject",
+      "reason": "Reject: blur and right-edge framing obscure the central hand contact in the prepared sample and native strip."
+    },
+    "t3-034": {
+      "decision": "accept",
+      "reason": "Curled fingers lock against the opposite palm; the knuckle-to-palm arrangement is clear."
+    },
+    "t3-035": {
+      "decision": "accept",
+      "reason": "Finger ends contact the open opposite palm after an orientation change; contact is clear in four samples."
+    },
+    "t3-036": {
+      "decision": "accept",
+      "reason": "Extended fingers clearly interleave across opposed palms during repeated rubbing."
+    }
+  }
+}

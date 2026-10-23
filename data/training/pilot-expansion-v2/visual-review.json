@@ -1,0 +1,810 @@
+{
+  "decision_author": "assistant_under_user_authorization",
+  "method": "Five native-frame endpoints/quarter samples per 1\u20132 second interior; direct contact/motion inspection, not model labels. Uncertain or changing contact excluded.",
+  "clips": {
+    "x2-087": {
+      "decision": "accept",
+      "reason": "Thumb visibly enclosed and rubbed by the opposite hand across samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-01.jpg"
+    },
+    "x2-034": {
+      "decision": "accept",
+      "reason": "Bunched fingertips contact the open opposing palm with changing rubbing positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-01.jpg"
+    },
+    "x2-037": {
+      "decision": "accept",
+      "reason": "Fingertip-to-opposing-palm contact persists through sampled hand-side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-01.jpg"
+    },
+    "x2-096": {
+      "decision": "exclude",
+      "reason": "Samples show bunched fingertips against an open palm rather than a stable thumb enclosure.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-01.jpg"
+    },
+    "x2-072": {
+      "decision": "accept",
+      "reason": "Flat opposing palms rub without visible finger interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-02.jpg"
+    },
+    "x2-081": {
+      "decision": "accept",
+      "reason": "Opposing fist encloses the extended thumb while changing rotational position.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-02.jpg"
+    },
+    "x2-078": {
+      "decision": "accept",
+      "reason": "Opposing flat palm surfaces remain in rubbing contact without interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-02.jpg"
+    },
+    "x2-052": {
+      "decision": "accept",
+      "reason": "Digits pass between the opposite spread fingers while the palm surfaces contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-02.jpg"
+    },
+    "x2-024": {
+      "decision": "accept",
+      "reason": "Curled finger backs/knuckles engage the opposing palm with interlocked grip.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-03.jpg"
+    },
+    "x2-061": {
+      "decision": "exclude",
+      "reason": "Palm contact is visible but finger interlacing is not consistent across the sampled poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-03.jpg"
+    },
+    "x2-093": {
+      "decision": "accept",
+      "reason": "Thumb enclosure by the opposite hand persists through the sampled rotation.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-03.jpg"
+    },
+    "x2-074": {
+      "decision": "accept",
+      "reason": "Open opposing palms remain aligned in rubbing contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-03.jpg"
+    },
+    "x2-003": {
+      "decision": "accept",
+      "reason": "Palm crosses the opposite hand back, with dorsal surfaces and spread/interlaced fingers visible.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-04.jpg"
+    },
+    "x2-094": {
+      "decision": "accept",
+      "reason": "The opposite hand visibly encloses and rubs a thumb.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-04.jpg"
+    },
+    "x2-015": {
+      "decision": "accept",
+      "reason": "Palm-on-opposite-dorsum contact is visible through the sampled rubbing motion.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-04.jpg"
+    },
+    "x2-058": {
+      "decision": "exclude",
+      "reason": "Several poses resemble palm-over-dorsum contact; palm-to-palm interlacing is not established.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-04.jpg"
+    },
+    "x2-067": {
+      "decision": "accept",
+      "reason": "Open receiving palm and opposing flat palm remain in rubbing contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-05.jpg"
+    },
+    "x2-017": {
+      "decision": "accept",
+      "reason": "Bent finger backs/knuckles press into the opposing palm in an interlocked configuration.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-05.jpg"
+    },
+    "x2-007": {
+      "decision": "accept",
+      "reason": "Opposing palm rubs the back of the spread-finger hand across sampled positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-05.jpg"
+    },
+    "x2-060": {
+      "decision": "exclude",
+      "reason": "Spread fingers and palm contact are visible, but the defining interlacing cannot be confirmed consistently.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-05.jpg"
+    },
+    "x2-029": {
+      "decision": "accept",
+      "reason": "Bent finger backs and knuckles rub against the opposing palm in an interlocked grip.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-06.jpg"
+    },
+    "x2-090": {
+      "decision": "accept",
+      "reason": "Opposite hand encloses the thumb near its base through changing rotational poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-06.jpg"
+    },
+    "x2-088": {
+      "decision": "accept",
+      "reason": "Thumb is enclosed by the opposing fist through the sampled rotation.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-06.jpg"
+    },
+    "x2-025": {
+      "decision": "accept",
+      "reason": "Curled finger backs press into and move against the opposite palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-06.jpg"
+    },
+    "x2-039": {
+      "decision": "accept",
+      "reason": "Bunched fingertips remain against the open opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-07.jpg"
+    },
+    "x2-002": {
+      "decision": "accept",
+      "reason": "Palm-over-opposite-hand-back contact persists through sampled side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-07.jpg"
+    },
+    "x2-051": {
+      "decision": "accept",
+      "reason": "Palms contact while opposing digits pass between spread fingers across sampled poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-07.jpg"
+    },
+    "x2-016": {
+      "decision": "accept",
+      "reason": "An opposing palm rubs the hand back with spread/interlaced fingers.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-07.jpg"
+    },
+    "x2-041": {
+      "decision": "accept",
+      "reason": "Bunched finger ends press and rub against the open opposite palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-08.jpg"
+    },
+    "x2-064": {
+      "decision": "exclude",
+      "reason": "Mostly parallel spread fingers; defining interlacing is not consistently visible.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-08.jpg"
+    },
+    "x2-089": {
+      "decision": "accept",
+      "reason": "Opposing hand maintains a thumb enclosure while the held hand rotates.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-08.jpg"
+    },
+    "x2-045": {
+      "decision": "accept",
+      "reason": "Bunched fingertips move over the open opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-08.jpg"
+    },
+    "x2-065": {
+      "decision": "accept",
+      "reason": "Flat opposing palms remain aligned in rubbing contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-09.jpg"
+    },
+    "x2-020": {
+      "decision": "accept",
+      "reason": "Bent finger backs engage the opposing palm in a hooked/interlocked configuration.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-09.jpg"
+    },
+    "x2-010": {
+      "decision": "accept",
+      "reason": "Palm-over-dorsum rubbing is visible across changes of the receiving hand.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-09.jpg"
+    },
+    "x2-008": {
+      "decision": "accept",
+      "reason": "Palm-to-opposite-dorsum contact is visible with interlaced fingers.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-09.jpg"
+    },
+    "x2-030": {
+      "decision": "exclude",
+      "reason": "The key curled-finger contact is truncated at the upper image boundary.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-10.jpg"
+    },
+    "x2-043": {
+      "decision": "exclude",
+      "reason": "Fingertip contact lies outside the upper frame edge in several samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-10.jpg"
+    },
+    "x2-095": {
+      "decision": "accept",
+      "reason": "Opposing fist encloses the thumb across changing rotational positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-10.jpg"
+    },
+    "x2-079": {
+      "decision": "accept",
+      "reason": "Flat palm surfaces remain opposed during rubbing without interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-10.jpg"
+    },
+    "x2-038": {
+      "decision": "accept",
+      "reason": "Bunched finger ends remain in the open opposing palm through rubbing poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-11.jpg"
+    },
+    "x2-070": {
+      "decision": "accept",
+      "reason": "Flat opposing palm surfaces remain in contact through the sampled motion.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-11.jpg"
+    },
+    "x2-085": {
+      "decision": "accept",
+      "reason": "The opposite hand encloses a thumb with visible changing rotational position.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-11.jpg"
+    },
+    "x2-050": {
+      "decision": "accept",
+      "reason": "Opposing digits pass between spread fingers with palms contacting.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-11.jpg"
+    },
+    "x2-021": {
+      "decision": "accept",
+      "reason": "Curled finger backs and knuckles engage the opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-12.jpg"
+    },
+    "x2-004": {
+      "decision": "accept",
+      "reason": "Palm-over-dorsum rubbing with spread fingers is visible across samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-12.jpg"
+    },
+    "x2-048": {
+      "decision": "accept",
+      "reason": "Grouped fingertips contact and move over the open receiving palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-12.jpg"
+    },
+    "x2-040": {
+      "decision": "accept",
+      "reason": "Fingertips are bunched against an open opposing palm throughout the sampled interior.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-12.jpg"
+    },
+    "x2-026": {
+      "decision": "accept",
+      "reason": "Bent finger backs rub against the opposite palm in a hooked grip.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-13.jpg"
+    },
+    "x2-033": {
+      "decision": "exclude",
+      "reason": "Several poses show extended finger/palm contact rather than consistently discriminable fingertip rubbing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-13.jpg"
+    },
+    "x2-054": {
+      "decision": "accept",
+      "reason": "Spread opposing digits visibly interlace while the palms contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-13.jpg"
+    },
+    "x2-022": {
+      "decision": "accept",
+      "reason": "Curled finger backs/knuckles press into the opposite palm through the sampled motion.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-13.jpg"
+    },
+    "x2-036": {
+      "decision": "accept",
+      "reason": "Bunched fingertips remain against the open opposite palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-14.jpg"
+    },
+    "x2-076": {
+      "decision": "exclude",
+      "reason": "Opposing-palm contact is lost at the final sample near the upper-right edge.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-14.jpg"
+    },
+    "x2-059": {
+      "decision": "exclude",
+      "reason": "Small upper-right hand poses do not consistently establish the defining interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-14.jpg"
+    },
+    "x2-092": {
+      "decision": "accept",
+      "reason": "A thumb remains enclosed by the opposite fist across rotational poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-14.jpg"
+    },
+    "x2-075": {
+      "decision": "accept",
+      "reason": "Flat opposing palms rub with parallel fingers across the sampled interior.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-15.jpg"
+    },
+    "x2-047": {
+      "decision": "accept",
+      "reason": "Bunched fingertips rub the center of the open opposite palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-15.jpg"
+    },
+    "x2-006": {
+      "decision": "accept",
+      "reason": "Opposing palm rubs the dorsal hand surface with interlaced fingers.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-15.jpg"
+    },
+    "x2-091": {
+      "decision": "accept",
+      "reason": "Opposite hand maintains a thumb enclosure while the receiving hand changes angle.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-15.jpg"
+    },
+    "x2-049": {
+      "decision": "accept",
+      "reason": "Palms contact with visibly woven digits between spread opposing fingers.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-16.jpg"
+    },
+    "x2-083": {
+      "decision": "accept",
+      "reason": "The opposite hand encloses and rubs the thumb across samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-16.jpg"
+    },
+    "x2-084": {
+      "decision": "exclude",
+      "reason": "Grip changes make a stable thumb-only enclosure uncertain across the full interior.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-16.jpg"
+    },
+    "x2-062": {
+      "decision": "accept",
+      "reason": "Digits visibly pass through the opposing finger gaps while the palms remain in contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-16.jpg"
+    },
+    "x2-077": {
+      "decision": "accept",
+      "reason": "Flat opposing palms remain in rubbing contact across samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-17.jpg"
+    },
+    "x2-019": {
+      "decision": "accept",
+      "reason": "Bent finger backs engage the opposing palm in a visible hooked grip.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-17.jpg"
+    },
+    "x2-018": {
+      "decision": "exclude",
+      "reason": "Middle/end samples open and change the grip; finger-back contact is not stable throughout.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-17.jpg"
+    },
+    "x2-046": {
+      "decision": "accept",
+      "reason": "Bunched fingertips move against the open opposite palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-17.jpg"
+    },
+    "x2-027": {
+      "decision": "exclude",
+      "reason": "The key finger-back contact is truncated at the top edge in early samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-18.jpg"
+    },
+    "x2-056": {
+      "decision": "accept",
+      "reason": "Digits visibly pass between the opposite spread fingers while palms contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-18.jpg"
+    },
+    "x2-073": {
+      "decision": "accept",
+      "reason": "Flat palm surfaces remain opposed during rubbing near the right image edge.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-18.jpg"
+    },
+    "x2-009": {
+      "decision": "exclude",
+      "reason": "Later samples change toward a curled grip; a stable dorsum-only interior is not established.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-18.jpg"
+    },
+    "x2-071": {
+      "decision": "accept",
+      "reason": "Flat opposing palm contact persists across sampled rubbing positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-19.jpg"
+    },
+    "x2-031": {
+      "decision": "accept",
+      "reason": "Bent finger backs/knuckles are held against the opposite palm despite partial spout overlap.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-19.jpg"
+    },
+    "x2-053": {
+      "decision": "accept",
+      "reason": "Opposing fingers visibly weave through the spread finger gaps with palm contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-19.jpg"
+    },
+    "x2-032": {
+      "decision": "accept",
+      "reason": "Curled finger backs rub the opposing palm through sampled side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-19.jpg"
+    },
+    "x2-068": {
+      "decision": "accept",
+      "reason": "Opposing palm surfaces rub with mostly aligned fingers and an open receiving palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-20.jpg"
+    },
+    "x2-014": {
+      "decision": "accept",
+      "reason": "Palm-over-opposite-hand-back contact is visible across the sampled rubbing motion.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-20.jpg"
+    },
+    "x2-057": {
+      "decision": "exclude",
+      "reason": "Spout overlap and changing finger angles prevent consistent confirmation of interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-20.jpg"
+    },
+    "x2-080": {
+      "decision": "exclude",
+      "reason": "Several poses are ambiguous between plain palm rubbing and interlaced contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-20.jpg"
+    },
+    "x2-012": {
+      "decision": "accept",
+      "reason": "The opposite palm rubs the dorsal surface of a spread-finger hand.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-21.jpg"
+    },
+    "x2-023": {
+      "decision": "accept",
+      "reason": "Curled finger backs and knuckles remain against the open opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-21.jpg"
+    },
+    "x2-035": {
+      "decision": "accept",
+      "reason": "Bunched fingertips contact the center of an open receiving palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-21.jpg"
+    },
+    "x2-066": {
+      "decision": "accept",
+      "reason": "Flat opposing palms remain aligned in rubbing contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-21.jpg"
+    },
+    "x2-001": {
+      "decision": "accept",
+      "reason": "Palm-over-dorsum contact with spread fingers remains visible around the spout.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-22.jpg"
+    },
+    "x2-063": {
+      "decision": "exclude",
+      "reason": "The spout obscures the palm/finger intersection; interlacing is not consistently confirmed.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-22.jpg"
+    },
+    "x2-028": {
+      "decision": "accept",
+      "reason": "Bent finger backs/knuckles are pressed against the opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-22.jpg"
+    },
+    "x2-011": {
+      "decision": "accept",
+      "reason": "Opposing palm rubs the hand back with spread/interlaced fingers.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-22.jpg"
+    },
+    "x2-082": {
+      "decision": "exclude",
+      "reason": "Early samples show broad flat-hand contact; stable thumb enclosure is not established throughout.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-23.jpg"
+    },
+    "x2-013": {
+      "decision": "accept",
+      "reason": "Palm-over-dorsum contact with spread fingers is visible around the spout.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-23.jpg"
+    },
+    "x2-086": {
+      "decision": "accept",
+      "reason": "Opposing fist encloses the receiving thumb across sampled rotational poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-23.jpg"
+    },
+    "x2-044": {
+      "decision": "accept",
+      "reason": "Grouped fingertips rub an open opposing palm, with clear contact beyond the spout.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-23.jpg"
+    },
+    "x2-005": {
+      "decision": "accept",
+      "reason": "An opposing palm rubs the dorsal hand surface across sampled side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-24.jpg"
+    },
+    "x2-055": {
+      "decision": "exclude",
+      "reason": "Samples show mostly parallel palm contact without consistently visible interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-24.jpg"
+    },
+    "x2-069": {
+      "decision": "exclude",
+      "reason": "The interior is ambiguous between plain palm rubbing and interlaced-finger contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-24.jpg"
+    },
+    "x2-042": {
+      "decision": "exclude",
+      "reason": "Early broad finger/palm contact changes into a fingertip grip; the proposed action is not stable.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-24.jpg"
+    },
+    "x2-107": {
+      "decision": "accept",
+      "reason": "Bent finger backs/knuckles engage and move against the opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-25.jpg"
+    },
+    "x2-110": {
+      "decision": "exclude",
+      "reason": "The participant head obscures the discriminating hand-contact region.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-25.jpg"
+    },
+    "x2-133": {
+      "decision": "exclude",
+      "reason": "Head overlap obscures the contact region in early samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-25.jpg"
+    },
+    "x2-122": {
+      "decision": "accept",
+      "reason": "Both sets of digits visibly interlace while the palms contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-25.jpg"
+    },
+    "x2-127": {
+      "decision": "accept",
+      "reason": "Spread opposing fingers are visibly woven together with palm contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-26.jpg"
+    },
+    "x2-109": {
+      "decision": "exclude",
+      "reason": "The first sample has separated fists before stable finger-back contact forms.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-26.jpg"
+    },
+    "x2-116": {
+      "decision": "accept",
+      "reason": "Bunched fingertips visibly rub the open receiving palm across sampled positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-26.jpg"
+    },
+    "x2-111": {
+      "decision": "exclude",
+      "reason": "The hand-contact region is truncated against the upper frame boundary in early samples.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-26.jpg"
+    },
+    "x2-098": {
+      "decision": "accept",
+      "reason": "Palm-over-opposite-dorsum rubbing with spread fingers is clear.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-27.jpg"
+    },
+    "x2-139": {
+      "decision": "accept",
+      "reason": "Opposing hand maintains a visible thumb clasp through changing rotational poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-27.jpg"
+    },
+    "x2-103": {
+      "decision": "accept",
+      "reason": "Opposing palm rubs the dorsal hand surface across sampled side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-27.jpg"
+    },
+    "x2-142": {
+      "decision": "accept",
+      "reason": "A thumb remains enclosed by the opposing hand across the sampled interior.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-27.jpg"
+    },
+    "x2-097": {
+      "decision": "accept",
+      "reason": "Palm-over-opposite-hand-back contact is visible across sampled positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-28.jpg"
+    },
+    "x2-114": {
+      "decision": "exclude",
+      "reason": "Fine fingertip contact is too small and close to the cropped upper boundary to confirm consistently.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-28.jpg"
+    },
+    "x2-136": {
+      "decision": "accept",
+      "reason": "Flat opposing palms rub with aligned fingers and no interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-28.jpg"
+    },
+    "x2-144": {
+      "decision": "exclude",
+      "reason": "Changing flat/clasped contact does not consistently establish a thumb-only enclosure.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-28.jpg"
+    },
+    "x2-130": {
+      "decision": "accept",
+      "reason": "Opposing flat palms remain in rubbing contact with aligned fingers.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-29.jpg"
+    },
+    "x2-135": {
+      "decision": "exclude",
+      "reason": "Clasped/interlaced-looking early poses make plain palm rubbing uncertain across the interior.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-29.jpg"
+    },
+    "x2-131": {
+      "decision": "accept",
+      "reason": "An open receiving palm stays opposed to the other flat palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-29.jpg"
+    },
+    "x2-138": {
+      "decision": "accept",
+      "reason": "Opposing hand visibly encloses a thumb during rotational rubbing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-29.jpg"
+    },
+    "x2-118": {
+      "decision": "accept",
+      "reason": "Bunched fingertips contact and move over the open opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-30.jpg"
+    },
+    "x2-134": {
+      "decision": "accept",
+      "reason": "Flat palm surfaces remain opposed without visible interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-30.jpg"
+    },
+    "x2-108": {
+      "decision": "accept",
+      "reason": "Bent finger backs and knuckles remain engaged with the opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-30.jpg"
+    },
+    "x2-141": {
+      "decision": "accept",
+      "reason": "Thumb enclosure by the opposing hand persists through changing rotational poses.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-30.jpg"
+    },
+    "x2-125": {
+      "decision": "accept",
+      "reason": "Fingers visibly weave between opposite spread digits with palm contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-31.jpg"
+    },
+    "x2-099": {
+      "decision": "exclude",
+      "reason": "The first sample precedes stable hand contact, so the proposed interior includes a transition.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-31.jpg"
+    },
+    "x2-140": {
+      "decision": "accept",
+      "reason": "Opposite hand maintains a thumb clasp while the receiving hand rotates.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-31.jpg"
+    },
+    "x2-117": {
+      "decision": "accept",
+      "reason": "Bunched fingertip-to-opposing-palm contact remains visible through sampled hand-side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-31.jpg"
+    },
+    "x2-100": {
+      "decision": "accept",
+      "reason": "Opposing palm rubs the dorsal hand surface with spread fingers.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-32.jpg"
+    },
+    "x2-124": {
+      "decision": "accept",
+      "reason": "Both sets of digits visibly interlace while palms contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-32.jpg"
+    },
+    "x2-137": {
+      "decision": "accept",
+      "reason": "Opposite fist encloses and rotates around the receiving thumb.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-32.jpg"
+    },
+    "x2-119": {
+      "decision": "accept",
+      "reason": "Bunched fingertips contact an open opposing palm near the upper image region; the contact remains in frame.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-32.jpg"
+    },
+    "x2-132": {
+      "decision": "accept",
+      "reason": "Flat opposing palms remain aligned in rubbing contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-33.jpg"
+    },
+    "x2-106": {
+      "decision": "accept",
+      "reason": "Bent finger backs/knuckles engage the opposite palm across sampled positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-33.jpg"
+    },
+    "x2-128": {
+      "decision": "accept",
+      "reason": "Opposing fingers visibly weave together with palm contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-33.jpg"
+    },
+    "x2-112": {
+      "decision": "exclude",
+      "reason": "The critical curled-finger contact is cropped against the upper-left image boundary.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-33.jpg"
+    },
+    "x2-143": {
+      "decision": "exclude",
+      "reason": "Thumb enclosure is partially outside the upper-left frame and cannot be confirmed consistently.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-34.jpg"
+    },
+    "x2-104": {
+      "decision": "accept",
+      "reason": "An opposing palm rubs the hand back with spread fingers across sampled angles.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-34.jpg"
+    },
+    "x2-101": {
+      "decision": "accept",
+      "reason": "Palm-over-opposite-dorsum rubbing remains visible through sampled side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-34.jpg"
+    },
+    "x2-115": {
+      "decision": "accept",
+      "reason": "Bunched fingertip contact against the opposing palm is visible across sampled hand-side changes.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-34.jpg"
+    },
+    "x2-126": {
+      "decision": "exclude",
+      "reason": "The defining palm/finger contact is partly outside the upper-left frame.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-35.jpg"
+    },
+    "x2-102": {
+      "decision": "accept",
+      "reason": "Palm-over-opposite-hand-back contact remains visible despite dim lighting.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-35.jpg"
+    },
+    "x2-123": {
+      "decision": "exclude",
+      "reason": "The small upper-left hand region does not consistently establish finger interlacing.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-35.jpg"
+    },
+    "x2-113": {
+      "decision": "accept",
+      "reason": "A fingertip bunch contacts the open receiving palm across changing rubbing positions.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-35.jpg"
+    },
+    "x2-129": {
+      "decision": "exclude",
+      "reason": "Early contact is blurred and truncated near the upper image boundary.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-36.jpg"
+    },
+    "x2-121": {
+      "decision": "exclude",
+      "reason": "The small upper-left contact cannot consistently distinguish interlaced palms from other palm contact.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-36.jpg"
+    },
+    "x2-120": {
+      "decision": "exclude",
+      "reason": "Fingertip contact is partly outside the left edge in early samples and changes angle.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-36.jpg"
+    },
+    "x2-105": {
+      "decision": "accept",
+      "reason": "Curled finger backs/knuckles visibly rub against the opposing palm.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/rubbing/partial-page-36.jpg"
+    },
+    "x2-hidden-001": {
+      "decision": "accept",
+      "reason": "Empty basin; relevant hands have left the image.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/manual/page-01.jpg",
+      "provenance": "Direct assistant visual reference; publisher code 0 is not mapped to a negative target."
+    },
+    "x2-hidden-002": {
+      "decision": "accept",
+      "reason": "Empty basin; relevant hands have left the image.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/manual/page-01.jpg",
+      "provenance": "Direct assistant visual reference; publisher code 0 is not mapped to a negative target."
+    },
+    "x2-hidden-003": {
+      "decision": "accept",
+      "reason": "Empty basin; relevant hands have left the image.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/manual/page-01.jpg",
+      "provenance": "Direct assistant visual reference; publisher code 0 is not mapped to a negative target."
+    },
+    "x2-cdc-water-001": {
+      "decision": "accept",
+      "reason": "Hands visibly contact the running water during rinsing; no wet/rinse distinction is claimed.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/manual/page-02.jpg",
+      "provenance": "Direct visual review of the CDC scene; no instructional text used."
+    },
+    "x2-cdc-dry-001": {
+      "decision": "accept",
+      "reason": "A paper towel visibly moves over and between both hands during drying.",
+      "review_sheet": "outputs/experiments/expansion-v2-review/manual/page-02.jpg",
+      "provenance": "Direct visual review of the CDC scene; no instructional text used."
+    }
+  },
+  "draft_sha256": "3b2ba3cece3e544acfd3eb9f474dd33315476573a03cb192c8129e52f593818b",
+  "manual_draft_sha256": "68d51435df793351b2ca39a7f6be77d7710afa05ab0a39cc5387bbe9412872e8",
+  "reviewed_date_local": "2026-10-20",
+  "training_scope": "Action labels for accepted training interiors only; evaluation clips never fitted.",
+  "limitations": [
+    "Five sampled poses per rubbing interior; not exhaustive semantic reannotation.",
+    "New METC references have one publisher annotator; PSKUS rubbing references require at least two unanimous available annotators.",
+    "Manual visibility/water/drying references are assistant decisions under user authorization, not new human annotations.",
+    "Non-rubbing validation has only one water and one drying example and three empty-sink controls; it does not establish general reliability.",
+    "Recording/session roles are preserved; participant independence remains unverified. Source/camera/background cues remain.",
+    "Source code 0 and 7 remain unmapped; no side, compliance, clinical quality or precise-duration targets added."
+  ],
+  "reserved_test_accessed": false,
+  "new_training_started": false,
+  "review_sheets_sha256": {
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-01.jpg": "934eb28fc230fb7c42eed4ddc6f46eaefd534b43691bd092c9c507f9dd23abd8",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-02.jpg": "538f83323a6d005056d4168c68e604b307ce9c7456240a51d2bf24eacae000e9",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-03.jpg": "64fd9cc39159730ae3eb8fc30a74afdc0806d9ccf30d23ff87b64510a04c02f7",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-04.jpg": "0c8085b06e59051fc400ca70a01a821617be35c3b56c3ce848b8e1cb7505414a",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-05.jpg": "515ba7169def51d27df515865ae2c5274efc36acf3ccd31125b7a384894fd9ec",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-06.jpg": "25e432ca5ae41d4a40017f8f55927a16dd048ebcc333d71dc2652b2db57997f8",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-07.jpg": "b6f8ae540fd2a5e90e5d48d9d540e160d59a58cabf54301230e7f0adaf8eee21",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-08.jpg": "9ee1f53054529573bea6171f3fa6580d0e1bf1634c7c0c0c63362c74eb29e624",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-09.jpg": "219f65b24c66dd48fe11b5ce29a1150f8a05914f26c9c044c81562d2d68a4aae",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-10.jpg": "f6058b42a8ae76c1795aa9e067cdb2bdec59d09c6908aa7ce9ffad25e8e590a8",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-11.jpg": "755d27cc82f2471c85832b92de1e3f1d276fc3dc036a617ee5e47939d7273210",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-12.jpg": "9c9e7f107a329a9415a5d75ee59aa1e01b0b1e0f5ce496daf99258b0fccdd3b6",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-13.jpg": "802eeda12f836aec2ce66c736bbcc66a21104528eaba222e4fed27af7164462c",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-14.jpg": "50f3f08a581d563d98a84a099462884b6fb30c1328ef381e4594389ac6163c04",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-15.jpg": "b3cd4e936a85c70b0bc1c60967da007ced10dca6178a5f405b451a6e5d46a213",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-16.jpg": "7ecfbefbcd7d5dc8a53e24df1463af607c72d9d7a5cc48372d37a66c6a851637",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-17.jpg": "be4448cdcbddfdd0228b45944647ceb9994645d618b4180966c9e16e5976e6b2",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-18.jpg": "81bb534385673921ae239a21d851539840714e7a5a098ba79ea11e1fb9ba200b",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-19.jpg": "921d02b47a4dcc74a9af207222cf110c234b9805672e116bd7807f5848f991c2",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-20.jpg": "3a9a577882152d89bbb4e039d816a0194e01a524770363bac72bcb6147065b0d",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-21.jpg": "5d775f38d1ba3a44016304a2e69450dbb248923a43bf832fc6e5b193ad7babb8",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-22.jpg": "5b50c71a89c7a01b16bb8da76d8380f2bac397d3bfa896c4acb1b595a3c7c78d",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-23.jpg": "5601d4abf96a252642e88c67634eab9088a92ed67c55700de9a4767b066838ba",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-24.jpg": "9dca28b4ef3567ba635c5e5bfcb3ed4fa14e0cc7900fd7246cf37e17b0a314f6",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-25.jpg": "344490d2e613a2885752293b90411203141d149b7b72cc04aad332ac41e82846",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-26.jpg": "c88c1dbc2556a35a7a20f07c99b832b19c79372e593a0e418dea3f46ff9f0516",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-27.jpg": "ad15e53bf2323c3cf38e104ad1cbf8ae1a3abcf5e8594a1db46ba8b13e8327fb",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-28.jpg": "142d9c1e3711bc2621c047c8a6ed30ce869f24e196414f75455e14012c4a4d1f",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-29.jpg": "24a8c5e083f69a54034f5fefaf70e62994cfd46b933f1936026c019ec0cac5e2",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-30.jpg": "5aab7474545116e5376c33a29cf426abb396bc12bfa9cb52947a05dd791fec73",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-31.jpg": "2032605cd915f4b7e57eefb1e1dc807c6cb0bc636ef68b3e5002c559a65af6e9",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-32.jpg": "1b31d7bbd945425eae1d9781195530ef4179f63481d44e6c205af31726b8b27e",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-33.jpg": "cb3fcfea8db94b1d53d7fbc3df89e0cdbeaafde09b621aca35f29b87f06e1a84",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-34.jpg": "d4bd3aa3ee0d72a9fed73a77c4c4152bd4f62e1e8686018ed67dc47bc3391f8e",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-35.jpg": "51f76cb18c3f32b7407af7847b147dabdad88a247dcf43a62f5306971fea6129",
+    "outputs/experiments/expansion-v2-review/rubbing/partial-page-36.jpg": "9a2ea347849950ef0dae1544c2505d5bce1d651b70af3c737bb532d79a8d351f",
+    "outputs/experiments/expansion-v2-review/manual/page-01.jpg": "b6b25eb40d10f0621b9b756422584dc154992938cc953f0c2d5615022b8bf51e",
+    "outputs/experiments/expansion-v2-review/manual/page-02.jpg": "ee56d0a1d08525b34302e0935cb0d5a9a52504eed5261cea331274f85d695bb7"
+  }
+}

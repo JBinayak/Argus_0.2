@@ -1,5 +1,6 @@
 # Local Python environments and generated files
 .venv/
+.venv-*/
 venv/
 __pycache__/
 *.py[cod]
@@ -17,6 +18,7 @@ dist/
 config.local.*
 
 # Training assets and generated outputs (keep source manifests in Git)
+videos/
 data/raw/
 data/processed/
 data/private/

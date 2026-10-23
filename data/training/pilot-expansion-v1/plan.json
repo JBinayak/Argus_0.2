@@ -1,0 +1,67 @@
+{
+  "dataset_id": "pilot-expansion-v1",
+  "created_utc": "2026-10-12T14:27:27.141012+00:00",
+  "status": "acquisition_and_visual_review",
+  "base_dataset": "pilot-text-clean-v1",
+  "sources": [
+    {
+      "collection": "metc",
+      "doi": "10.5281/zenodo.5808789",
+      "archive": "Interface_number_3.zip",
+      "role": "train_development",
+      "license": "CC-BY-4.0",
+      "md5": "0932ff5e68d527a43a1bb925d3cf56ed"
+    },
+    {
+      "collection": "pskus",
+      "doi": "10.5281/zenodo.4537209",
+      "archive": "DataSet4.zip",
+      "role": "validation_development",
+      "license": "CC-BY-SA-4.0",
+      "md5": "e6fd9a7890ba0ab59d47eab64ee0f151"
+    }
+  ],
+  "code_map": {
+    "1": "rub_palms",
+    "2": "rub_dorsum",
+    "3": "rub_interlaced_palms",
+    "4": "rub_finger_backs",
+    "5": "rub_thumb",
+    "6": "rub_fingertips"
+  },
+  "unmapped_codes": [
+    0,
+    7
+  ],
+  "selection": {
+    "training_cap_per_class": 12,
+    "validation_cap_per_class": 4,
+    "unanimous_annotators_required": true,
+    "minimum_validation_annotators": 2,
+    "trim_each_boundary_seconds": 0.5,
+    "interior_seconds": [
+      1,
+      2
+    ],
+    "minimum_distinct_frames": 16,
+    "one_clip_per_action_recording": true,
+    "ranking": "sha256(edi-expansion-v1|source_id|action)"
+  },
+  "split_policy": "Whole collections, recording episodes and all future derivatives retain their roles; no verified participant-independent claim.",
+  "existing_roles": {
+    "who": "train_development",
+    "jhu": "train_development",
+    "safe_hands": "validation_development",
+    "paho": "test_reserved"
+  },
+  "source_metadata_only_features": false,
+  "side_loss_enabled": false,
+  "reserved_test_accessed": false,
+  "approval_policy": "Publisher labels remain unapproved draft candidates until assistant visual review under the user-authorized dataset expansion. Code 0 cannot automatically supply drying, water or visibility labels.",
+  "camera_policy": "Live C270 buffers only; metadata-only logs. No new volunteer recording/retention policy has been authorized.",
+  "known_gaps": [
+    "New source labels cover six rubbing primitives only.",
+    "No direct drying, water-contact or insufficient-visibility targets in the code mapping.",
+    "METC labels were assigned by a single operator in real time; boundary trimming cannot guarantee all timing error is removed."
+  ]
+}

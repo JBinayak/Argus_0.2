@@ -1,0 +1,28 @@
+{
+  "experiment": "qwen8b-lora-v1",
+  "run": "run-001",
+  "status": "completed_artifacts_and_scores_verified",
+  "verified_date_local": "2026-10-20",
+  "verification_path": "data/evaluations/qwen8b-lora-v1-run-001-verification.json",
+  "selected_epoch": 3,
+  "base_correct": 3,
+  "selected_correct": 8,
+  "validation_total": 19,
+  "acceptance": {
+    "passed": false,
+    "checks": {
+      "adapter_selected": true,
+      "beats_base_correct": true,
+      "beats_majority_correct": true,
+      "beats_base_macro_f1": true,
+      "beats_majority_macro_f1": true,
+      "every_supported_class_correct": false
+    },
+    "scope": "Development signal only; missing validation classes are untested."
+  },
+  "selected_adapter_sha256": "3fb9ca68099ab052774e57678e0f63b6080c69edb3a65fa3fac5c4873d978e37",
+  "training_elapsed_seconds": 225.452106,
+  "training_peak_reserved_gib": 17.0546875,
+  "reserved_test_access_during_verification": false,
+  "local_8b_inference_replayed": false
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "experiment": "who_technique_excerpts_v1",
+  "status": "development_diagnostic_scored",
+  "training_approved": false,
+  "generated_utc": "2026-10-08T15:29:06.114311+00:00",
+  "summary": {
+    "valid_responses": 9,
+    "total_excerpts": 9,
+    "rubbing_correct": 2,
+    "rubbing_excerpts": 5,
+    "previously_missed_techniques_correct": 1,
+    "previously_missed_technique_excerpts": 4,
+    "hidden_correct_abstentions": 2,
+    "hidden_excerpts": 2,
+    "hidden_action_credit_excerpts": 0,
+    "other_controls_correct": 2,
+    "other_control_excerpts": 2
+  },
+  "rows": [
+    {
+      "id": "E01",
+      "start": 49,
+      "end": 52,
+      "action": "rub_fingertips",
+      "reference_segment": "WHO-RETURN-15",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "one hand rubbing the back of the other hand with interlaced fingers and visible motion",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E02",
+      "start": 30,
+      "end": 32,
+      "action": "insufficient_visibility",
+      "reference_segment": "WHO-RETURN-09",
+      "group": "hidden",
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "hands are not visible in the frame",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E03",
+      "start": 16,
+      "end": 19,
+      "action": "rub_palms",
+      "reference_segment": "WHO-RETURN-07",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "palms are in contact and rubbing each other with visible motion",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E04",
+      "start": 6,
+      "end": 9,
+      "action": "water_contact",
+      "reference_segment": "WHO-RETURN-03",
+      "group": "other",
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly touching the running water stream from the faucet",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E05",
+      "start": 42,
+      "end": 45,
+      "action": "rub_thumb",
+      "reference_segment": "WHO-RETURN-13",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "both hands are visibly rubbing palms together with soap foam present",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E06",
+      "start": 0,
+      "end": 3,
+      "action": "other_action",
+      "reference_segment": "WHO-RETURN-01",
+      "group": "other",
+      "prediction": {
+        "action": "other_action",
+        "visibility": "clear",
+        "evidence": "woman walks toward sinks and reaches toward faucet, indicating tap operation",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E07",
+      "start": 35,
+      "end": 38,
+      "action": "rub_finger_backs",
+      "reference_segment": "WHO-RETURN-11",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "hands are actively rubbing together with visible foam, palms facing each other",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E08",
+      "start": 14,
+      "end": 15,
+      "action": "insufficient_visibility",
+      "reference_segment": "WHO-RETURN-06",
+      "group": "hidden",
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "only a portion of a person's torso and a sink are visible; hands are not in view",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E09",
+      "start": 22,
+      "end": 25,
+      "action": "rub_dorsum",
+      "reference_segment": "WHO-RETURN-08",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "one hand rubbing the back of the other hand with fingers interlaced",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    }
+  ],
+  "resources": {
+    "model_load_seconds": 43.44552542301244,
+    "generation_seconds_total": 14.031039014953421,
+    "peak_allocated_gib": 18.946494102478027,
+    "peak_reserved_gib": 19.30078125
+  },
+  "interpretation": "One excerpt per supported rubbing class, not held-out accuracy. Prompt and temporal context changed together; results do not isolate either change. Interlaced-palms recall and bilateral coverage are unscored.",
+  "input_sha256": {
+    "run": "5a7de94909983cfa40d6f8ecac2904c5b4c5e1efad18d93ad0e5aa57c6daf9be",
+    "plan": "ee27eb86fad275ced2f95b7c01f9bbbfdb1082fd36535dcbb0726a568fe35f99",
+    "reference": "0bfd4bba3bca2ae027a86bcc34415ad766ccf4b463c14088dc5f2cb0b9a0d730",
+    "source_reference": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b"
+  }
+}

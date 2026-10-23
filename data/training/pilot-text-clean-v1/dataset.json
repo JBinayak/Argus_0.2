@@ -1,0 +1,2998 @@
+{
+  "dataset_id": "pilot-text-clean-v1",
+  "schema_version": 1,
+  "status": "prepared_media_requires_separate_approval_record",
+  "recipe_sha256": "6cb1276477d4affebed70bbda53d128b73a89513e5bd4a0d20e4307e29f3a16d",
+  "groups": [
+    {
+      "id": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "original_path": "videos/WHO How to handwash With soap and water - World Health Organization (WHO) (1080p).mp4",
+      "original_sha256": "15a6337152cde256f125e1de035d80f794738e8eb3ec9533f9aeae2b0f6a0eb1",
+      "original_seconds_offset": 10
+    },
+    {
+      "id": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "original_path": "videos/Hand-washing Steps Using the WHO Technique - Johns Hopkins Medicine (1080p).mp4",
+      "original_sha256": "72de17f3ce4cabf558e0a873a059e5d3b05aee5985ecac3de22ed67fccb1711a",
+      "original_seconds_offset": 9.6
+    },
+    {
+      "id": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "original_path": "videos/#SafeHandsChallenge - WHO Regional Director for Africa - World Health Organization African Region (1080p).mp4",
+      "original_sha256": "546c44ac7c4c637ef72736c964327ebe5b0328c12d0279d7c762a7cc5199ebf6",
+      "original_seconds_offset": 23.5
+    },
+    {
+      "id": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "original_path": "videos/YTDown.com_YouTube_Media_-b5hV5PQGv4_Hand-washing-while-conserving-water_001_1080p.mp4",
+      "original_sha256": "8130994d40b0e4fc3be00952930182ffaac1e858b9e167b91beecd3c33b34a2b",
+      "original_seconds_offset": 8.1
+    }
+  ],
+  "model_input_policy": "Only decoded pixels are model inputs. IDs, source clock, captions, reference evidence and procedure order are audit metadata, not features.",
+  "segments": [
+    {
+      "id": "jhu-001",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 8.02,
+      "end_seconds": 11.15,
+      "action": "rub_palms",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-11",
+      "reference_action": "rub_palms",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-001.mp4",
+      "media_sha256": "cf134e96330e99bf692d87f6ad1553179d921503d5c7d14415522ce1557956f6",
+      "size_bytes": 42620384,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-001.frames.json",
+      "frame_audit_sha256": "ee200c512c974702b8f1bfc98fd8941bc234c867a9ac67bad4e1c769c3a2f093",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 94,
+      "duration_seconds": 3.1364666666666667,
+      "first_source_time_seconds": 8.041366666666667,
+      "last_source_time_seconds": 11.144466666666666,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-002",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 11.95,
+      "end_seconds": 15.2,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-13",
+      "reference_action": "rub_dorsum",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-002.mp4",
+      "media_sha256": "00dc6931d37ae3325bf67750f780ee56117edf0e844345def6543e52875df952",
+      "size_bytes": 46089495,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-002.frames.json",
+      "frame_audit_sha256": "ad826626f6eae4ea82ffda57bb7af0ab9a839dcd87a77f49ac1d596bbb44dacd",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 97,
+      "duration_seconds": 3.2365666666666666,
+      "first_source_time_seconds": 11.978633333333333,
+      "last_source_time_seconds": 15.181833333333334,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-003",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 16.02,
+      "end_seconds": 18.1,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-15",
+      "reference_action": "rub_dorsum",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-003.mp4",
+      "media_sha256": "975c3c4cc59fe80c7a56f211c130a8230a772b5ba3092009fad20c0ab176caae",
+      "size_bytes": 27362801,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-003.frames.json",
+      "frame_audit_sha256": "76d8572b2ab4eebfdcc1fc12a225b06ee97fc6f40393af3cd82c42b5a351d7cb",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 62,
+      "duration_seconds": 2.0687333333333333,
+      "first_source_time_seconds": 16.049366666666668,
+      "last_source_time_seconds": 18.084733333333332,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-004",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 19.7,
+      "end_seconds": 22.7,
+      "action": "rub_interlaced_palms",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-18",
+      "reference_action": "rub_interlaced_palms",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-004.mp4",
+      "media_sha256": "f9120e354308fa5059f45f9f85aeaab37ae5c3445c804a5cfedcf57ef31f421a",
+      "size_bytes": 46679428,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-004.frames.json",
+      "frame_audit_sha256": "59a0a4efbdf8045e8ada08e1e23df9750cfc611e702784ce054c9db01b6909f6",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 90,
+      "duration_seconds": 3.003,
+      "first_source_time_seconds": 19.7197,
+      "last_source_time_seconds": 22.689333333333334,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-005",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 23.6,
+      "end_seconds": 26.45,
+      "action": "rub_finger_backs",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-20",
+      "reference_action": "rub_finger_backs",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-005.mp4",
+      "media_sha256": "fa241309d124b0c54eb5724c554133d89f65e221f91275ad8b163401e829b4f3",
+      "size_bytes": 33171665,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-005.frames.json",
+      "frame_audit_sha256": "cdddb48e81a79022877056aafa8194dc6f86363792064f2780f054d8eb5a80fb",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 85,
+      "duration_seconds": 2.8361666666666667,
+      "first_source_time_seconds": 23.6236,
+      "last_source_time_seconds": 26.4264,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-006",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 27.35,
+      "end_seconds": 30.0,
+      "action": "rub_finger_backs",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-22",
+      "reference_action": "rub_finger_backs",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-006.mp4",
+      "media_sha256": "a18a015a1b18e9a0744dcfe0e4d4027c3862c256f49f1b1bcfa5ef9b8c6de4a1",
+      "size_bytes": 30764530,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-006.frames.json",
+      "frame_audit_sha256": "afe455fc2e848e6c78a4059e8f5fe5c745ff51ea4b8abbc768df867c8ad4f797",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 80,
+      "duration_seconds": 2.6693333333333333,
+      "first_source_time_seconds": 27.360666666666667,
+      "last_source_time_seconds": 29.99663333333333,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-007",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 30.85,
+      "end_seconds": 32.9,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-24",
+      "reference_action": "rub_thumb",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-007.mp4",
+      "media_sha256": "a248ded69eec2901e7c5913893d707f899917456cb0a563d3ce5bd1c24b620ab",
+      "size_bytes": 27632579,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-007.frames.json",
+      "frame_audit_sha256": "ed6c4b5428b199966f446d81d22fd8d3fb718dd6aff538873cbe15670cc0b4a4",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 62,
+      "duration_seconds": 2.0687333333333333,
+      "first_source_time_seconds": 30.864166666666666,
+      "last_source_time_seconds": 32.89953333333333,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-008",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 33.9,
+      "end_seconds": 35.5,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-26",
+      "reference_action": "rub_thumb",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-008.mp4",
+      "media_sha256": "997260269856974bd984981872a8199268c0d09ac382b3ab8e8ca8856ae6e9ac",
+      "size_bytes": 19691595,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-008.frames.json",
+      "frame_audit_sha256": "5cab06e3247f4803d541a464b2fc2a13abb1fa5649acdfc7d723ad4421d7393b",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 48,
+      "duration_seconds": 1.6016,
+      "first_source_time_seconds": 33.900533333333335,
+      "last_source_time_seconds": 35.46876666666667,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-009",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 36.3,
+      "end_seconds": 38.6,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-28",
+      "reference_action": "rub_fingertips",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-009.mp4",
+      "media_sha256": "279929b8ba7300090860732df91418919ea9b6f86a0a1d792edda64310d44f35",
+      "size_bytes": 31871151,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-009.frames.json",
+      "frame_audit_sha256": "f4f59cfaf45fdff8fee5cb57b9e521a0979cd1d0eee4551c28b7f6cd0b1afd6e",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 69,
+      "duration_seconds": 2.3023,
+      "first_source_time_seconds": 36.302933333333335,
+      "last_source_time_seconds": 38.571866666666665,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-010",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 39.4,
+      "end_seconds": 42.0,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-30",
+      "reference_action": "rub_fingertips",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-010.mp4",
+      "media_sha256": "873098593bb4b6f1e5e8840e9fc852df8e00c4f6f2adb64cd24c8266ee49a8d4",
+      "size_bytes": 39566123,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-010.frames.json",
+      "frame_audit_sha256": "4852153445281618a95338f7054f09e3e604038bf0ae6086533d7875fcf16f9e",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 78,
+      "duration_seconds": 2.6026,
+      "first_source_time_seconds": 39.40603333333333,
+      "last_source_time_seconds": 41.97526666666667,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-011",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 43.65,
+      "end_seconds": 48.2,
+      "action": "water_contact",
+      "visibility": "clear",
+      "reference_segment": "JHU-ADJ-32",
+      "reference_action": "rinse_hands",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_close",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-011.mp4",
+      "media_sha256": "b02cb9e4cc480cf88c30991b41b0d801e3c397f52d14db0a614dcd2f14bffd1c",
+      "size_bytes": 67180731,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-011.frames.json",
+      "frame_audit_sha256": "a7c0095c8f03c147126a5b93ae23e72a9bcc5cfb65907a63eb31609d5eaeb934",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 136,
+      "duration_seconds": 4.537866666666667,
+      "first_source_time_seconds": 43.676966666666665,
+      "last_source_time_seconds": 48.181466666666665,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "jhu-012",
+      "video_id": "jhu",
+      "performance_group": "jhu",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "video_sha256": "0f73fb87ce6b58c9803dded4056892eb638ba2803754a29275c121c90ccb2368",
+      "start_seconds": 59.05,
+      "end_seconds": 59.9,
+      "action": "insufficient_visibility",
+      "visibility": "insufficient",
+      "reference_segment": "JHU-ADJ-38",
+      "reference_action": "insufficient_visibility",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "jhu_wide",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-012.mp4",
+      "media_sha256": "8a47bc11a7900181f5a86ad458eb89b2a7171086a36a87a1937291d77c89c6d5",
+      "size_bytes": 4239953,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/jhu-012.frames.json",
+      "frame_audit_sha256": "e5c0ca90c076aa830a263a5aee427cfe7dd8fe7c197b71cf9b30d38adf15bbc9",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30000/1001",
+      "frame_count": 26,
+      "duration_seconds": 0.8675333333333334,
+      "first_source_time_seconds": 59.059,
+      "last_source_time_seconds": 59.893166666666666,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "paho-eval-005",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 2.8,
+      "end_seconds": 5.7,
+      "action": "water_contact",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Both visible hands enter and move under the flowing tap stream in the overhead view.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "paho_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-005.mp4",
+      "media_sha256": "6de090034f87875ccdf31ab15a9508e69b0da468d8dfe1fb3aefec036512cc5d",
+      "size_bytes": 50809788,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-005.frames.json",
+      "frame_audit_sha256": "cc115b423c826e08247c80b2fb9a1829e5a1106558b5448bad0f0cbc713f1824",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30",
+      "frame_count": 87,
+      "duration_seconds": 2.9,
+      "first_source_time_seconds": 2.8,
+      "last_source_time_seconds": 5.666666666666667,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "paho-eval-006",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 10.8,
+      "end_seconds": 12.6,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "An open palm slides across the back of the opposite hand with spread/interlaced fingers.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "paho_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-006.mp4",
+      "media_sha256": "b9607f20606c0038907593ec20e578f0e82227035752c83122611eb493d9bc12",
+      "size_bytes": 30019940,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-006.frames.json",
+      "frame_audit_sha256": "ea9b46956c4df7086b14d1dbeec99f8815279ae34a324ce0365c53d47a616b61",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30",
+      "frame_count": 54,
+      "duration_seconds": 1.8,
+      "first_source_time_seconds": 10.8,
+      "last_source_time_seconds": 12.566666666666666,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "paho-eval-007",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 13.5,
+      "end_seconds": 14.8,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "The opposing hand back is rubbed by a palm; fingers remain extended/spread.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "paho_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-007.mp4",
+      "media_sha256": "22a56a72cfdb7b6e90ca87d257434201336fca13cf73db1fa50fe9c876d520d4",
+      "size_bytes": 23392583,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-007.frames.json",
+      "frame_audit_sha256": "43effa6495a87cab05a79fff94aec178263d8aceefbbe1413fed0f8c65ebf328",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30",
+      "frame_count": 39,
+      "duration_seconds": 1.3,
+      "first_source_time_seconds": 13.5,
+      "last_source_time_seconds": 14.766666666666667,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "paho-eval-008",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 18.5,
+      "end_seconds": 20.0,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "A closed receiving hand surrounds an upright opposite thumb and rotates around it.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "paho_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-008.mp4",
+      "media_sha256": "6194ac661721914de9d89323471800b9be91bc1cc78286ea02f6d800925ea635",
+      "size_bytes": 26265386,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-008.frames.json",
+      "frame_audit_sha256": "328b7b2c7b06b9e973ce864efbf4f1d3c95e450664dae703c300c5fd7705c516",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30",
+      "frame_count": 45,
+      "duration_seconds": 1.5,
+      "first_source_time_seconds": 18.5,
+      "last_source_time_seconds": 19.966666666666665,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "paho-eval-009",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 26.1,
+      "end_seconds": 27.9,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "A gathered group of fingertips circles against the open receiving palm in the side view.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "paho_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-009.mp4",
+      "media_sha256": "b12d91a3c6287469c0ce4e477dea32d8b84082ecabaa87bb07645b7680e41e2d",
+      "size_bytes": 16409082,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-009.frames.json",
+      "frame_audit_sha256": "86cf5079d958964863f620e8058c4e866d345207514d4f87152d77b849481511",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30",
+      "frame_count": 54,
+      "duration_seconds": 1.8,
+      "first_source_time_seconds": 26.1,
+      "last_source_time_seconds": 27.866666666666667,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "paho-eval-010",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 29.5,
+      "end_seconds": 31.8,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "The gathered fingertip group circles against an open palm in the overhead view.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "paho_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-010.mp4",
+      "media_sha256": "4247e9c572674666f991a302861baf9a3a24b22360faa1819c68066f8ea71f72",
+      "size_bytes": 42252087,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-010.frames.json",
+      "frame_audit_sha256": "c80d45d74b882d0cb4ac2b327bb206ec996343ea59a64454e7e948163e5bf263",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30",
+      "frame_count": 69,
+      "duration_seconds": 2.3,
+      "first_source_time_seconds": 29.5,
+      "last_source_time_seconds": 31.766666666666666,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "paho-eval-011",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 40.1,
+      "end_seconds": 42.9,
+      "action": "water_contact",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Visible hands and residual foam are moved through the running water stream.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "paho_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-011.mp4",
+      "media_sha256": "d28c2d5cf6b80abee84bf15d7bc8fc194e45640bece921efcc07b76074dec532",
+      "size_bytes": 26050128,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/test_reserved/paho-eval-011.frames.json",
+      "frame_audit_sha256": "d641a6ae4ed1be27260a9b79f28e7826a8bd4360a84ce67d66317ede95717f0a",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "30",
+      "frame_count": 84,
+      "duration_seconds": 2.8,
+      "first_source_time_seconds": 40.1,
+      "last_source_time_seconds": 42.86666666666667,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "safe_hands-eval-001",
+      "video_id": "safe_hands",
+      "performance_group": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "start_seconds": 9.0,
+      "end_seconds": 11.5,
+      "action": "rub_palms",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Flat opposing palms slide against each other; receiving fingers remain open, without sustained interlacing.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "safe_hands_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/validation_development/safe_hands-eval-001.mp4",
+      "media_sha256": "6d38384be1367b5d4e0d0d35cf98e8201eb8a2fc256191f7c96058e42df68c6d",
+      "size_bytes": 27839642,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/validation_development/safe_hands-eval-001.frames.json",
+      "frame_audit_sha256": "09cf686f7e179f781107261a0e0f7da02acc04de9beb4587c2b73fde2c64099a",
+      "native_resolution": [
+        1080,
+        1080
+      ],
+      "fps": "24000/1001",
+      "frame_count": 60,
+      "duration_seconds": 2.5025,
+      "first_source_time_seconds": 9.008291666666667,
+      "last_source_time_seconds": 11.469083333333334,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "safe_hands-eval-002",
+      "video_id": "safe_hands",
+      "performance_group": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "start_seconds": 17.0,
+      "end_seconds": 19.4,
+      "action": "rub_interlaced_palms",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Palms oppose with visibly interwoven fingers moving against each other.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "safe_hands_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/validation_development/safe_hands-eval-002.mp4",
+      "media_sha256": "5e102ecef5fa3124cb2cdd20e10379a9be14cafb219054396e79b218cb64169a",
+      "size_bytes": 26849961,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/validation_development/safe_hands-eval-002.frames.json",
+      "frame_audit_sha256": "87df3ee417aad3319d27f1f15f502025bc4e36cfd6103ad9999bca3fd9153e01",
+      "native_resolution": [
+        1080,
+        1080
+      ],
+      "fps": "24000/1001",
+      "frame_count": 58,
+      "duration_seconds": 2.4190833333333335,
+      "first_source_time_seconds": 17.016291666666667,
+      "last_source_time_seconds": 19.393666666666668,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "safe_hands-eval-003",
+      "video_id": "safe_hands",
+      "performance_group": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "start_seconds": 24.7,
+      "end_seconds": 25.5,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "One hand closes around the opposite thumb while the grip rotates.",
+      "boundary_quality": "conservative interior; not an action onset/offset label",
+      "mask_profile": "safe_hands_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/validation_development/safe_hands-eval-003.mp4",
+      "media_sha256": "6500a25fad5aeccaa70d9ade2a09fccc12c473a29c0a69fc386d0fe91175927c",
+      "size_bytes": 9406644,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/validation_development/safe_hands-eval-003.frames.json",
+      "frame_audit_sha256": "c6b8be0db07dcf66492ad49a38d0a0d6e623415607cd362cb36fe1cb3c7f11b0",
+      "native_resolution": [
+        1080,
+        1080
+      ],
+      "fps": "24000/1001",
+      "frame_count": 19,
+      "duration_seconds": 0.7924583333333334,
+      "first_source_time_seconds": 24.732333333333333,
+      "last_source_time_seconds": 25.483083333333333,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-013",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 6.22,
+      "end_seconds": 9.2,
+      "action": "water_contact",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-04",
+      "reference_action": "wet_hands",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-013.mp4",
+      "media_sha256": "c9f6f3b146bb702ace48687f677048ee8adda2d091181c823d05232ceee7fea1",
+      "size_bytes": 35104588,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-013.frames.json",
+      "frame_audit_sha256": "3e315a371e47d6f605a3c773749b9dbd14a56486594d6350ae743d2912673e13",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 74,
+      "duration_seconds": 2.96,
+      "first_source_time_seconds": 6.24,
+      "last_source_time_seconds": 9.16,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-014",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 13.66,
+      "end_seconds": 15.1,
+      "action": "insufficient_visibility",
+      "visibility": "insufficient",
+      "reference_segment": "WHO-ADJ-07",
+      "reference_action": "insufficient_visibility",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-014.mp4",
+      "media_sha256": "3b8505a78b919ceeb4f791500da40f46f3f2417f38f4e79e5893126f543b46f9",
+      "size_bytes": 9212811,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-014.frames.json",
+      "frame_audit_sha256": "ef1187fb8686284a7c2433bbdf918f0f92716ba8e8001c2a4d932b883433bf6f",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 36,
+      "duration_seconds": 1.44,
+      "first_source_time_seconds": 13.68,
+      "last_source_time_seconds": 15.08,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-015",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 15.9,
+      "end_seconds": 19.62,
+      "action": "rub_palms",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-10",
+      "reference_action": "rub_palms",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-015.mp4",
+      "media_sha256": "de1fc5b08e7de7b6b2c874490240876c10400944484921e6bbc062579e0c453a",
+      "size_bytes": 47990234,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-015.frames.json",
+      "frame_audit_sha256": "032e8ec8a2083905b6ff877cd449580d1a216a5f43798984dcdc8092a3f90ea8",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 93,
+      "duration_seconds": 3.72,
+      "first_source_time_seconds": 15.92,
+      "last_source_time_seconds": 19.6,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-016",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 20.54,
+      "end_seconds": 23.1,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-12",
+      "reference_action": "rub_dorsum",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-016.mp4",
+      "media_sha256": "426177c2619c718b9e92b25fba1ebafced0e3593d7d7698eade8124056761a1d",
+      "size_bytes": 35338156,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-016.frames.json",
+      "frame_audit_sha256": "cd87d8360ffeab0fff6772201ab2b73087076fc6899881cf248d09d7fe366de6",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 64,
+      "duration_seconds": 2.56,
+      "first_source_time_seconds": 20.56,
+      "last_source_time_seconds": 23.08,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-017",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 23.9,
+      "end_seconds": 29.46,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-14",
+      "reference_action": "rub_dorsum",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-017.mp4",
+      "media_sha256": "d7cf628b465b20404512ba568bbf9c188b52cd6cf3a8ad059a030e59d7e4f32a",
+      "size_bytes": 78075928,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-017.frames.json",
+      "frame_audit_sha256": "a7a283552295335f7e6d60fbcab78e822f35b2c7db3c6cdbf3340c9eecdcfe8b",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 139,
+      "duration_seconds": 5.56,
+      "first_source_time_seconds": 23.92,
+      "last_source_time_seconds": 29.44,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-018",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 30.06,
+      "end_seconds": 32.58,
+      "action": "insufficient_visibility",
+      "visibility": "insufficient",
+      "reference_segment": "WHO-ADJ-15",
+      "reference_action": "insufficient_visibility",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-018.mp4",
+      "media_sha256": "f44a4096ac9631408ae689f1471c3be1dd533fc844054d5bcac4f6e00e1dc4ad",
+      "size_bytes": 28695586,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-018.frames.json",
+      "frame_audit_sha256": "f826e0fe4adfe6c1b786bc434ccf899e47fce6aa5b50093d6ab7c77fd9f0ae0a",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 63,
+      "duration_seconds": 2.52,
+      "first_source_time_seconds": 30.08,
+      "last_source_time_seconds": 32.56,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-019",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 33.62,
+      "end_seconds": 36.3,
+      "action": "rub_finger_backs",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-17",
+      "reference_action": "rub_finger_backs",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-019.mp4",
+      "media_sha256": "2bb53ae4e76b55bd18e17f0b2addf3f040e1049907577eeefba49017efc8a179",
+      "size_bytes": 29828973,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-019.frames.json",
+      "frame_audit_sha256": "a54f45104a79c9489dda9e35b0d9c22dbfe1e121eac3df10f017c8ae104077ef",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 67,
+      "duration_seconds": 2.68,
+      "first_source_time_seconds": 33.64,
+      "last_source_time_seconds": 36.28,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-020",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 37.22,
+      "end_seconds": 40.22,
+      "action": "rub_finger_backs",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-19",
+      "reference_action": "rub_finger_backs",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-020.mp4",
+      "media_sha256": "9b97994d8fcbf6d2c1a479e38a9190d3beac3ea269511fe6ff78a6ada46cf741",
+      "size_bytes": 34041506,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-020.frames.json",
+      "frame_audit_sha256": "bcb8f28fad3b0564dd5bd1009bd98a994b8c9a5fa8898d76e42ba9e383932058",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 75,
+      "duration_seconds": 3.0,
+      "first_source_time_seconds": 37.24,
+      "last_source_time_seconds": 40.2,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-021",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 41.26,
+      "end_seconds": 43.62,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-21",
+      "reference_action": "rub_thumb",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-021.mp4",
+      "media_sha256": "cc520c85df8da82894517a2d6032a3f89a275480773189dbe0235034479395de",
+      "size_bytes": 25972690,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-021.frames.json",
+      "frame_audit_sha256": "8e8da35d4fc8101303265ac7460e4221b2127d89c9d554d460659419cffbf143",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 59,
+      "duration_seconds": 2.36,
+      "first_source_time_seconds": 41.28,
+      "last_source_time_seconds": 43.6,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-022",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 44.7,
+      "end_seconds": 47.06,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-23",
+      "reference_action": "rub_thumb",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-022.mp4",
+      "media_sha256": "1b57655d9919c81d070de1fafbf5ac96bdddd9b87dc6a7cf192fcc98498eead8",
+      "size_bytes": 25852154,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-022.frames.json",
+      "frame_audit_sha256": "6a79cddca1cd766b53fee98b9751731c3c43ccb0f824c34a3e054317809618bc",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 59,
+      "duration_seconds": 2.36,
+      "first_source_time_seconds": 44.72,
+      "last_source_time_seconds": 47.04,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-023",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 48.02,
+      "end_seconds": 49.86,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-25",
+      "reference_action": "rub_fingertips",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-023.mp4",
+      "media_sha256": "1e7da8cd677b9a100788620665abf0423498869a3386cf0d179bba3eb0e7c774",
+      "size_bytes": 26428817,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-023.frames.json",
+      "frame_audit_sha256": "20ebe751ce51360f61c6af962114f954609511aed70bd1a26d1b6fb2ba6502a6",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 46,
+      "duration_seconds": 1.84,
+      "first_source_time_seconds": 48.04,
+      "last_source_time_seconds": 49.84,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-024",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 50.62,
+      "end_seconds": 52.98,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-27",
+      "reference_action": "rub_fingertips",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-024.mp4",
+      "media_sha256": "c48d444847b816a0d1e6c40c7adb8525aad2fc2d035d700eabac1161d4ae1ad8",
+      "size_bytes": 37681505,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-024.frames.json",
+      "frame_audit_sha256": "d9f165075094ca424c4471276eb2853f90e9e503efe016f22368ad065c6324ae",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 59,
+      "duration_seconds": 2.36,
+      "first_source_time_seconds": 50.64,
+      "last_source_time_seconds": 52.96,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-025",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 53.9,
+      "end_seconds": 61.1,
+      "action": "water_contact",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-29",
+      "reference_action": "rinse_hands",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-025.mp4",
+      "media_sha256": "73d56e3283e5e6dd61f155e59df16cc7038b0868991866b18e744ab103e579e7",
+      "size_bytes": 100996472,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-025.frames.json",
+      "frame_audit_sha256": "d27371782957d9db85fde67c5a922208bb79186d8ef1d5d1a3edecfef16ee656",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 180,
+      "duration_seconds": 7.2,
+      "first_source_time_seconds": 53.92,
+      "last_source_time_seconds": 61.08,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-026",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 64.94,
+      "end_seconds": 66.02,
+      "action": "insufficient_visibility",
+      "visibility": "insufficient",
+      "reference_segment": "WHO-ADJ-33",
+      "reference_action": "insufficient_visibility",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-026.mp4",
+      "media_sha256": "5833797e043f52e5cafbc95dfca3941dbe6d2ffed57b7c2aaaa2310dbcf146b8",
+      "size_bytes": 13215896,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-026.frames.json",
+      "frame_audit_sha256": "bbf9d1edfde18296940eb16db1153458dafe71ce45b57bf0155d6e11f5b9b5a8",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 27,
+      "duration_seconds": 1.08,
+      "first_source_time_seconds": 64.96,
+      "last_source_time_seconds": 66.0,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    },
+    {
+      "id": "who-027",
+      "video_id": "who",
+      "performance_group": "who",
+      "split": "train_development",
+      "video_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "video_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "start_seconds": 67.1,
+      "end_seconds": 68.42,
+      "action": "dry_hands",
+      "visibility": "clear",
+      "reference_segment": "WHO-ADJ-35",
+      "reference_action": "dry_hands",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": true,
+      "mask_profile": "who_native",
+      "media_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-027.mp4",
+      "media_sha256": "972359efaca80d413aa984f8cfa190ec5fe7d1fb60b81b10831ba475706ee27f",
+      "size_bytes": 18842364,
+      "frame_audit_path": "data/processed/pilot-text-clean-v1/clips/train_development/who-027.frames.json",
+      "frame_audit_sha256": "8636bf1faeca0d5a767f5f12d686f35c0a091145bc25de3f9eb857317b100485",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "fps": "25",
+      "frame_count": 33,
+      "duration_seconds": 1.32,
+      "first_source_time_seconds": 67.12,
+      "last_source_time_seconds": 68.4,
+      "audio": false,
+      "codec": "libx264rgb",
+      "lossless_rgb": true
+    }
+  ],
+  "review_sheets": [
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/test_reserved-01.jpg",
+      "sha256": "3a1fbac8e1ad360fd203398198687a30f88d97e60d93b24fed9c82023dea6c61",
+      "frames": [
+        {
+          "id": "paho-eval-005",
+          "output_index": 0,
+          "source_time_seconds": 2.8
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 8,
+          "source_time_seconds": 3.066666666666667
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 15,
+          "source_time_seconds": 3.3
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 23,
+          "source_time_seconds": 3.566666666666667
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 30,
+          "source_time_seconds": 3.8
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 38,
+          "source_time_seconds": 4.066666666666666
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 45,
+          "source_time_seconds": 4.3
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 53,
+          "source_time_seconds": 4.566666666666666
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 60,
+          "source_time_seconds": 4.8
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 68,
+          "source_time_seconds": 5.066666666666666
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 75,
+          "source_time_seconds": 5.3
+        },
+        {
+          "id": "paho-eval-005",
+          "output_index": 83,
+          "source_time_seconds": 5.566666666666666
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/test_reserved-02.jpg",
+      "sha256": "eb213baad473c55292d833d2d4c52ca6a9e98814bc02f6d711b316011ef302ed",
+      "frames": [
+        {
+          "id": "paho-eval-005",
+          "output_index": 86,
+          "source_time_seconds": 5.666666666666667
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 0,
+          "source_time_seconds": 10.8
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 8,
+          "source_time_seconds": 11.066666666666666
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 15,
+          "source_time_seconds": 11.3
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 23,
+          "source_time_seconds": 11.566666666666666
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 30,
+          "source_time_seconds": 11.8
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 38,
+          "source_time_seconds": 12.066666666666666
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 45,
+          "source_time_seconds": 12.3
+        },
+        {
+          "id": "paho-eval-006",
+          "output_index": 53,
+          "source_time_seconds": 12.566666666666666
+        },
+        {
+          "id": "paho-eval-007",
+          "output_index": 0,
+          "source_time_seconds": 13.5
+        },
+        {
+          "id": "paho-eval-007",
+          "output_index": 8,
+          "source_time_seconds": 13.766666666666667
+        },
+        {
+          "id": "paho-eval-007",
+          "output_index": 15,
+          "source_time_seconds": 14.0
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/test_reserved-03.jpg",
+      "sha256": "e8f7f9803385a2b78b6618c67199303e12ede4432b0ff4ea020175c728770781",
+      "frames": [
+        {
+          "id": "paho-eval-007",
+          "output_index": 23,
+          "source_time_seconds": 14.266666666666667
+        },
+        {
+          "id": "paho-eval-007",
+          "output_index": 30,
+          "source_time_seconds": 14.5
+        },
+        {
+          "id": "paho-eval-007",
+          "output_index": 38,
+          "source_time_seconds": 14.766666666666667
+        },
+        {
+          "id": "paho-eval-008",
+          "output_index": 0,
+          "source_time_seconds": 18.5
+        },
+        {
+          "id": "paho-eval-008",
+          "output_index": 8,
+          "source_time_seconds": 18.766666666666666
+        },
+        {
+          "id": "paho-eval-008",
+          "output_index": 15,
+          "source_time_seconds": 19.0
+        },
+        {
+          "id": "paho-eval-008",
+          "output_index": 23,
+          "source_time_seconds": 19.266666666666666
+        },
+        {
+          "id": "paho-eval-008",
+          "output_index": 30,
+          "source_time_seconds": 19.5
+        },
+        {
+          "id": "paho-eval-008",
+          "output_index": 38,
+          "source_time_seconds": 19.766666666666666
+        },
+        {
+          "id": "paho-eval-008",
+          "output_index": 44,
+          "source_time_seconds": 19.966666666666665
+        },
+        {
+          "id": "paho-eval-009",
+          "output_index": 0,
+          "source_time_seconds": 26.1
+        },
+        {
+          "id": "paho-eval-009",
+          "output_index": 8,
+          "source_time_seconds": 26.366666666666667
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/test_reserved-04.jpg",
+      "sha256": "1cff52b78729b147e9ee74b9a25c927f36466f917232403ac6dab754d706a3c1",
+      "frames": [
+        {
+          "id": "paho-eval-009",
+          "output_index": 15,
+          "source_time_seconds": 26.6
+        },
+        {
+          "id": "paho-eval-009",
+          "output_index": 23,
+          "source_time_seconds": 26.866666666666667
+        },
+        {
+          "id": "paho-eval-009",
+          "output_index": 30,
+          "source_time_seconds": 27.1
+        },
+        {
+          "id": "paho-eval-009",
+          "output_index": 38,
+          "source_time_seconds": 27.366666666666667
+        },
+        {
+          "id": "paho-eval-009",
+          "output_index": 45,
+          "source_time_seconds": 27.6
+        },
+        {
+          "id": "paho-eval-009",
+          "output_index": 53,
+          "source_time_seconds": 27.866666666666667
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 0,
+          "source_time_seconds": 29.5
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 8,
+          "source_time_seconds": 29.766666666666666
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 15,
+          "source_time_seconds": 30.0
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 23,
+          "source_time_seconds": 30.266666666666666
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 30,
+          "source_time_seconds": 30.5
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 38,
+          "source_time_seconds": 30.766666666666666
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/test_reserved-05.jpg",
+      "sha256": "40550aaa223ad9664d101de51dba187aa4e459a202cb00a11480197692bbdeef",
+      "frames": [
+        {
+          "id": "paho-eval-010",
+          "output_index": 45,
+          "source_time_seconds": 31.0
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 53,
+          "source_time_seconds": 31.266666666666666
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 60,
+          "source_time_seconds": 31.5
+        },
+        {
+          "id": "paho-eval-010",
+          "output_index": 68,
+          "source_time_seconds": 31.766666666666666
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 0,
+          "source_time_seconds": 40.1
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 8,
+          "source_time_seconds": 40.36666666666667
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 15,
+          "source_time_seconds": 40.6
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 23,
+          "source_time_seconds": 40.86666666666667
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 30,
+          "source_time_seconds": 41.1
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 38,
+          "source_time_seconds": 41.36666666666667
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 45,
+          "source_time_seconds": 41.6
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 53,
+          "source_time_seconds": 41.86666666666667
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/test_reserved-06.jpg",
+      "sha256": "f411351f7783634f37ed9fb880a1d98e4a3c053a407347b9eb825db45d7ded94",
+      "frames": [
+        {
+          "id": "paho-eval-011",
+          "output_index": 60,
+          "source_time_seconds": 42.1
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 68,
+          "source_time_seconds": 42.36666666666667
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 75,
+          "source_time_seconds": 42.6
+        },
+        {
+          "id": "paho-eval-011",
+          "output_index": 83,
+          "source_time_seconds": 42.86666666666667
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-01.jpg",
+      "sha256": "15fb331dd2b248f3b793f098c61f46e704a61fef004d6f48f38553a0b2b47ddc",
+      "frames": [
+        {
+          "id": "who-013",
+          "output_index": 0,
+          "source_time_seconds": 6.24
+        },
+        {
+          "id": "who-013",
+          "output_index": 13,
+          "source_time_seconds": 6.76
+        },
+        {
+          "id": "who-013",
+          "output_index": 25,
+          "source_time_seconds": 7.24
+        },
+        {
+          "id": "who-013",
+          "output_index": 38,
+          "source_time_seconds": 7.76
+        },
+        {
+          "id": "who-013",
+          "output_index": 50,
+          "source_time_seconds": 8.24
+        },
+        {
+          "id": "who-013",
+          "output_index": 63,
+          "source_time_seconds": 8.76
+        },
+        {
+          "id": "who-013",
+          "output_index": 73,
+          "source_time_seconds": 9.16
+        },
+        {
+          "id": "who-014",
+          "output_index": 0,
+          "source_time_seconds": 13.68
+        },
+        {
+          "id": "who-014",
+          "output_index": 13,
+          "source_time_seconds": 14.2
+        },
+        {
+          "id": "who-014",
+          "output_index": 25,
+          "source_time_seconds": 14.68
+        },
+        {
+          "id": "who-014",
+          "output_index": 35,
+          "source_time_seconds": 15.08
+        },
+        {
+          "id": "who-015",
+          "output_index": 0,
+          "source_time_seconds": 15.92
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-02.jpg",
+      "sha256": "fc50c38ce46688396d49e77aa098449eb3ebd2750955485b6d93a0c7eccdca67",
+      "frames": [
+        {
+          "id": "who-015",
+          "output_index": 13,
+          "source_time_seconds": 16.44
+        },
+        {
+          "id": "who-015",
+          "output_index": 25,
+          "source_time_seconds": 16.92
+        },
+        {
+          "id": "who-015",
+          "output_index": 38,
+          "source_time_seconds": 17.44
+        },
+        {
+          "id": "who-015",
+          "output_index": 50,
+          "source_time_seconds": 17.92
+        },
+        {
+          "id": "who-015",
+          "output_index": 63,
+          "source_time_seconds": 18.44
+        },
+        {
+          "id": "who-015",
+          "output_index": 75,
+          "source_time_seconds": 18.92
+        },
+        {
+          "id": "who-015",
+          "output_index": 88,
+          "source_time_seconds": 19.44
+        },
+        {
+          "id": "who-015",
+          "output_index": 92,
+          "source_time_seconds": 19.6
+        },
+        {
+          "id": "who-016",
+          "output_index": 0,
+          "source_time_seconds": 20.56
+        },
+        {
+          "id": "who-016",
+          "output_index": 13,
+          "source_time_seconds": 21.08
+        },
+        {
+          "id": "who-016",
+          "output_index": 25,
+          "source_time_seconds": 21.56
+        },
+        {
+          "id": "who-016",
+          "output_index": 38,
+          "source_time_seconds": 22.08
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-03.jpg",
+      "sha256": "eb079b8dfb49c9ebf0b89e9f67c54c94b1e53a0ed037c02a6bc2c602e27150bd",
+      "frames": [
+        {
+          "id": "who-016",
+          "output_index": 50,
+          "source_time_seconds": 22.56
+        },
+        {
+          "id": "who-016",
+          "output_index": 63,
+          "source_time_seconds": 23.08
+        },
+        {
+          "id": "who-017",
+          "output_index": 0,
+          "source_time_seconds": 23.92
+        },
+        {
+          "id": "who-017",
+          "output_index": 13,
+          "source_time_seconds": 24.44
+        },
+        {
+          "id": "who-017",
+          "output_index": 25,
+          "source_time_seconds": 24.92
+        },
+        {
+          "id": "who-017",
+          "output_index": 38,
+          "source_time_seconds": 25.44
+        },
+        {
+          "id": "who-017",
+          "output_index": 50,
+          "source_time_seconds": 25.92
+        },
+        {
+          "id": "who-017",
+          "output_index": 63,
+          "source_time_seconds": 26.44
+        },
+        {
+          "id": "who-017",
+          "output_index": 75,
+          "source_time_seconds": 26.92
+        },
+        {
+          "id": "who-017",
+          "output_index": 88,
+          "source_time_seconds": 27.44
+        },
+        {
+          "id": "who-017",
+          "output_index": 100,
+          "source_time_seconds": 27.92
+        },
+        {
+          "id": "who-017",
+          "output_index": 113,
+          "source_time_seconds": 28.44
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-04.jpg",
+      "sha256": "67a0764e73ae175427a5619257d45474e90b999be2e9fdb9e42f12034f558130",
+      "frames": [
+        {
+          "id": "who-017",
+          "output_index": 125,
+          "source_time_seconds": 28.92
+        },
+        {
+          "id": "who-017",
+          "output_index": 138,
+          "source_time_seconds": 29.44
+        },
+        {
+          "id": "who-018",
+          "output_index": 0,
+          "source_time_seconds": 30.08
+        },
+        {
+          "id": "who-018",
+          "output_index": 13,
+          "source_time_seconds": 30.6
+        },
+        {
+          "id": "who-018",
+          "output_index": 25,
+          "source_time_seconds": 31.08
+        },
+        {
+          "id": "who-018",
+          "output_index": 38,
+          "source_time_seconds": 31.6
+        },
+        {
+          "id": "who-018",
+          "output_index": 50,
+          "source_time_seconds": 32.08
+        },
+        {
+          "id": "who-018",
+          "output_index": 62,
+          "source_time_seconds": 32.56
+        },
+        {
+          "id": "who-019",
+          "output_index": 0,
+          "source_time_seconds": 33.64
+        },
+        {
+          "id": "who-019",
+          "output_index": 13,
+          "source_time_seconds": 34.16
+        },
+        {
+          "id": "who-019",
+          "output_index": 25,
+          "source_time_seconds": 34.64
+        },
+        {
+          "id": "who-019",
+          "output_index": 38,
+          "source_time_seconds": 35.16
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-05.jpg",
+      "sha256": "21bca266c24dd145eaecf05f9a9203dc89b9377e19e06ff83734cad91c0519af",
+      "frames": [
+        {
+          "id": "who-019",
+          "output_index": 50,
+          "source_time_seconds": 35.64
+        },
+        {
+          "id": "who-019",
+          "output_index": 63,
+          "source_time_seconds": 36.16
+        },
+        {
+          "id": "who-019",
+          "output_index": 66,
+          "source_time_seconds": 36.28
+        },
+        {
+          "id": "who-020",
+          "output_index": 0,
+          "source_time_seconds": 37.24
+        },
+        {
+          "id": "who-020",
+          "output_index": 13,
+          "source_time_seconds": 37.76
+        },
+        {
+          "id": "who-020",
+          "output_index": 25,
+          "source_time_seconds": 38.24
+        },
+        {
+          "id": "who-020",
+          "output_index": 38,
+          "source_time_seconds": 38.76
+        },
+        {
+          "id": "who-020",
+          "output_index": 50,
+          "source_time_seconds": 39.24
+        },
+        {
+          "id": "who-020",
+          "output_index": 63,
+          "source_time_seconds": 39.76
+        },
+        {
+          "id": "who-020",
+          "output_index": 74,
+          "source_time_seconds": 40.2
+        },
+        {
+          "id": "who-021",
+          "output_index": 0,
+          "source_time_seconds": 41.28
+        },
+        {
+          "id": "who-021",
+          "output_index": 13,
+          "source_time_seconds": 41.8
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-06.jpg",
+      "sha256": "bf054582d1a97db2517873c8a453e663c8abdc76ae9581660277d4294398dac8",
+      "frames": [
+        {
+          "id": "who-021",
+          "output_index": 25,
+          "source_time_seconds": 42.28
+        },
+        {
+          "id": "who-021",
+          "output_index": 38,
+          "source_time_seconds": 42.8
+        },
+        {
+          "id": "who-021",
+          "output_index": 50,
+          "source_time_seconds": 43.28
+        },
+        {
+          "id": "who-021",
+          "output_index": 58,
+          "source_time_seconds": 43.6
+        },
+        {
+          "id": "who-022",
+          "output_index": 0,
+          "source_time_seconds": 44.72
+        },
+        {
+          "id": "who-022",
+          "output_index": 13,
+          "source_time_seconds": 45.24
+        },
+        {
+          "id": "who-022",
+          "output_index": 25,
+          "source_time_seconds": 45.72
+        },
+        {
+          "id": "who-022",
+          "output_index": 38,
+          "source_time_seconds": 46.24
+        },
+        {
+          "id": "who-022",
+          "output_index": 50,
+          "source_time_seconds": 46.72
+        },
+        {
+          "id": "who-022",
+          "output_index": 58,
+          "source_time_seconds": 47.04
+        },
+        {
+          "id": "who-023",
+          "output_index": 0,
+          "source_time_seconds": 48.04
+        },
+        {
+          "id": "who-023",
+          "output_index": 13,
+          "source_time_seconds": 48.56
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-07.jpg",
+      "sha256": "b3f12fc48980531e9fead7b90e818c70fb82252722fea372b78066903b8a5526",
+      "frames": [
+        {
+          "id": "who-023",
+          "output_index": 25,
+          "source_time_seconds": 49.04
+        },
+        {
+          "id": "who-023",
+          "output_index": 38,
+          "source_time_seconds": 49.56
+        },
+        {
+          "id": "who-023",
+          "output_index": 45,
+          "source_time_seconds": 49.84
+        },
+        {
+          "id": "who-024",
+          "output_index": 0,
+          "source_time_seconds": 50.64
+        },
+        {
+          "id": "who-024",
+          "output_index": 13,
+          "source_time_seconds": 51.16
+        },
+        {
+          "id": "who-024",
+          "output_index": 25,
+          "source_time_seconds": 51.64
+        },
+        {
+          "id": "who-024",
+          "output_index": 38,
+          "source_time_seconds": 52.16
+        },
+        {
+          "id": "who-024",
+          "output_index": 50,
+          "source_time_seconds": 52.64
+        },
+        {
+          "id": "who-024",
+          "output_index": 58,
+          "source_time_seconds": 52.96
+        },
+        {
+          "id": "who-025",
+          "output_index": 0,
+          "source_time_seconds": 53.92
+        },
+        {
+          "id": "who-025",
+          "output_index": 13,
+          "source_time_seconds": 54.44
+        },
+        {
+          "id": "who-025",
+          "output_index": 25,
+          "source_time_seconds": 54.92
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-08.jpg",
+      "sha256": "31e2773351bf2f8ed15c22c8fa29b75d44b75b7d189579880f748b3e5dafcd5e",
+      "frames": [
+        {
+          "id": "who-025",
+          "output_index": 38,
+          "source_time_seconds": 55.44
+        },
+        {
+          "id": "who-025",
+          "output_index": 50,
+          "source_time_seconds": 55.92
+        },
+        {
+          "id": "who-025",
+          "output_index": 63,
+          "source_time_seconds": 56.44
+        },
+        {
+          "id": "who-025",
+          "output_index": 75,
+          "source_time_seconds": 56.92
+        },
+        {
+          "id": "who-025",
+          "output_index": 88,
+          "source_time_seconds": 57.44
+        },
+        {
+          "id": "who-025",
+          "output_index": 100,
+          "source_time_seconds": 57.92
+        },
+        {
+          "id": "who-025",
+          "output_index": 113,
+          "source_time_seconds": 58.44
+        },
+        {
+          "id": "who-025",
+          "output_index": 125,
+          "source_time_seconds": 58.92
+        },
+        {
+          "id": "who-025",
+          "output_index": 138,
+          "source_time_seconds": 59.44
+        },
+        {
+          "id": "who-025",
+          "output_index": 150,
+          "source_time_seconds": 59.92
+        },
+        {
+          "id": "who-025",
+          "output_index": 163,
+          "source_time_seconds": 60.44
+        },
+        {
+          "id": "who-025",
+          "output_index": 175,
+          "source_time_seconds": 60.92
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-09.jpg",
+      "sha256": "59a5f257bce6dbbb26434a3ae68a6f503c8db807700ec284e05fb8eb62fc45d8",
+      "frames": [
+        {
+          "id": "who-025",
+          "output_index": 179,
+          "source_time_seconds": 61.08
+        },
+        {
+          "id": "who-026",
+          "output_index": 0,
+          "source_time_seconds": 64.96
+        },
+        {
+          "id": "who-026",
+          "output_index": 13,
+          "source_time_seconds": 65.48
+        },
+        {
+          "id": "who-026",
+          "output_index": 25,
+          "source_time_seconds": 65.96
+        },
+        {
+          "id": "who-026",
+          "output_index": 26,
+          "source_time_seconds": 66.0
+        },
+        {
+          "id": "who-027",
+          "output_index": 0,
+          "source_time_seconds": 67.12
+        },
+        {
+          "id": "who-027",
+          "output_index": 13,
+          "source_time_seconds": 67.64
+        },
+        {
+          "id": "who-027",
+          "output_index": 25,
+          "source_time_seconds": 68.12
+        },
+        {
+          "id": "who-027",
+          "output_index": 32,
+          "source_time_seconds": 68.4
+        },
+        {
+          "id": "jhu-001",
+          "output_index": 0,
+          "source_time_seconds": 8.041366666666667
+        },
+        {
+          "id": "jhu-001",
+          "output_index": 15,
+          "source_time_seconds": 8.541866666666667
+        },
+        {
+          "id": "jhu-001",
+          "output_index": 30,
+          "source_time_seconds": 9.042366666666666
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-10.jpg",
+      "sha256": "b58fc2dfe0e4eebd33acf5c228c0221f8a0107fbff9fe28a9f68260a7f7d159e",
+      "frames": [
+        {
+          "id": "jhu-001",
+          "output_index": 45,
+          "source_time_seconds": 9.542866666666667
+        },
+        {
+          "id": "jhu-001",
+          "output_index": 60,
+          "source_time_seconds": 10.043366666666667
+        },
+        {
+          "id": "jhu-001",
+          "output_index": 75,
+          "source_time_seconds": 10.543866666666666
+        },
+        {
+          "id": "jhu-001",
+          "output_index": 90,
+          "source_time_seconds": 11.044366666666667
+        },
+        {
+          "id": "jhu-001",
+          "output_index": 93,
+          "source_time_seconds": 11.144466666666666
+        },
+        {
+          "id": "jhu-002",
+          "output_index": 0,
+          "source_time_seconds": 11.978633333333333
+        },
+        {
+          "id": "jhu-002",
+          "output_index": 15,
+          "source_time_seconds": 12.479133333333333
+        },
+        {
+          "id": "jhu-002",
+          "output_index": 30,
+          "source_time_seconds": 12.979633333333334
+        },
+        {
+          "id": "jhu-002",
+          "output_index": 45,
+          "source_time_seconds": 13.480133333333333
+        },
+        {
+          "id": "jhu-002",
+          "output_index": 60,
+          "source_time_seconds": 13.980633333333333
+        },
+        {
+          "id": "jhu-002",
+          "output_index": 75,
+          "source_time_seconds": 14.481133333333334
+        },
+        {
+          "id": "jhu-002",
+          "output_index": 90,
+          "source_time_seconds": 14.981633333333333
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-11.jpg",
+      "sha256": "10e42c3e2704493271ab604e2e5aee7141dacd00b1769694a3e09ced53690f27",
+      "frames": [
+        {
+          "id": "jhu-002",
+          "output_index": 96,
+          "source_time_seconds": 15.181833333333334
+        },
+        {
+          "id": "jhu-003",
+          "output_index": 0,
+          "source_time_seconds": 16.049366666666668
+        },
+        {
+          "id": "jhu-003",
+          "output_index": 15,
+          "source_time_seconds": 16.549866666666667
+        },
+        {
+          "id": "jhu-003",
+          "output_index": 30,
+          "source_time_seconds": 17.050366666666665
+        },
+        {
+          "id": "jhu-003",
+          "output_index": 45,
+          "source_time_seconds": 17.550866666666668
+        },
+        {
+          "id": "jhu-003",
+          "output_index": 60,
+          "source_time_seconds": 18.051366666666667
+        },
+        {
+          "id": "jhu-003",
+          "output_index": 61,
+          "source_time_seconds": 18.084733333333332
+        },
+        {
+          "id": "jhu-004",
+          "output_index": 0,
+          "source_time_seconds": 19.7197
+        },
+        {
+          "id": "jhu-004",
+          "output_index": 15,
+          "source_time_seconds": 20.2202
+        },
+        {
+          "id": "jhu-004",
+          "output_index": 30,
+          "source_time_seconds": 20.7207
+        },
+        {
+          "id": "jhu-004",
+          "output_index": 45,
+          "source_time_seconds": 21.2212
+        },
+        {
+          "id": "jhu-004",
+          "output_index": 60,
+          "source_time_seconds": 21.7217
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-12.jpg",
+      "sha256": "164e3f156dbab162a613a5a4dc8bcda2107c9fa8d80ea1cd3810e5032b99d412",
+      "frames": [
+        {
+          "id": "jhu-004",
+          "output_index": 75,
+          "source_time_seconds": 22.2222
+        },
+        {
+          "id": "jhu-004",
+          "output_index": 89,
+          "source_time_seconds": 22.689333333333334
+        },
+        {
+          "id": "jhu-005",
+          "output_index": 0,
+          "source_time_seconds": 23.6236
+        },
+        {
+          "id": "jhu-005",
+          "output_index": 15,
+          "source_time_seconds": 24.1241
+        },
+        {
+          "id": "jhu-005",
+          "output_index": 30,
+          "source_time_seconds": 24.6246
+        },
+        {
+          "id": "jhu-005",
+          "output_index": 45,
+          "source_time_seconds": 25.1251
+        },
+        {
+          "id": "jhu-005",
+          "output_index": 60,
+          "source_time_seconds": 25.6256
+        },
+        {
+          "id": "jhu-005",
+          "output_index": 75,
+          "source_time_seconds": 26.1261
+        },
+        {
+          "id": "jhu-005",
+          "output_index": 84,
+          "source_time_seconds": 26.4264
+        },
+        {
+          "id": "jhu-006",
+          "output_index": 0,
+          "source_time_seconds": 27.360666666666667
+        },
+        {
+          "id": "jhu-006",
+          "output_index": 15,
+          "source_time_seconds": 27.861166666666666
+        },
+        {
+          "id": "jhu-006",
+          "output_index": 30,
+          "source_time_seconds": 28.361666666666668
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-13.jpg",
+      "sha256": "9a2cc731953ec2a0ec30854c9cea0f64a7017dbb4493d0ff50df901ab771e58f",
+      "frames": [
+        {
+          "id": "jhu-006",
+          "output_index": 45,
+          "source_time_seconds": 28.862166666666667
+        },
+        {
+          "id": "jhu-006",
+          "output_index": 60,
+          "source_time_seconds": 29.362666666666666
+        },
+        {
+          "id": "jhu-006",
+          "output_index": 75,
+          "source_time_seconds": 29.863166666666668
+        },
+        {
+          "id": "jhu-006",
+          "output_index": 79,
+          "source_time_seconds": 29.99663333333333
+        },
+        {
+          "id": "jhu-007",
+          "output_index": 0,
+          "source_time_seconds": 30.864166666666666
+        },
+        {
+          "id": "jhu-007",
+          "output_index": 15,
+          "source_time_seconds": 31.36466666666667
+        },
+        {
+          "id": "jhu-007",
+          "output_index": 30,
+          "source_time_seconds": 31.865166666666667
+        },
+        {
+          "id": "jhu-007",
+          "output_index": 45,
+          "source_time_seconds": 32.36566666666667
+        },
+        {
+          "id": "jhu-007",
+          "output_index": 60,
+          "source_time_seconds": 32.866166666666665
+        },
+        {
+          "id": "jhu-007",
+          "output_index": 61,
+          "source_time_seconds": 32.89953333333333
+        },
+        {
+          "id": "jhu-008",
+          "output_index": 0,
+          "source_time_seconds": 33.900533333333335
+        },
+        {
+          "id": "jhu-008",
+          "output_index": 15,
+          "source_time_seconds": 34.40103333333333
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-14.jpg",
+      "sha256": "d97565eba4d3ed85fbae5205a0acabc1a0f08be710cb35167409dea5cb17ddf7",
+      "frames": [
+        {
+          "id": "jhu-008",
+          "output_index": 30,
+          "source_time_seconds": 34.90153333333333
+        },
+        {
+          "id": "jhu-008",
+          "output_index": 45,
+          "source_time_seconds": 35.402033333333335
+        },
+        {
+          "id": "jhu-008",
+          "output_index": 47,
+          "source_time_seconds": 35.46876666666667
+        },
+        {
+          "id": "jhu-009",
+          "output_index": 0,
+          "source_time_seconds": 36.302933333333335
+        },
+        {
+          "id": "jhu-009",
+          "output_index": 15,
+          "source_time_seconds": 36.80343333333333
+        },
+        {
+          "id": "jhu-009",
+          "output_index": 30,
+          "source_time_seconds": 37.30393333333333
+        },
+        {
+          "id": "jhu-009",
+          "output_index": 45,
+          "source_time_seconds": 37.804433333333336
+        },
+        {
+          "id": "jhu-009",
+          "output_index": 60,
+          "source_time_seconds": 38.30493333333333
+        },
+        {
+          "id": "jhu-009",
+          "output_index": 68,
+          "source_time_seconds": 38.571866666666665
+        },
+        {
+          "id": "jhu-010",
+          "output_index": 0,
+          "source_time_seconds": 39.40603333333333
+        },
+        {
+          "id": "jhu-010",
+          "output_index": 15,
+          "source_time_seconds": 39.906533333333336
+        },
+        {
+          "id": "jhu-010",
+          "output_index": 30,
+          "source_time_seconds": 40.40703333333333
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-15.jpg",
+      "sha256": "704595caff7c36ca87fccd31cdd03d0d1e7830898d08014e0ca6dbc4c3d5bd7f",
+      "frames": [
+        {
+          "id": "jhu-010",
+          "output_index": 45,
+          "source_time_seconds": 40.90753333333333
+        },
+        {
+          "id": "jhu-010",
+          "output_index": 60,
+          "source_time_seconds": 41.408033333333336
+        },
+        {
+          "id": "jhu-010",
+          "output_index": 75,
+          "source_time_seconds": 41.90853333333333
+        },
+        {
+          "id": "jhu-010",
+          "output_index": 77,
+          "source_time_seconds": 41.97526666666667
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 0,
+          "source_time_seconds": 43.676966666666665
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 15,
+          "source_time_seconds": 44.17746666666667
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 30,
+          "source_time_seconds": 44.67796666666667
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 45,
+          "source_time_seconds": 45.178466666666665
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 60,
+          "source_time_seconds": 45.67896666666667
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 75,
+          "source_time_seconds": 46.17946666666667
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 90,
+          "source_time_seconds": 46.679966666666665
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 105,
+          "source_time_seconds": 47.18046666666667
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/train_development-16.jpg",
+      "sha256": "617dc294fa4dc61151df5f5e1b884d4afb69b7b7673e86309609531602fc5911",
+      "frames": [
+        {
+          "id": "jhu-011",
+          "output_index": 120,
+          "source_time_seconds": 47.68096666666667
+        },
+        {
+          "id": "jhu-011",
+          "output_index": 135,
+          "source_time_seconds": 48.181466666666665
+        },
+        {
+          "id": "jhu-012",
+          "output_index": 0,
+          "source_time_seconds": 59.059
+        },
+        {
+          "id": "jhu-012",
+          "output_index": 15,
+          "source_time_seconds": 59.5595
+        },
+        {
+          "id": "jhu-012",
+          "output_index": 25,
+          "source_time_seconds": 59.893166666666666
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/validation_development-01.jpg",
+      "sha256": "3b4e20465eeddf95440e57a24493b2bcd2cff9b3d354d5f9961c790ef119adb5",
+      "frames": [
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 0,
+          "source_time_seconds": 9.008291666666667
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 6,
+          "source_time_seconds": 9.258541666666666
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 12,
+          "source_time_seconds": 9.508791666666667
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 18,
+          "source_time_seconds": 9.759041666666667
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 24,
+          "source_time_seconds": 10.009291666666666
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 30,
+          "source_time_seconds": 10.259541666666667
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 36,
+          "source_time_seconds": 10.509791666666667
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 42,
+          "source_time_seconds": 10.760041666666666
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 48,
+          "source_time_seconds": 11.010291666666667
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 54,
+          "source_time_seconds": 11.260541666666667
+        },
+        {
+          "id": "safe_hands-eval-001",
+          "output_index": 59,
+          "source_time_seconds": 11.469083333333334
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 0,
+          "source_time_seconds": 17.016291666666667
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/validation_development-02.jpg",
+      "sha256": "4471dfc68ff429e03a47a75ba51d7030ab707b6ae95a626f0410681c912c7529",
+      "frames": [
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 6,
+          "source_time_seconds": 17.266541666666665
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 12,
+          "source_time_seconds": 17.516791666666666
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 18,
+          "source_time_seconds": 17.767041666666668
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 24,
+          "source_time_seconds": 18.017291666666665
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 30,
+          "source_time_seconds": 18.267541666666666
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 36,
+          "source_time_seconds": 18.517791666666668
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 42,
+          "source_time_seconds": 18.768041666666665
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 48,
+          "source_time_seconds": 19.018291666666666
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 54,
+          "source_time_seconds": 19.268541666666668
+        },
+        {
+          "id": "safe_hands-eval-002",
+          "output_index": 57,
+          "source_time_seconds": 19.393666666666668
+        },
+        {
+          "id": "safe_hands-eval-003",
+          "output_index": 0,
+          "source_time_seconds": 24.732333333333333
+        },
+        {
+          "id": "safe_hands-eval-003",
+          "output_index": 6,
+          "source_time_seconds": 24.982583333333334
+        }
+      ]
+    },
+    {
+      "path": "videos/review/text-clean-v1/prepared-release/validation_development-03.jpg",
+      "sha256": "96804ab4326587d7df99fa739e89019c2747431ff82d3d06d5a8f472fbb6587a",
+      "frames": [
+        {
+          "id": "safe_hands-eval-003",
+          "output_index": 12,
+          "source_time_seconds": 25.232833333333332
+        },
+        {
+          "id": "safe_hands-eval-003",
+          "output_index": 18,
+          "source_time_seconds": 25.483083333333333
+        }
+      ]
+    }
+  ],
+  "runtime": {
+    "python": "3.13.0",
+    "pyav": "18.1.0",
+    "pillow": "12.3.0",
+    "ffmpeg_libraries": {
+      "libavutil": [
+        60,
+        26,
+        102
+      ],
+      "libavcodec": [
+        62,
+        28,
+        102
+      ],
+      "libavformat": [
+        62,
+        12,
+        102
+      ],
+      "libavdevice": [
+        62,
+        3,
+        102
+      ],
+      "libavfilter": [
+        11,
+        14,
+        102
+      ],
+      "libswscale": [
+        9,
+        5,
+        102
+      ],
+      "libswresample": [
+        6,
+        3,
+        102
+      ]
+    }
+  },
+  "created_utc": "2026-10-09T20:18:22.151432+00:00",
+  "approval_record": "data/training/pilot-text-clean-v1/media-approval.json",
+  "refined_utc": "2026-10-09T20:27:58.813453+00:00"
+}

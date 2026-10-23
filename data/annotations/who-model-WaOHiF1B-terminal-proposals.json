@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "training_approved": false,
+  "source": "outputs/hopper/who_model_compare_WaOHiF1B-terminal.txt",
+  "conditions": {
+    "baseline": {
+      "schema_version": 1,
+      "annotation_id": "who_model_compare_WaOHiF1B-baseline-terminal-transcription",
+      "review_type": "terminal_action_visibility_transcription",
+      "training_approved": false,
+      "clip_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "duration_seconds": 71,
+      "original_seconds_offset": 10,
+      "model_run": "/home/sandb/argus-qwen/outputs/who_model_compare_WaOHiF1B/baseline",
+      "clip_identity_basis": "Runner requires the verified clip; actual run.json not yet received.",
+      "field_scope": "Only printed action, interval and visibility; side, evidence and uncertainty unavailable.",
+      "windows": [
+        {
+          "window_id": 1,
+          "start_seconds": 0,
+          "end_seconds": 10,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 0.0,
+              "end_seconds": 2.8,
+              "action": "other_action",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 2.8,
+              "end_seconds": 5.0,
+              "action": "other_action",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 5.0,
+              "end_seconds": 9.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 9.0,
+              "end_seconds": 10.0,
+              "action": "other_action",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 2,
+          "start_seconds": 8,
+          "end_seconds": 18,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 8.0,
+              "end_seconds": 10.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 10.0,
+              "end_seconds": 11.0,
+              "action": "other_action",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 11.0,
+              "end_seconds": 13.0,
+              "action": "apply_soap",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 13.0,
+              "end_seconds": 14.0,
+              "action": "transition",
+              "visibility": "partial"
+            },
+            {
+              "start_seconds": 14.0,
+              "end_seconds": 18.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 3,
+          "start_seconds": 16,
+          "end_seconds": 26,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 16.0,
+              "end_seconds": 26.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 4,
+          "start_seconds": 24,
+          "end_seconds": 34,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 24.0,
+              "end_seconds": 29.8,
+              "action": "rub_palms",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 29.8,
+              "end_seconds": 32.0,
+              "action": "transition",
+              "visibility": "partial"
+            },
+            {
+              "start_seconds": 32.0,
+              "end_seconds": 34.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 5,
+          "start_seconds": 32,
+          "end_seconds": 42,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 32.0,
+              "end_seconds": 33.0,
+              "action": "idle",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 33.0,
+              "end_seconds": 42.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 6,
+          "start_seconds": 40,
+          "end_seconds": 50,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 40.0,
+              "end_seconds": 50.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 7,
+          "start_seconds": 48,
+          "end_seconds": 58,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 48.0,
+              "end_seconds": 53.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 53.0,
+              "end_seconds": 58.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 8,
+          "start_seconds": 56,
+          "end_seconds": 66,
+          "input_tokens_as_printed": 2427,
+          "segments": [
+            {
+              "start_seconds": 56.0,
+              "end_seconds": 62.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 62.0,
+              "end_seconds": 66.0,
+              "action": "dry_hands",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 9,
+          "start_seconds": 64,
+          "end_seconds": 71,
+          "input_tokens_as_printed": 1861,
+          "segments": [
+            {
+              "start_seconds": 64.0,
+              "end_seconds": 66.0,
+              "action": "dry_hands",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 66.0,
+              "end_seconds": 69.0,
+              "action": "dry_hands",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 69.0,
+              "end_seconds": 71.0,
+              "action": "other_action",
+              "visibility": "clear"
+            }
+          ]
+        }
+      ]
+    },
+    "qwen35": {
+      "schema_version": 1,
+      "annotation_id": "who_model_compare_WaOHiF1B-qwen35-terminal-transcription",
+      "review_type": "terminal_action_visibility_transcription",
+      "training_approved": false,
+      "clip_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+      "duration_seconds": 71,
+      "original_seconds_offset": 10,
+      "model_run": "/home/sandb/argus-qwen/outputs/who_model_compare_WaOHiF1B/qwen35",
+      "clip_identity_basis": "Runner requires the verified clip; actual run.json not yet received.",
+      "field_scope": "Only printed action, interval and visibility; side, evidence and uncertainty unavailable.",
+      "windows": [
+        {
+          "window_id": 1,
+          "start_seconds": 0,
+          "end_seconds": 10,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 0.0,
+              "end_seconds": 2.0,
+              "action": "transition",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 2.0,
+              "end_seconds": 4.0,
+              "action": "other_action",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 4.0,
+              "end_seconds": 6.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 6.0,
+              "end_seconds": 10.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 2,
+          "start_seconds": 8,
+          "end_seconds": 18,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 8.0,
+              "end_seconds": 10.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 10.0,
+              "end_seconds": 11.0,
+              "action": "transition",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 11.0,
+              "end_seconds": 13.0,
+              "action": "apply_soap",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 13.0,
+              "end_seconds": 18.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 3,
+          "start_seconds": 16,
+          "end_seconds": 26,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 16.0,
+              "end_seconds": 19.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 19.0,
+              "end_seconds": 21.0,
+              "action": "rub_dorsum",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 21.0,
+              "end_seconds": 23.0,
+              "action": "rub_interlaced_palms",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 23.0,
+              "end_seconds": 26.0,
+              "action": "rub_fingertips",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 4,
+          "start_seconds": 24,
+          "end_seconds": 34,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 24.0,
+              "end_seconds": 29.0,
+              "action": "rub_dorsum",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 29.0,
+              "end_seconds": 32.0,
+              "action": "insufficient_visibility",
+              "visibility": "insufficient"
+            },
+            {
+              "start_seconds": 32.0,
+              "end_seconds": 34.0,
+              "action": "rub_dorsum",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 5,
+          "start_seconds": 32,
+          "end_seconds": 42,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 32.0,
+              "end_seconds": 33.0,
+              "action": "idle",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 33.0,
+              "end_seconds": 42.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 6,
+          "start_seconds": 40,
+          "end_seconds": 50,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 40.0,
+              "end_seconds": 42.0,
+              "action": "rub_thumb",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 42.0,
+              "end_seconds": 45.0,
+              "action": "rub_fingertips",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 45.0,
+              "end_seconds": 47.0,
+              "action": "rub_thumb",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 47.0,
+              "end_seconds": 50.0,
+              "action": "rub_fingertips",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 7,
+          "start_seconds": 48,
+          "end_seconds": 58,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 48.0,
+              "end_seconds": 50.0,
+              "action": "rub_palms",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 50.0,
+              "end_seconds": 53.0,
+              "action": "rub_dorsum",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 53.0,
+              "end_seconds": 58.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 8,
+          "start_seconds": 56,
+          "end_seconds": 66,
+          "input_tokens_as_printed": 2457,
+          "segments": [
+            {
+              "start_seconds": 56.0,
+              "end_seconds": 62.0,
+              "action": "water_contact",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 62.0,
+              "end_seconds": 66.0,
+              "action": "dry_hands",
+              "visibility": "clear"
+            }
+          ]
+        },
+        {
+          "window_id": 9,
+          "start_seconds": 64,
+          "end_seconds": 71,
+          "input_tokens_as_printed": 1891,
+          "segments": [
+            {
+              "start_seconds": 64.0,
+              "end_seconds": 65.0,
+              "action": "other_action",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 65.0,
+              "end_seconds": 69.0,
+              "action": "dry_hands",
+              "visibility": "clear"
+            },
+            {
+              "start_seconds": 69.0,
+              "end_seconds": 71.0,
+              "action": "close_tap_with_towel",
+              "visibility": "clear"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

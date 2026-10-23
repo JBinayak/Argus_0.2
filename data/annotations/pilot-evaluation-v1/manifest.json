@@ -1,0 +1,7 @@
+{
+  "reference_id": "pilot-evaluation-v1",
+  "training_approved": false,
+  "files_sha256": {
+    "labels.json": "29fafa92bd8085fbcd9b93525494d7d900401ef24bf8115fb24fab3c7fd69474"
+  }
+}

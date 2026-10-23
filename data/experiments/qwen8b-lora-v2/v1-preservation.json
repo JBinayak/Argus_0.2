@@ -1,0 +1,8 @@
+{
+  "source_files_identical_to_original_packet": {
+    "qwen8b_common.py": true,
+    "run_qwen8b.py": true,
+    "score_qwen8b.py": true
+  },
+  "original_packet_sha256": "582401f8b2860bbc4a016ff835a62e4623bea5def084e8338e9e14215e74e5d0"
+}

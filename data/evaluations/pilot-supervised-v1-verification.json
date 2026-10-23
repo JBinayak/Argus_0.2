@@ -1,0 +1,45 @@
+{
+  "verified": true,
+  "replayed_classifier": false,
+  "epochs": 250,
+  "selected_epoch": 1,
+  "approved_targets_and_native_samples_checked": true,
+  "training_correct": 16,
+  "training_clips": 27,
+  "validation_correct": 0,
+  "validation_clips": 3,
+  "reserved_test_accessed": false,
+  "result_manifest_sha256": "e43802e9f840e5e2c5e433ed22240dc5871b938e1c05b1c6ebbeabe9ec337bef",
+  "verified_utc": "2026-10-12T13:56:38.608749+00:00",
+  "archive": {
+    "path": "outputs/experiments/pilot-supervised-v1-result.zip",
+    "bytes": 297283,
+    "sha256": "8fde3dd2d92abfda0f1b41a29951ca906e2a00a0187dd52c31f6cbe5cec59f60",
+    "matches_downloaded_checksum": true,
+    "integrity_and_unique_safe_member_names_checked": true
+  },
+  "hopper_replay": {
+    "verified": true,
+    "replayed_classifier": true,
+    "epochs": 250,
+    "selected_epoch": 1,
+    "approved_targets_and_native_samples_checked": false,
+    "training_correct": 16,
+    "training_clips": 27,
+    "validation_correct": 0,
+    "validation_clips": 3,
+    "reserved_test_accessed": false,
+    "result_manifest_sha256": "e43802e9f840e5e2c5e433ed22240dc5871b938e1c05b1c6ebbeabe9ec337bef"
+  },
+  "trainer_and_plan_match_local_launch": true,
+  "verifier_matches_local": true,
+  "raw_training_log_matches_result": true,
+  "majority_baseline_recomputed": true,
+  "majority_baseline_class": "insufficient_visibility",
+  "native_frame_audit_matches": 480,
+  "normalized_input_hashes_recomputed_locally": false,
+  "notes": [
+    "Hopper replay reproduces selected checkpoint probabilities from cached features and training-only normalization. Local verification matches all approved targets and sampled native RGB hashes to frozen preparation audits.",
+    "Local verification does not rerun the video encoder. Initial-head scores are reported by the trainer; initial head weights were not retained."
+  ]
+}

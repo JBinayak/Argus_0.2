@@ -1,0 +1,27 @@
+{
+  "status": "completed_downloaded_and_verified",
+  "date_local": "2026-10-21",
+  "remote_root": "/home/sandb/argus-qwen/experiments/qwen8b-refinement-v3",
+  "script_sha256": "30ff5c51c71c7e3cd46f95c8e28f13f092dea0bf108ad226e76271d4954b1f79",
+  "local_cpu_examples_verified": 194,
+  "local_tiny_model_tests_passed": 3,
+  "v2_fit_diagnostic_observed": {
+    "training_correct": 52,
+    "training_total": 137,
+    "training_macro_f1": 0.412543230836949,
+    "validation_correct": 16,
+    "validation_total": 57,
+    "validation_macro_f1": 0.36009695332575586,
+    "all_saved_validation_predictions_replayed": true
+  },
+  "reserved_test_accessed": false,
+  "verified_date_local": "2026-10-22",
+  "verification": "data/evaluations/qwen8b-choices-v3-run-001-verification.json",
+  "selected_correct": 24,
+  "selected_total": 57,
+  "selected_epoch": 6,
+  "selected_macro_f1": 0.5174897119341564,
+  "training_correct": 118,
+  "gate_passed": false,
+  "fresh_gpu_replay_exact_logits": true
+}

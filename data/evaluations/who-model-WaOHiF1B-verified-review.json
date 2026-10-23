@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "completed_provisional_verified_review",
+  "training_approved": false,
+  "run_id": "who_model_compare_WaOHiF1B",
+  "reviewed_utc": "2026-10-07T20:56:05.579009+00:00",
+  "checks": {
+    "all_18_raw_response_integrity_checks_passed": true,
+    "all_18_responses_reparsed_and_match_recorded_segments": true,
+    "both_proposal_exports_match_recorded_predictions": true,
+    "both_models_all_nine_windows_completed_without_truncation": true,
+    "all_recorded_controls_pass_comparator": true,
+    "recorded_source_hashes_match_local_files": true,
+    "recorded_native_frame_plan_matches_local_verified_clip_decode": true,
+    "full_comparison_reproduced_except_calculation_timestamp": true,
+    "downloaded_markdown_matches_saved_comparison": true,
+    "terminal_summary_matches_full_results": true,
+    "reference_hash_matches_remote_comparison": true,
+    "candidate_revision_and_weight_sizes_match_recorded_download_provenance": true,
+    "selected_recorded_versions_match_package_inventories": true
+  },
+  "input_sha256": {
+    "archive": "01b30a7ad0729b568623714220376a2a91dfba9da1e175efca28ce37a8ec1853",
+    "local_video": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+    "reference": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b",
+    "baseline": "141ab1437fe82caaf7a8cdf99d99dc43cfb6a1de34019cbf065143a3d84e0e0b",
+    "qwen35": "a03801beeed20f72cde1be613e53aef2fb6c1bc54f8b48b5f1a761ada2294fde",
+    "remote_comparison": "dc292a21f2a83c10127fb98057fdbd0e81386dde60f418294b4d05c6e29ec9f3"
+  },
+  "candidate_revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+  "versions": {
+    "baseline": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "transformers": "4.57.6",
+      "bitsandbytes": "0.50.2",
+      "qwen-vl-utils": "0.0.14",
+      "av": "18.1.0"
+    },
+    "qwen35": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "transformers": "5.19.0",
+      "bitsandbytes": "0.50.2",
+      "qwen-vl-utils": "0.0.14",
+      "av": "18.1.0"
+    }
+  },
+  "resource_changes": {
+    "generation_percent": 76.51,
+    "peak_allocated_gib": -1.58
+  },
+  "summary": {
+    "baseline": {
+      "unanimous_label_match_seconds": 27.4,
+      "conflict_seconds": 2.0,
+      "uncovered_clip_seconds": 0.0,
+      "window_gap_seconds": 0.0,
+      "four_technique_unanimous_match_seconds": 0.0,
+      "four_technique_any_match_seconds": 0.0,
+      "four_technique_core_any_match_seconds": 0.0,
+      "hidden_any_action_credit_seconds": 4.8,
+      "hidden_any_abstention_seconds": 0.0
+    },
+    "qwen35": {
+      "unanimous_label_match_seconds": 28.9,
+      "conflict_seconds": 11.0,
+      "uncovered_clip_seconds": 0.0,
+      "window_gap_seconds": 0.0,
+      "four_technique_unanimous_match_seconds": 6.0,
+      "four_technique_any_match_seconds": 11.0,
+      "four_technique_core_any_match_seconds": 9.3,
+      "hidden_any_action_credit_seconds": 5.2,
+      "hidden_any_abstention_seconds": 2.5
+    }
+  },
+  "candidate_improvement_under_declared_rule": false,
+  "limitations": [
+    "No CUDA inference was rerun locally.",
+    "Remote model weights/config files and download hashes are not present for independent verification.",
+    "Input pixels/model tensors were not saved; source integrity and recorded frame plans/shapes support the protocol, rather than independently observing remote tensors.",
+    "Approximate reviewer boundaries and unknown anatomical sides remain pending adjudication.",
+    "This is one previously inspected development clip; broader adoption requires a separately reviewed performance."
+  ]
+}

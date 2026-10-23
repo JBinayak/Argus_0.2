@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "created": "2026-09-29",
+  "purpose": "Selected visual counterexamples to the full WHO Qwen pilot output. Not complete temporal annotations or a held-out evaluation set.",
+  "review_type": "assistant_visual_spot_check",
+  "human_review": "pending",
+  "training_approved": false,
+  "clip_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+  "clip_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+  "original_seconds_offset": 10,
+  "remote_model_run": "/home/sandb/argus-qwen/outputs/who_full_pilot_odaga2ci",
+  "model_evidence_source": "User-provided terminal window summaries; remote raw JSON and evidence explanations have not been retrieved.",
+  "anchors": [
+    {
+      "sampled_clip_seconds": [14, 14.52, 15],
+      "proposed_action": "insufficient_visibility",
+      "anatomical_side": "unknown",
+      "model_action": "rub_palms",
+      "model_window_clip_seconds": [8, 18],
+      "evidence": "Torso and sink are visible, but the hands are outside the image. The model credits visible rubbing from 14 seconds despite missing hand evidence.",
+      "review_image": "videos/review/01_smoke_review.jpg"
+    },
+    {
+      "sampled_clip_seconds": [21, 22, 23],
+      "proposed_action": "rub_dorsum",
+      "anatomical_side": "unknown",
+      "model_action": "rub_palms",
+      "model_window_clip_seconds": [16, 26],
+      "evidence": "One palm contacts the back of the opposite hand; changing positions across sampled frames support rubbing. This is distinguishable from opposing palm-to-palm contact.",
+      "review_image": "videos/review/01_technique_errors.jpg"
+    },
+    {
+      "sampled_clip_seconds": [48, 49, 50],
+      "proposed_action": "rub_fingertips",
+      "anatomical_side": "unknown",
+      "model_action": "rub_palms",
+      "model_window_clip_seconds": [48, 58],
+      "evidence": "Grouped fingertips contact and change position against the open opposite palm. This is not flat palm-to-palm rubbing.",
+      "review_image": "videos/review/01_technique_details.jpg"
+    }
+  ],
+  "limitations": [
+    "Sample times are observation points, not complete action start/end boundaries.",
+    "No anatomical side coverage, technique correctness, clinical compliance or omitted-step assessment is approved.",
+    "Examples were selected after inspecting model errors and must not be presented as independent benchmark accuracy."
+  ]
+}

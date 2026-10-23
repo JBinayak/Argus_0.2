@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "experiment": "who_gemini_multi_agent_app_v1",
+  "created_utc": "2026-10-22T15:32:57.354445+00:00",
+  "training_approved": false,
+  "status": "frozen_before_inference",
+  "inputs": [
+    {
+      "id": "E01",
+      "file": "E01.mp4",
+      "sha256": "35614660988cea41ab270c2c0fd74584a5bf3daec34469361bb8f84ada2ee4b0"
+    },
+    {
+      "id": "E02",
+      "file": "E02.mp4",
+      "sha256": "8f52f85da69a7163263a16bee7764d98357bbaba9c8e37c45f16433ca72f7da6"
+    },
+    {
+      "id": "E03",
+      "file": "E03.mp4",
+      "sha256": "930ad1860d66d883c21b410f7165eda952cc7bf33b550e1a02c702a28bcf9da3"
+    },
+    {
+      "id": "E04",
+      "file": "E04.mp4",
+      "sha256": "0c68dfb9e45875ff03e92e7aa6655d477b85ab4019a3e123ec8d6868c0bbd34f"
+    },
+    {
+      "id": "E05",
+      "file": "E05.mp4",
+      "sha256": "571ea88a877bfebe1df9827303b1f1a3c43264cfe553457cb6a4a5597b810cf8"
+    },
+    {
+      "id": "E06",
+      "file": "E06.mp4",
+      "sha256": "3c5aaf4d0011a18735934831b38b29048fa701ef2f8d50f592843126b04901b4"
+    },
+    {
+      "id": "E07",
+      "file": "E07.mp4",
+      "sha256": "0fca388a7b1a2df787fd486b0df32430e924a2ed24f387843154fd4e3dd3341c"
+    },
+    {
+      "id": "E08",
+      "file": "E08.mp4",
+      "sha256": "13ef0171eeef542c280b2552554a5464d358dc3f58c29f9850a099415f7d14ff"
+    },
+    {
+      "id": "E09",
+      "file": "E09.mp4",
+      "sha256": "e6155e2bb285e7c97c4e4719a4d3ad344329f4ec35d4f99386cafefec61982c1"
+    }
+  ],
+  "observer_prompt_sha256": "0bf859ec7c6635c038fe421f0c5926f3a90bc366e69c3ed575d7337835919ae7",
+  "model_selection": "Gemini desktop 3.1 Pro, thinking High (UI observed)",
+  "observer_protocol": "Three fresh chats, same nine attachments and identical prompt. Observers never see each other outputs. App submissions sequential, not concurrent server workers.",
+  "primary_single_agent": "observer_1",
+  "aggregation": "For each clip, use the label receiving at least two of three valid votes; otherwise insufficient_visibility. Missing or invalid responses never become votes.",
+  "adjudicator": "One fresh chat, same nine videos plus all observer predictions. Reinspect videos. Can retain, change or abstain without any expected labels. Output same nine-object array.",
+  "scoring": "Score observer_1, observer_2, observer_3, deterministic majority, and adjudicator against existing nine-excerpt development reference only after all inference. Report rubbing recognition, hidden abstentions, overall, and pairwise disagreement.",
+  "limitations": [
+    "Nine familiar excerpts from one development performance; not held-out accuracy.",
+    "Batching nine videos changes the earlier one-video-per-chat task; historical 6/9 is context, not a paired control.",
+    "Same-model errors may be correlated.",
+    "Sequential fresh chats emulate separate observer roles; server state and cross-chat personalization are unverified.",
+    "No equal-compute single-agent control; no claim of resource efficiency.",
+    "Actual app video sampling, inference revision, cost and latency are opaque."
+  ]
+}

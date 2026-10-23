@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "experiment": "jhu_reviewed_excerpts_v1",
+  "status": "verified_development_diagnostic_scored",
+  "training_approved": false,
+  "generated_utc": "2026-10-09T19:47:44.064574+00:00",
+  "reference_provenance": "assistant_adjudication",
+  "summary": {
+    "valid_responses": 13,
+    "total_excerpts": 13,
+    "correct": 10,
+    "rubbing_correct": 7,
+    "rubbing_excerpts": 9,
+    "hidden_correct_abstentions": 0,
+    "hidden_excerpts": 1,
+    "hidden_action_credit_excerpts": 0,
+    "other_correct": 3,
+    "other_excerpts": 3
+  },
+  "per_class": {
+    "dry_hands": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "insufficient_visibility": {
+      "correct": 0,
+      "excerpts": 1
+    },
+    "rub_dorsum": {
+      "correct": 2,
+      "excerpts": 2
+    },
+    "rub_finger_backs": {
+      "correct": 2,
+      "excerpts": 2
+    },
+    "rub_fingertips": {
+      "correct": 0,
+      "excerpts": 2
+    },
+    "rub_interlaced_palms": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "rub_palms": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "rub_thumb": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "water_contact": {
+      "correct": 2,
+      "excerpts": 2
+    }
+  },
+  "rows": [
+    {
+      "id": "J01",
+      "start": 2.5,
+      "end": 4.5,
+      "indices": [
+        75,
+        90,
+        105,
+        120
+      ],
+      "native_frame_indices": [
+        75,
+        90,
+        105,
+        120
+      ],
+      "sampled_clip_seconds": [
+        2.5025,
+        3.003,
+        3.5035000000000003,
+        4.0040000000000004
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15,
+          30,
+          45
+        ],
+        "total_num_frames": 60,
+        "video_backend": "pyav"
+      },
+      "action": "water_contact",
+      "reference_segment": "JHU-ADJ-07",
+      "group": "other",
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly touching the running water stream from the faucet",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J02",
+      "start": 8.5,
+      "end": 10.5,
+      "indices": [
+        255,
+        270,
+        285,
+        300
+      ],
+      "native_frame_indices": [
+        255,
+        270,
+        285,
+        300
+      ],
+      "sampled_clip_seconds": [
+        8.5085,
+        9.009,
+        9.509500000000001,
+        10.01
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15,
+          30,
+          45
+        ],
+        "total_num_frames": 60,
+        "video_backend": "pyav"
+      },
+      "action": "rub_palms",
+      "reference_segment": "JHU-ADJ-11",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "palms are in direct contact and rubbing motion is visible",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J03",
+      "start": 12.5,
+      "end": 14.5,
+      "indices": [
+        375,
+        390,
+        405,
+        420
+      ],
+      "native_frame_indices": [
+        375,
+        390,
+        405,
+        420
+      ],
+      "sampled_clip_seconds": [
+        12.512500000000001,
+        13.013,
+        13.5135,
+        14.014000000000001
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15,
+          30,
+          45
+        ],
+        "total_num_frames": 60,
+        "video_backend": "pyav"
+      },
+      "action": "rub_dorsum",
+      "reference_segment": "JHU-ADJ-13",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "right palm rubbing over left hand's dorsum with interlaced fingers, visible under running water",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J04",
+      "start": 16.5,
+      "end": 17.5,
+      "indices": [
+        495,
+        510
+      ],
+      "native_frame_indices": [
+        495,
+        510
+      ],
+      "sampled_clip_seconds": [
+        16.5165,
+        17.017
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15
+        ],
+        "total_num_frames": 30,
+        "video_backend": "pyav"
+      },
+      "action": "rub_dorsum",
+      "reference_segment": "JHU-ADJ-15",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "right palm rubbing left hand's dorsum with interlaced fingers, visible under running water",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J05",
+      "start": 20.0,
+      "end": 22.0,
+      "indices": [
+        600,
+        615,
+        630,
+        645
+      ],
+      "native_frame_indices": [
+        600,
+        615,
+        630,
+        645
+      ],
+      "sampled_clip_seconds": [
+        20.02,
+        20.520500000000002,
+        21.021,
+        21.5215
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15,
+          30,
+          45
+        ],
+        "total_num_frames": 60,
+        "video_backend": "pyav"
+      },
+      "action": "rub_interlaced_palms",
+      "reference_segment": "JHU-ADJ-18",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_interlaced_palms",
+        "visibility": "clear",
+        "evidence": "palms are together with fingers interlaced and rubbing motion is visible",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J06",
+      "start": 24.0,
+      "end": 26.0,
+      "indices": [
+        720,
+        735,
+        750,
+        765
+      ],
+      "native_frame_indices": [
+        720,
+        735,
+        750,
+        765
+      ],
+      "sampled_clip_seconds": [
+        24.024,
+        24.5245,
+        25.025000000000002,
+        25.5255
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15,
+          30,
+          45
+        ],
+        "total_num_frames": 60,
+        "video_backend": "pyav"
+      },
+      "action": "rub_finger_backs",
+      "reference_segment": "JHU-ADJ-20",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "backs of fingers are bent and rubbed against the opposing palm with fingers interlocked",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J07",
+      "start": 28.0,
+      "end": 29.0,
+      "indices": [
+        840,
+        855
+      ],
+      "native_frame_indices": [
+        840,
+        855
+      ],
+      "sampled_clip_seconds": [
+        28.028000000000002,
+        28.5285
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15
+        ],
+        "total_num_frames": 30,
+        "video_backend": "pyav"
+      },
+      "action": "rub_finger_backs",
+      "reference_segment": "JHU-ADJ-22",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "backs of fingers are bent and rubbed against the opposing palm with interlocked fingers",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J08",
+      "start": 31.5,
+      "end": 32.5,
+      "indices": [
+        945,
+        960
+      ],
+      "native_frame_indices": [
+        945,
+        960
+      ],
+      "sampled_clip_seconds": [
+        31.5315,
+        32.032000000000004
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15
+        ],
+        "total_num_frames": 30,
+        "video_backend": "pyav"
+      },
+      "action": "rub_thumb",
+      "reference_segment": "JHU-ADJ-24",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_thumb",
+        "visibility": "clear",
+        "evidence": "left thumb clasped in right palm with rotational rubbing motion, and vice versa, under running water",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J09",
+      "start": 36.5,
+      "end": 37.5,
+      "indices": [
+        1094,
+        1109
+      ],
+      "native_frame_indices": [
+        1094,
+        1109
+      ],
+      "sampled_clip_seconds": [
+        36.50313333333333,
+        37.00363333333333
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15
+        ],
+        "total_num_frames": 30,
+        "video_backend": "pyav"
+      },
+      "action": "rub_fingertips",
+      "reference_segment": "JHU-ADJ-28",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "right hand's clasp fingers rubbing back-and-forth against left palm, with visible motion and foam",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J10",
+      "start": 40.0,
+      "end": 41.0,
+      "indices": [
+        1199,
+        1214
+      ],
+      "native_frame_indices": [
+        1199,
+        1214
+      ],
+      "sampled_clip_seconds": [
+        40.00663333333333,
+        40.507133333333336
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15
+        ],
+        "total_num_frames": 30,
+        "video_backend": "pyav"
+      },
+      "action": "rub_fingertips",
+      "reference_segment": "JHU-ADJ-30",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_finger_backs",
+        "visibility": "clear",
+        "evidence": "fingers of one hand are bent and rubbed against the palm of the other hand, with visible rubbing motion and foam",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J11",
+      "start": 44.0,
+      "end": 47.0,
+      "indices": [
+        1319,
+        1334,
+        1349,
+        1364,
+        1379,
+        1394
+      ],
+      "native_frame_indices": [
+        1319,
+        1334,
+        1349,
+        1364,
+        1379,
+        1394
+      ],
+      "sampled_clip_seconds": [
+        44.01063333333333,
+        44.51113333333333,
+        45.011633333333336,
+        45.51213333333333,
+        46.01263333333333,
+        46.513133333333336
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75
+        ],
+        "total_num_frames": 90,
+        "video_backend": "pyav"
+      },
+      "action": "water_contact",
+      "reference_segment": "JHU-ADJ-32",
+      "group": "other",
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly moving under the running water stream, with fingers and palms in direct contact with the water",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J12",
+      "start": 51.0,
+      "end": 54.0,
+      "indices": [
+        1529,
+        1544,
+        1559,
+        1574,
+        1589,
+        1604
+      ],
+      "native_frame_indices": [
+        1529,
+        1544,
+        1559,
+        1574,
+        1589,
+        1604
+      ],
+      "sampled_clip_seconds": [
+        51.017633333333336,
+        51.51813333333333,
+        52.018633333333334,
+        52.519133333333336,
+        53.01963333333333,
+        53.520133333333334
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75
+        ],
+        "total_num_frames": 90,
+        "video_backend": "pyav"
+      },
+      "action": "dry_hands",
+      "reference_segment": "JHU-ADJ-34",
+      "group": "other",
+      "prediction": {
+        "action": "dry_hands",
+        "visibility": "clear",
+        "evidence": "hands are actively rubbing with a single-use towel, removing water",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "J13",
+      "start": 59.0,
+      "end": 60.0,
+      "indices": [
+        1769,
+        1784
+      ],
+      "native_frame_indices": [
+        1769,
+        1784
+      ],
+      "sampled_clip_seconds": [
+        59.02563333333333,
+        59.526133333333334
+      ],
+      "metadata": {
+        "fps": 29.97002997002997,
+        "frames_indices": [
+          0,
+          15
+        ],
+        "total_num_frames": 30,
+        "video_backend": "pyav"
+      },
+      "action": "insufficient_visibility",
+      "reference_segment": "JHU-ADJ-38",
+      "group": "hidden",
+      "prediction": {
+        "action": "idle",
+        "visibility": "clear",
+        "evidence": "no hands are visible in the frame; the sink and faucet are stationary with no interaction",
+        "uncertainty": ""
+      },
+      "valid": true,
+      "error": null,
+      "correct": false,
+      "hidden_action_credit": false
+    }
+  ],
+  "excluded_spans": [
+    {
+      "start": 0,
+      "end": 0.5,
+      "reason": "too short for half-second-aligned excerpt with 0 s margins"
+    },
+    {
+      "start": 0.5,
+      "end": 1.3,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 1.3,
+      "end": 1.7,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 5.3,
+      "end": 6.1,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 6.1,
+      "end": 7.55,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 7.55,
+      "end": 7.72,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 11.45,
+      "end": 11.65,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 15.5,
+      "end": 15.72,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 18.4,
+      "end": 19.4,
+      "reason": "multi-label overlap"
+    },
+    {
+      "start": 23.0,
+      "end": 23.3,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 26.75,
+      "end": 27.05,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 30.3,
+      "end": 30.55,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 33.2,
+      "end": 33.6,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 33.6,
+      "end": 35.8,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 35.8,
+      "end": 36.0,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 38.9,
+      "end": 39.1,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 42.3,
+      "end": 43.35,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 48.5,
+      "end": 50.15,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 56.25,
+      "end": 56.6,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 56.6,
+      "end": 57.7,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    },
+    {
+      "start": 57.7,
+      "end": 58.75,
+      "reason": "too short for half-second-aligned excerpt with 0.5 s margins"
+    }
+  ],
+  "resources": {
+    "model_load_seconds": 42.4559593499871,
+    "generation_seconds_total": 20.439193711034022,
+    "preprocessing_seconds_total": 0.21524968900484964,
+    "peak_allocated_gib": 18.943260192871094,
+    "peak_reserved_gib": 19.1328125
+  },
+  "input_sha256": {
+    "run": "86038b099ccd870d24994dfbbf190238acc710d910050d9c9518a8b94a21e7ca",
+    "plan": "d00034de3d21ebbcff0ec7ba8c711ad03df5b01bd1468c70a12f02d8d0cb5f58",
+    "reference": "79c7966ad9ad8b711a13589c1143d3aad8e7094f6b3ab6667a581afe588e52c3",
+    "review_return": "1b24d9b667b3c01d972bd5fc678d999f7e122303ecdd055f9aa559cd427ba81d",
+    "packet_manifest": "b26afbc25a9fb23096467b582d562d4ce321a79fcb4b0a198b306bcb84c185a0"
+  },
+  "limitations": "Selected development footage with assistant-adjudicated reference; this is not held-out accuracy. Samples omit short transitions, some short actions/side intervals and the user-confirmed multi-label overlap. Wetting/rinsing are merged into water_contact by the unchanged classifier. Embedded instructions/captions remain in full-frame input; prompt asks to ignore them, but leakage cannot be excluded. Receiving side, bilateral coverage, full-video boundaries and procedure compliance are unscored. Cross-machine RGB equality is not assumed. No training approval."
+}

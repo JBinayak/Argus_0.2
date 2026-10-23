@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "experiment": "who_hand_crops_v1",
+  "run_id": "who_hand_crops_9iemx9ki",
+  "reviewed_client_date": "2026-10-08",
+  "status": "full_archive_verified_development_diagnostic_scored",
+  "training_approved": false,
+  "input_sha256": {
+    "archive": "fd6088bb4fe7e152bd041954800e5d266821d189bf1dee7307cd636370d4b731",
+    "bundle": "522a96a24bd99b3bfaae8e98c97a53108faf3bea13bb14b40fba3087099b5574",
+    "run": "3afda1249bddeb69e33e014c499418eeb0741d332c9454ea774c1f262a106884",
+    "plan": "ee27eb86fad275ced2f95b7c01f9bbbfdb1082fd36535dcbb0726a568fe35f99",
+    "crop_plan": "bae8a261ffee2e0742fcdc43311cb05b9df146511506a640874d62c22478a8ab",
+    "reference": "0bfd4bba3bca2ae027a86bcc34415ad766ccf4b463c14088dc5f2cb0b9a0d730",
+    "source_reference": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b"
+  },
+  "received_files_sha256": {
+    "comparison/report.md": "cce6135bc27b46968905a098c0aa14109f35a95b771ed0c9add91e21b2504a12",
+    "comparison/comparison.json": "5af05befe85ba28671611bde7855003b91221c5b0845302a6eedee7b6aaf1fc7",
+    "hand_focus_2fps/E08_response.txt": "8f82520d5fa422cfbea9eac1d2b2f467386a2dc6c2b7590671500487da9cdf94",
+    "hand_focus_2fps/E04_response.txt": "00232387e3172701219d38dd83375299687fa706beb8f3feae3c6959c011fe71",
+    "hand_focus_2fps/E03_response.txt": "54c34723def27177651408d65e0272ecdb51c30b4f1f2f14efc1b394820a4e3d",
+    "hand_focus_2fps/E01_response.txt": "b4b1247aa391ada2ff3f0a550c3ce317621eda4d1320d68c6215e96d9e0eec23",
+    "hand_focus_2fps/E09_response.txt": "dec922aefc70d0873e4a8451a9c27471b0a6d1af97410005549a15b39c935291",
+    "hand_focus_2fps/E02_response.txt": "6b38a29e4b36dbf0c552d47f447b89216b608b94a4ef3f9e80f08c2525789b2d",
+    "hand_focus_2fps/E07_response.txt": "f39a3acc40da8d817efc6d81f481d383c5cfa9a8728c4ea6636fce8e3107903e",
+    "hand_focus_2fps/E06_response.txt": "e0305053dc87e793a043cf0c15f3055a12d54dadb1af73b26b27d0acf8b1bf54",
+    "hand_focus_2fps/E05_response.txt": "6374e89ef09c85e0577155b38304db65559762ed18bc79188ede3378abb0336b",
+    "full_frame_2fps/E08_response.txt": "8f82520d5fa422cfbea9eac1d2b2f467386a2dc6c2b7590671500487da9cdf94",
+    "full_frame_2fps/E04_response.txt": "00232387e3172701219d38dd83375299687fa706beb8f3feae3c6959c011fe71",
+    "full_frame_2fps/E03_response.txt": "3bffcbb0f7c8f93a07c4d89ffc27ec9c3eef2cc44c041113ca25e29ff06cec04",
+    "full_frame_2fps/E01_response.txt": "ef08fb220038c67f7862f39c0545797e45dab498944861ed9d0c82ce94a7d25e",
+    "full_frame_2fps/E09_response.txt": "54c34723def27177651408d65e0272ecdb51c30b4f1f2f14efc1b394820a4e3d",
+    "full_frame_2fps/E02_response.txt": "6b38a29e4b36dbf0c552d47f447b89216b608b94a4ef3f9e80f08c2525789b2d",
+    "full_frame_2fps/E07_response.txt": "c567dbc26dc4149adac7dd773df879f7e6c5bb7c70d837da1e1318515a4cf040",
+    "full_frame_2fps/E06_response.txt": "e0305053dc87e793a043cf0c15f3055a12d54dadb1af73b26b27d0acf8b1bf54",
+    "full_frame_2fps/E05_response.txt": "f1b2b501a7c4f783b8931a91c6ec6c7d89d47c4d7ac5a62a2858e42ec039e052",
+    "inputs/native_probe.png": "b7220effd8f1f9033265d9b3989aac63da76bffe6c87b0b841c22a0f17401e91",
+    "inputs/hand_focus_2fps/E06_03.png": "23f2120098d25406363f18ad10ee6fa216d72abbfc09f63e26cb5f5531033b36",
+    "inputs/hand_focus_2fps/E05_04.png": "f0c06c2d6a504d3fc5e342138061104e17ca668f591734712582ebe59a284712",
+    "inputs/hand_focus_2fps/E07_02.png": "e7448fc40c7ba5e2feb7fe7279b2f14bd939eb9afb7c0321b6ed3ab433acb0cd",
+    "inputs/hand_focus_2fps/E02_03.png": "4d9e49f6852c435dddb9ee6ee95bb2e8da61e8bd23b31189d06d48b9cfe57d8f",
+    "inputs/hand_focus_2fps/E07_03.png": "4a8e141c8d6e51c7f595fa3b7a072249b44c4cbefea33431fc52f223c6fb70bf",
+    "inputs/hand_focus_2fps/E03_00.png": "35e765515d3c9c521b9c2bfd922c4f191a11a160ecbc48282622e5a636d2dfee",
+    "inputs/hand_focus_2fps/E03_02.png": "76e3d7e2a70690de2c47eee5853352a9f3ffffb801ecf6c183a5175536fb8a6a",
+    "inputs/hand_focus_2fps/E05_03.png": "6c4138be586039bce44b0c2b39d1b9bc37e1d0ccec69b5a56f76311ca1f387da",
+    "inputs/hand_focus_2fps/E09_01.png": "daec0ec169b67481a87d6eb5cdfa3c6a1e7722785c7c8fc1fdce8d8bccf58699",
+    "inputs/hand_focus_2fps/E03_01.png": "79bd0f174accbb45ef03a71e5b29c5ebfded4ab1215940310a9206422453743f",
+    "inputs/hand_focus_2fps/E04_01.png": "3862d0b0034e9aac13f9592ddb6da2aca05ec692411bd74e19e3321b3f52f479",
+    "inputs/hand_focus_2fps/E04_02.png": "c99cea84c64546177f3f3efd389147430229e694d0b2000ccea9c3b38c70460c",
+    "inputs/hand_focus_2fps/E03_05.png": "56ce6624fa5fe1a9045915e0a8d3ce52ab6907600bd8cb5b1a2287b4e96a32f2",
+    "inputs/hand_focus_2fps/E04_05.png": "7423b0caf99e24c48ce196dcce3b1b693f20fd27a74c42ac9d58521d675257e5",
+    "inputs/hand_focus_2fps/E01_04.png": "fc83c4fa2a9fe951bf39972cf44780becf5ac838fab8ed751af5d0d749c7cd2c",
+    "inputs/hand_focus_2fps/E01_01.png": "1c86be6cdf13818e151580b4ee7f762fbebab76e2af95a800e192a80e263ef1b",
+    "inputs/hand_focus_2fps/E08_00.png": "35a244beabd44a11f62de374e78bf6dd2aa41ba8acbaee57db1e66d2dbe0f91c",
+    "inputs/hand_focus_2fps/E05_02.png": "77361523a0dd2932ccbc37e5155468d96eddd4900a470ffa3933d21288a55e93",
+    "inputs/hand_focus_2fps/E06_04.png": "69291f0fe4451b83d43a26035147aafce71e15224fc71100653a118aa67d4375",
+    "inputs/hand_focus_2fps/E09_02.png": "5f2e0aa4ec3782755358f3117001c67f48ad76cb00621f19ff3d332d08e1c8f3",
+    "inputs/hand_focus_2fps/E01_03.png": "b3e8706a604e6adc9bc34ad203448acadc4841d546366764bb1fb467961acb75",
+    "inputs/hand_focus_2fps/E01_02.png": "aa9a66fe40ce9d866d3e19330c6af989e7cb5896d1a91a8b95e812113524a463",
+    "inputs/hand_focus_2fps/E03_03.png": "fab3138baafb93329517704a986e30b2d86067d7b49c9c79117d90d5f70385ae",
+    "inputs/hand_focus_2fps/E09_03.png": "dfd47bdcedf33cbc6c904aeaaba4932376d83da55fe0158459153f35dec29b3f",
+    "inputs/hand_focus_2fps/E04_04.png": "f9335ea2c23c2397333f795125ebc69ec9e792364ca98a36adbb681d43830c03",
+    "inputs/hand_focus_2fps/E07_01.png": "c1e5b8149ee6b7e655d5a8ef8168f925734ed406d91946872006e2a6329d6e22",
+    "inputs/hand_focus_2fps/E01_05.png": "368b64992a2971ceeda01bc4d2e940ae883b77e67e73948d4bb8359827424591",
+    "inputs/hand_focus_2fps/E07_00.png": "60ab8650f376d0fa9b7d13b440cff693c0ea45439a0d060eda185d14c8f3b7b2",
+    "inputs/hand_focus_2fps/E06_05.png": "b2011d99b7468ad7106c4d621aac09fdef5cedd274b63635c14f3059ab09db21",
+    "inputs/hand_focus_2fps/E04_00.png": "cbcc7774a925ffac64a21ecc8fe104785c7e1a577227bcf953c899a915425b31",
+    "inputs/hand_focus_2fps/E09_00.png": "5d8a6538e7c1dc9c57930f4f3a480040da7e8b2bb06083f617e38564cadc4836",
+    "inputs/hand_focus_2fps/E02_02.png": "244447f67dfb7f14a96d981f6fe386b61dbb9a023ca1f596fb2ff450f3b29286",
+    "inputs/hand_focus_2fps/E03_04.png": "f66d1aa68bc17b8d0cc7f0f47fa7217628e597ac89d341950705e68f8d341788",
+    "inputs/hand_focus_2fps/E06_01.png": "a2b262fcc8084a72ed7cad646e5b9cbd991fa96ceb7d9ef8bc206c0d3e421412",
+    "inputs/hand_focus_2fps/E06_02.png": "5d7f9507d3c2445b23cc73304c9586ec8263e36af58b76ebe810f5ddf3de9e84",
+    "inputs/hand_focus_2fps/E07_05.png": "9bfd76be1a5f017129821a375b31eeea2ead962a011bfc22815db7d183214427",
+    "inputs/hand_focus_2fps/E06_00.png": "4bf54e57f3189850d54d6ac922e272f9a9a9cb96998ecddd40ec2f1e2b2b4368",
+    "inputs/hand_focus_2fps/E09_04.png": "9d233acd3ae82791a675077d8a60d94866c335cff0a0265fe246658f07c0258d",
+    "inputs/hand_focus_2fps/E07_04.png": "450bd35bd89555678048a8ccda7590367e33f52a90bf139ec0227909a0a48a45",
+    "inputs/hand_focus_2fps/E09_05.png": "ae20a887743e53bf434321cecd5589d5aaf8ad3bcd5f0e6009282d11b962c6d7",
+    "inputs/hand_focus_2fps/E08_01.png": "eb95693da4d33f0f7a1280905e882fc6852f0c9f765a0fae52c1b5e90a0adf96",
+    "inputs/hand_focus_2fps/E04_03.png": "66a1c2bed5520b19df65a5cb16dff6bb80cb75486ef47a2ef2de5ab1ec4d4716",
+    "inputs/hand_focus_2fps/E05_00.png": "23b0e61667fa67c936e82155610bb042e52bf9a9f0fd9c10a4d7abd15a6b44d3",
+    "inputs/hand_focus_2fps/E05_01.png": "041594e543c5d86bc572a2bd573f487f3f0af4b8192bd785ebbfc1d178343959",
+    "inputs/hand_focus_2fps/E01_00.png": "f66c4c6e2496e495938bcb4a5a6987fe10778a5ddb11d0659942350cd8274a34",
+    "inputs/hand_focus_2fps/E02_01.png": "ece6eb670b0039f2e242fa844580bb1efff11d4b5f3edf66df46296e92bb7975",
+    "inputs/hand_focus_2fps/E02_00.png": "57255b51081c0a86958313e05ed1b4cce991329c4e7fbcd7af22eb0a085ce255",
+    "inputs/hand_focus_2fps/E05_05.png": "95003a756b439fe5a66a4bf11bb38d4f70eb5a1ec55843b80db5d7f04c2359ae",
+    "inputs/full_frame_2fps/E06_03.png": "23f2120098d25406363f18ad10ee6fa216d72abbfc09f63e26cb5f5531033b36",
+    "inputs/full_frame_2fps/E05_04.png": "f5cef82e5be2af4d94407650601bbdbc63c5ac6bba56dd60ad5790977a9c8bdd",
+    "inputs/full_frame_2fps/E07_02.png": "e50a9f308af2be285ebaaeaf7ef84dc725c2e7aecc69a45ff27df9c92fe2f394",
+    "inputs/full_frame_2fps/E02_03.png": "4d9e49f6852c435dddb9ee6ee95bb2e8da61e8bd23b31189d06d48b9cfe57d8f",
+    "inputs/full_frame_2fps/E07_03.png": "7f98ecd74c5a661a84d6c8748ca4ccb7170269c8bf47e19f90bdec9ce949c5c1",
+    "inputs/full_frame_2fps/E03_00.png": "01c8f0983cc0158dd1d79096a3404a29ddcf2feeef3d728452946cb1169508ba",
+    "inputs/full_frame_2fps/E03_02.png": "564435f70cde02285eab94f2f1a1c77584943371d18631e8a89d2880502361f3",
+    "inputs/full_frame_2fps/E05_03.png": "883758594510df27d58a8cd1f6ac76b702937f1270e08a079b1c4e0606442275",
+    "inputs/full_frame_2fps/E09_01.png": "5d75307ced55dffa2b2459efb7deadcc35eeb96932436e6bfaa2b03301ee01b0",
+    "inputs/full_frame_2fps/E03_01.png": "8ec0fd7d55f7390d0c6a302bfa3abf146b3ed7c5ca9bb06d23c205865c6027fd",
+    "inputs/full_frame_2fps/E04_01.png": "b3203bf1a0cb904d761afdc072368527a3f0f34306e5385e26ac3819064e3b52",
+    "inputs/full_frame_2fps/E04_02.png": "ec6969691524b0840ede245f010ed8526e7224a8e2e617de26ece10d8779337d",
+    "inputs/full_frame_2fps/E03_05.png": "f361cd2bf4807d8d6dbd54ce2c2de06e7d9f98ba7c823fed29bdcf7466eeb299",
+    "inputs/full_frame_2fps/E04_05.png": "1b7bad1feab7a455aa8e8537b01a0759290d722bfea5ea2ed6fa9f7b7b67d235",
+    "inputs/full_frame_2fps/E01_04.png": "98ecf4c17577dcdcdd1b8f2a28f79713815ec606ee7e34e7ded73afcca96fd3a",
+    "inputs/full_frame_2fps/E01_01.png": "69a60cf4f9fda3a0679db00f4c2d91c806a42f0d28de46c8b6adc37f9432efa7",
+    "inputs/full_frame_2fps/E08_00.png": "35a244beabd44a11f62de374e78bf6dd2aa41ba8acbaee57db1e66d2dbe0f91c",
+    "inputs/full_frame_2fps/E05_02.png": "988feddb56fcd6df0a6b98c336e5c4f4178e57aa678ce6609b78e575c3803472",
+    "inputs/full_frame_2fps/E06_04.png": "69291f0fe4451b83d43a26035147aafce71e15224fc71100653a118aa67d4375",
+    "inputs/full_frame_2fps/E09_02.png": "71e0f6c5dfd329620fe499a2cfb6be3fed06551a6c5fdd4dd0d4d8226cf58e72",
+    "inputs/full_frame_2fps/E01_03.png": "7fbc84c458a7fa07a4d6aa108a939efc3d0545bd05c1c00c688cf0dfc00291f1",
+    "inputs/full_frame_2fps/E01_02.png": "bda317758d1fca5e6031edd391daff4f37415d6f50e59ec1b247bd8187b2c0da",
+    "inputs/full_frame_2fps/E03_03.png": "2d75f848ad1fb8d41436b72c28da170521211720fd1c456b7bb171c97519f874",
+    "inputs/full_frame_2fps/E09_03.png": "ca7ea4f8c7f3334c6769de779c303867ead866761ec05dad1b764be73af79c22",
+    "inputs/full_frame_2fps/E04_04.png": "fb0a8e0ec7929886ab1cf740b13325fb2e1f56a7b5749149c74656a8d3965084",
+    "inputs/full_frame_2fps/E07_01.png": "7214293b3ebf0d2f1d90e7cb5475558bf9c04571917782ec79135c6b459016f4",
+    "inputs/full_frame_2fps/E01_05.png": "62c328f637f055ffc39ed741078c1c945d5ae6a27d13d9cf9b7779a537dca990",
+    "inputs/full_frame_2fps/E07_00.png": "08022296c373f19024dfe3192117985d249375b4279b742c25ae6e312cc7be54",
+    "inputs/full_frame_2fps/E06_05.png": "b2011d99b7468ad7106c4d621aac09fdef5cedd274b63635c14f3059ab09db21",
+    "inputs/full_frame_2fps/E04_00.png": "b4faea630d8b764a2c4639512e93b5461573d78ba70872ea1ae526558aa52fca",
+    "inputs/full_frame_2fps/E09_00.png": "96ebb542727897e0f7f66e57066cc4bb44095e8fccd722b608ca6398d0afb037",
+    "inputs/full_frame_2fps/E02_02.png": "244447f67dfb7f14a96d981f6fe386b61dbb9a023ca1f596fb2ff450f3b29286",
+    "inputs/full_frame_2fps/E03_04.png": "9d6b9546b273f7803fdd0feb8e5f3ed797382a206c39be7dead3566245d9137d",
+    "inputs/full_frame_2fps/E06_01.png": "a2b262fcc8084a72ed7cad646e5b9cbd991fa96ceb7d9ef8bc206c0d3e421412",
+    "inputs/full_frame_2fps/E06_02.png": "5d7f9507d3c2445b23cc73304c9586ec8263e36af58b76ebe810f5ddf3de9e84",
+    "inputs/full_frame_2fps/E07_05.png": "4a0266416748e444a3a71c1d19b3f6e9b34847920dda763351005a4919812b26",
+    "inputs/full_frame_2fps/E06_00.png": "4bf54e57f3189850d54d6ac922e272f9a9a9cb96998ecddd40ec2f1e2b2b4368",
+    "inputs/full_frame_2fps/E09_04.png": "05af60bd9ef08f1af06d17b36798f763ef0e5077cc120a72082ea22610ef73fb",
+    "inputs/full_frame_2fps/E07_04.png": "50a13de0da620cec768a449fd89e615c1d1387026a59eaa36cc9f4f22aa40913",
+    "inputs/full_frame_2fps/E09_05.png": "61b634593ff6cb55cda9315f68162b668b39c558401572ec22b390c22ebac9ef",
+    "inputs/full_frame_2fps/E08_01.png": "eb95693da4d33f0f7a1280905e882fc6852f0c9f765a0fae52c1b5e90a0adf96",
+    "inputs/full_frame_2fps/E04_03.png": "08a5d1afb5668d09e51042ed7158f246c21c64197794af6cd23d2863c715a121",
+    "inputs/full_frame_2fps/E05_00.png": "ee97940235288673a55ab41fee2e2346eea93b6e9489cc683827c4fa1fa2b9f5",
+    "inputs/full_frame_2fps/E05_01.png": "8a1c6eb0de1c719786a63f39c94c0dde5700b408729e337601f602df03c040d8",
+    "inputs/full_frame_2fps/E01_00.png": "6480e5734adc13bf220412b8ccdf543904f02a2faa4f0a7040fea92db4727f56",
+    "inputs/full_frame_2fps/E02_01.png": "ece6eb670b0039f2e242fa844580bb1efff11d4b5f3edf66df46296e92bb7975",
+    "inputs/full_frame_2fps/E02_00.png": "57255b51081c0a86958313e05ed1b4cce991329c4e7fbcd7af22eb0a085ce255",
+    "inputs/full_frame_2fps/E05_05.png": "39f10f5dff13848beb72d0097f9974495152c36331646329e3906cd43d93590b",
+    "run.json": "3afda1249bddeb69e33e014c499418eeb0741d332c9454ea774c1f262a106884"
+  },
+  "received_file_count": 118,
+  "checks": {
+    "all_received_file_bytes_unchanged": true,
+    "bundle_manifest_verified": true,
+    "runtime_and_scoring_sources_match_local_and_bundle": true,
+    "frozen_plans_reference_controls_versions_model_config_and_schedule_verified": true,
+    "all_18_raw_responses_reparsed_valid_untruncated": true,
+    "all_97_png_byte_and_rgb_hashes_verified": true,
+    "crop_transforms_sizes_black_padding_verified": true,
+    "paired_native_pixels_equal": true,
+    "pass_through_control_pixels_equal": true,
+    "paired_token_budgets_equal": true,
+    "comparison_exact_except_timestamp": true,
+    "report_byte_identical": true,
+    "terminal_predictions_preflight_and_summaries_match": true,
+    "resource_totals_peaks_validated": true,
+    "all_nine_sampled_input_contact_sheets_visually_reviewed": true
+  },
+  "pixel_reproduction": {
+    "local_decoder_provenance": {
+      "python_version": "3.13.0",
+      "platform": "Darwin",
+      "machine": "arm64",
+      "av_version": "18.1.0",
+      "pillow_version": "12.3.0",
+      "av_library_versions": {
+        "libavutil": [
+          60,
+          26,
+          102
+        ],
+        "libavcodec": [
+          62,
+          28,
+          102
+        ],
+        "libavformat": [
+          62,
+          12,
+          102
+        ],
+        "libavdevice": [
+          62,
+          3,
+          102
+        ],
+        "libavfilter": [
+          11,
+          14,
+          102
+        ],
+        "libswscale": [
+          9,
+          5,
+          102
+        ],
+        "libswresample": [
+          6,
+          3,
+          102
+        ]
+      },
+      "video_codec": "h264",
+      "native_frame_size": [
+        1920,
+        1080
+      ]
+    },
+    "local_against_hopper": {
+      "full_frame_2fps": {
+        "native_sample_plans_match": true,
+        "native_rgb_matches": 0,
+        "input_rgb_matches": 0,
+        "total_frames": 48
+      },
+      "hand_focus_2fps": {
+        "native_sample_plans_match": true,
+        "native_rgb_matches": 0,
+        "input_rgb_matches": 0,
+        "total_frames": 48
+      }
+    },
+    "native_probe_comparison": {
+      "native_rgb_equal": false,
+      "absolute_difference_rgb_mean": [
+        0.7307870370370371,
+        0.9344671103395061,
+        0.8093494405864198
+      ],
+      "absolute_difference_rgb_extrema": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "resizing_hopper_probe_locally_matches_recorded_E01_first_inputs": {
+        "full_frame_2fps": true,
+        "hand_focus_2fps": true
+      }
+    },
+    "full_frame_rgb_matches_prior_hopper_sampling": 48,
+    "total_shared_frames": 48
+  },
+  "summary": {
+    "full_frame_2fps": {
+      "valid_responses": 9,
+      "total_excerpts": 9,
+      "rubbing_correct": 2,
+      "rubbing_excerpts": 5,
+      "previously_missed_techniques_correct": 1,
+      "previously_missed_technique_excerpts": 4,
+      "remaining_three_correct": 0,
+      "hidden_correct_abstentions": 2,
+      "hidden_excerpts": 2,
+      "hidden_action_credit_excerpts": 0,
+      "other_controls_correct": 2,
+      "other_control_excerpts": 2
+    },
+    "hand_focus_2fps": {
+      "valid_responses": 9,
+      "total_excerpts": 9,
+      "rubbing_correct": 0,
+      "rubbing_excerpts": 5,
+      "previously_missed_techniques_correct": 0,
+      "previously_missed_technique_excerpts": 4,
+      "remaining_three_correct": 0,
+      "hidden_correct_abstentions": 2,
+      "hidden_excerpts": 2,
+      "hidden_action_credit_excerpts": 0,
+      "other_controls_correct": 2,
+      "other_control_excerpts": 2
+    }
+  },
+  "candidate_gate": {
+    "checks": {
+      "all_responses_valid": true,
+      "remaining_three_improve": false,
+      "no_correct_excerpt_regresses": false,
+      "both_hidden_controls_abstain": true,
+      "no_hidden_action_credit": true
+    },
+    "passes": false,
+    "meaning": "Passing supports another reviewed performance with this representation; it does not approve annotation or training."
+  },
+  "resource_comparison": {
+    "generation_seconds_total": {
+      "full_frame": 13.738540392951109,
+      "hand_focus": 13.980638567038113,
+      "difference": 0.24209817408700474,
+      "percent_change": 1.7621826421329256
+    },
+    "preprocessing_seconds_total": {
+      "full_frame": 0.17544561496470124,
+      "hand_focus": 0.30552626599092036,
+      "difference": 0.13008065102621913,
+      "percent_change": 74.14300497187729
+    },
+    "peak_allocated_gib": {
+      "full_frame": 18.946436882019043,
+      "hand_focus": 18.946053504943848,
+      "difference": -0.0003833770751953125,
+      "percent_change": -0.0020234784914086035
+    },
+    "peak_reserved_gib": {
+      "full_frame": 19.30078125,
+      "hand_focus": 19.30078125,
+      "difference": 0.0,
+      "percent_change": 0.0
+    }
+  },
+  "shared_resources": {
+    "model_load_seconds": 42.75937107001664,
+    "decode_seconds": 4.077328261977527,
+    "input_capture_seconds": 1.424531439988641,
+    "gpu_name": "NVIDIA GeForce RTX 5090"
+  },
+  "hopper_decoder_provenance": {
+    "python_version": "3.12.3",
+    "platform": "Linux",
+    "machine": "x86_64",
+    "av_version": "18.1.0",
+    "pillow_version": "12.3.0",
+    "av_library_versions": {
+      "libavutil": [
+        60,
+        26,
+        102
+      ],
+      "libavcodec": [
+        62,
+        28,
+        102
+      ],
+      "libavformat": [
+        62,
+        12,
+        102
+      ],
+      "libavdevice": [
+        62,
+        3,
+        102
+      ],
+      "libavfilter": [
+        11,
+        14,
+        102
+      ],
+      "libswscale": [
+        9,
+        5,
+        102
+      ],
+      "libswresample": [
+        6,
+        3,
+        102
+      ]
+    },
+    "video_codec": "h264",
+    "native_frame_size": [
+      1920,
+      1080
+    ]
+  },
+  "output_token_range": [
+    35,
+    51
+  ],
+  "empty_uncertainty_fields": 18,
+  "visual_review": {
+    "contact_sheets": {
+      "E01.png": "d1cc8219f8901b5d13848fa2eca662c2301b1d57a49128bb49d5ed3215581b19",
+      "E02.png": "e5c24144b60b3bb35e0125089826d9ca87a28a61471b7537c9e1a3848ab406c5",
+      "E03.png": "111497993970ca31f8bf3235c789f07cfc09a0c8a1ea42d8591de417a8d6428e",
+      "E04.png": "658397889b45e2f0da98ad34315d14e0af0105efc211850d111bd20f4284cb9f",
+      "E05.png": "ebb927b5eb3d4487a5addb08e74d209a452cc7b746f008c1676864b15b99103c",
+      "E06.png": "bba257483f4b004fe696fbac56dc68465c018451ef955fe8b68deafe6cef74c0",
+      "E07.png": "61e38252c5291b42ace285189f4557d78e5da1809cb6a87255bd8bb02a169f1d",
+      "E08.png": "5bdfaee31b2e71378ac4a3fe7810c0286f641faac8d44c715296df08c226699a",
+      "E09.png": "99cd8d5fb5d965f8f9e5edccf61148f71032cbf4943ff6df4855fa03790e4369"
+    },
+    "finding": "No obvious additional digit loss from the six crops was observed in the sampled paired views. Existing source-edge truncation, foam, overlapping hands and motion blur remain. Modest magnification is consistent with the frozen geometry. This is assistant visual inspection, not human label adjudication."
+  },
+  "decision": "Retain full-frame 2 fps development baseline; reject this crop configuration. Training approval remains false.",
+  "limitations": [
+    "Manual crops, aspect fitting, black padding, background removal and relative scale change together.",
+    "One previously inspected development performance with reference boundaries pending adjudication; no held-out accuracy or general conclusion about cropping.",
+    "Mac/Hopper RGB hashes still differ before cropping/resizing. One native probe bounds channel differences at 2 of 255; exact underlying decoding/color conversion cause remains unresolved and cannot be generalized to every frame.",
+    "Remote weights/config files and processor tensors were not transferred; no CUDA inference was repeated. Recorded telemetry is not independent hardware measurement or a repeatable speed benchmark.",
+    "Interlaced-palms recall, bilateral coverage, water phase and full-video localization remain unscored."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "experiment": "who_hand_crops_v1",
+  "clip_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+  "native_frame_size": [1920, 1080],
+  "output_frame_size": [576, 320],
+  "selection": "Manual fixed-per-excerpt regions from visible hand locations across the six native samples, with room for movement; no expected technique labels are stored here. Null retains full-frame input when a stable hand region is unavailable. This is assisted spatial localization, not a tested detector.",
+  "crop_method": "native ROI, aspect-preserving bicubic fit, centered black padding",
+  "excerpts": [
+    {"id": "E01", "roi_xyxy": [420, 100, 1840, 1080]},
+    {"id": "E02", "roi_xyxy": null},
+    {"id": "E03", "roi_xyxy": [820, 100, 1920, 1050]},
+    {"id": "E04", "roi_xyxy": [320, 250, 1680, 1080]},
+    {"id": "E05", "roi_xyxy": [380, 0, 1760, 1080]},
+    {"id": "E06", "roi_xyxy": null},
+    {"id": "E07", "roi_xyxy": [480, 0, 1640, 820]},
+    {"id": "E08", "roi_xyxy": null},
+    {"id": "E09", "roi_xyxy": [400, 0, 1920, 1080]}
+  ]
+}

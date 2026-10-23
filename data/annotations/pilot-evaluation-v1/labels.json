@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "reference_id": "pilot-evaluation-v1",
+  "status": "assistant_reviewed_selected_interior_evaluation_references",
+  "training_approved": false,
+  "human_confirmed": false,
+  "created_date": "2026-10-09",
+  "selection_policy": "Select only clearly visible single-action interiors after sampled visual screening. Captions and expected order are not action evidence. Unselected footage is unannotated and must not be treated as negative or idle. No automatic model labels used.",
+  "review_method": {
+    "overview_cadence_seconds": 0.5,
+    "detail_cadence_seconds": 0.25,
+    "continuous_playback": false,
+    "boundaries": "Approximate; selected interiors avoid observed changes. No precise temporal-localization target."
+  },
+  "split_policy": "Whole performances and every derivative stay together. Safe Hands is development validation; PAHO is reserved test. Neither may be used for fitting. Do not tune on PAHO scores. Test footage was inspected only for annotation/media preparation; no model predictions or scores were used.",
+  "independence_screen": "Sampled scenes show distinct people, clothing, fixtures and filming setups across the four source performances. This is a visual provenance screen, not automated duplicate detection or proof of population independence.",
+  "limitations": [
+    "Only four source performances total, with one performance per evaluation split.",
+    "Selected instructional demonstrations, not C270 deployment-camera evaluation.",
+    "Validation covers three classes; reserved test covers four. Neither is a complete nine-class benchmark.",
+    "No new evaluation references for finger backs, drying, insufficient visibility, side, duration or compliance.",
+    "Safe Hands original captions cover several contact regions; those excerpts are excluded rather than inferred.",
+    "References are assistant sampled review under user authorization, not an independent human annotation."
+  ],
+  "excluded_ranges": {
+    "safe_hands": [
+      {
+        "range_seconds": [
+          0,
+          8.5
+        ],
+        "reason": "Intro/soap or wetting with caption occlusion; outside selected clear rubbing interiors."
+      },
+      {
+        "range_seconds": [
+          12.3,
+          16.4
+        ],
+        "reason": "Dorsum caption overlaps the discriminating hand region."
+      },
+      {
+        "range_seconds": [
+          20.4,
+          23.9
+        ],
+        "reason": "Finger-back contact overlaps the caption region."
+      },
+      {
+        "range_seconds": [
+          28,
+          40.5
+        ],
+        "reason": "Caption/mask proximity, water or towel contact visibility unsuitable for this conservative validation subset."
+      }
+    ],
+    "paho": [
+      {
+        "range_seconds": [
+          0,
+          2.7
+        ],
+        "reason": "Opening transition and side-view water-contact samples omitted."
+      },
+      {
+        "range_seconds": [
+          6,
+          10.7
+        ],
+        "reason": "Soap/transition and insufficient certainty about palm versus interlaced-palm distinction."
+      },
+      {
+        "range_seconds": [
+          15.6,
+          18.4
+        ],
+        "reason": "Interlocked-finger configuration and counter occlusion do not support a confident selected reference."
+      },
+      {
+        "range_seconds": [
+          20.1,
+          26
+        ],
+        "reason": "Grip changes and possible thumb/wrist mixtures omitted."
+      },
+      {
+        "range_seconds": [
+          32,
+          40
+        ],
+        "reason": "Wrist action, towel-mediated tap operation and transitions outside selected targets."
+      },
+      {
+        "range_seconds": [
+          43,
+          50.4
+        ],
+        "reason": "Tap operation, partial/off-screen drying and towel disposal omitted."
+      }
+    ]
+  },
+  "segments": [
+    {
+      "id": "safe_hands-eval-001",
+      "video_id": "safe_hands",
+      "performance_group": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "start_seconds": 9.0,
+      "end_seconds": 11.5,
+      "action": "rub_palms",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Flat opposing palms slide against each other; receiving fingers remain open, without sustained interlacing.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "safe_hands-eval-002",
+      "video_id": "safe_hands",
+      "performance_group": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "start_seconds": 17.0,
+      "end_seconds": 19.4,
+      "action": "rub_interlaced_palms",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Palms oppose with visibly interwoven fingers moving against each other.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "safe_hands-eval-003",
+      "video_id": "safe_hands",
+      "performance_group": "safe_hands",
+      "split": "validation_development",
+      "video_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "video_sha256": "b87d6c165d2bd11f619c368fc4851601272fcb18382f23e4b55c3b3c4d27e94e",
+      "start_seconds": 24.7,
+      "end_seconds": 25.5,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "One hand closes around the opposite thumb while the grip rotates.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "paho-eval-005",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 2.8,
+      "end_seconds": 5.7,
+      "action": "water_contact",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Both visible hands enter and move under the flowing tap stream in the overhead view.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "paho-eval-006",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 10.8,
+      "end_seconds": 12.6,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "An open palm slides across the back of the opposite hand with spread/interlaced fingers.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "paho-eval-007",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 13.5,
+      "end_seconds": 14.8,
+      "action": "rub_dorsum",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "The opposing hand back is rubbed by a palm; fingers remain extended/spread.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "paho-eval-008",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 18.5,
+      "end_seconds": 20.0,
+      "action": "rub_thumb",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "A closed receiving hand surrounds an upright opposite thumb and rotates around it.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "paho-eval-009",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 26.1,
+      "end_seconds": 27.9,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "A gathered group of fingertips circles against the open receiving palm in the side view.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "paho-eval-010",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 29.5,
+      "end_seconds": 31.8,
+      "action": "rub_fingertips",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "The gathered fingertip group circles against an open palm in the overhead view.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    },
+    {
+      "id": "paho-eval-011",
+      "video_id": "paho",
+      "performance_group": "paho",
+      "split": "test_reserved",
+      "video_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "video_sha256": "002e4877a9645dfa4efd470b818f872a1c530d6ef33eeb313aa42a45df54b637",
+      "start_seconds": 40.1,
+      "end_seconds": 42.9,
+      "action": "water_contact",
+      "visibility": "clear",
+      "side_target": null,
+      "side_loss_enabled": false,
+      "assistant_reviewed": true,
+      "human_confirmed": false,
+      "training_approved": false,
+      "evaluation_reference_approved": true,
+      "evidence": "Visible hands and residual foam are moved through the running water stream.",
+      "boundary_quality": "conservative interior; not an action onset/offset label"
+    }
+  ],
+  "preparation_review": {
+    "rejected_candidates": [
+      {
+        "id": "safe_hands-eval-004",
+        "range_seconds": [
+          26.8,
+          27.6
+        ],
+        "reason": "Campaign-header mask clips the discriminating upper grip; exclude entirely."
+      }
+    ],
+    "refined_candidates": [
+      {
+        "id": "safe_hands-eval-003",
+        "old_range_seconds": [
+          25,
+          25.8
+        ],
+        "final_range_seconds": [
+          24.7,
+          25.5
+        ],
+        "reason": "Avoid the opening/regrip visible near 25.7 seconds."
+      }
+    ]
+  }
+}

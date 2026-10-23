@@ -1,0 +1,36 @@
+{
+  "experiment": "qwen8b-lora-v2",
+  "run": "run-001",
+  "status": "completed_artifacts_and_scores_verified",
+  "verified_date_local": "2026-10-21",
+  "verification_path": "data/evaluations/qwen8b-lora-v2-run-001-verification.json",
+  "verifier_path": "scripts/verify_qwen8b_v2_result.py",
+  "verifier_sha256": "06335c763be6ccd15312fc3ed86ea07d244c6de0570be75b1d4e26418bbb0367",
+  "verifier_rejection_tests_passed": 2,
+  "selected_epoch": 3,
+  "base_correct": 12,
+  "selected_correct": 16,
+  "validation_total": 57,
+  "original_19_selected_correct": 5,
+  "previous_v1_original_19_selected_correct": 8,
+  "acceptance": {
+    "passed": false,
+    "checks": {
+      "adapter_selected": true,
+      "beats_base_correct": true,
+      "beats_majority_correct": true,
+      "beats_base_macro_f1": true,
+      "beats_majority_macro_f1": true,
+      "every_supported_class_correct": false
+    },
+    "scope": "Development signal on all nine classes; single-example water/drying and empty-sink controls do not establish deployment reliability."
+  },
+  "selected_adapter_sha256": "5f495d9098aa86dd9e6a8ae2d210f875b0f12e05492b881ee3c61da22a91cec2",
+  "training_elapsed_seconds": 524.201335,
+  "training_peak_reserved_gib": 17.0546875,
+  "recorded_base_shard_hashes_equal_verified_v1": true,
+  "remote_artifacts_verified": true,
+  "checkpoint_selection_verified_from_records": true,
+  "reserved_test_access_during_verification": false,
+  "local_8b_inference_replayed": false
+}

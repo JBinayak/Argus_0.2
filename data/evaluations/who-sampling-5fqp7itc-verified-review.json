@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "experiment": "who_sampling_experiment_v1",
+  "run_id": "who_sampling_5fqp7itc",
+  "reviewed_client_date": "2026-10-08",
+  "status": "received_artifacts_verified_comparison_reproduced_with_pixel_reproduction_caveat",
+  "training_approved": false,
+  "input_sha256": {
+    "archive": "37b0b24e3aefdab490037b3505aaa47aeac2f58e0f5657afc4d992a69344d87d",
+    "received_files": {
+      "run.json": "113568ef195843441a10d17930fef8936a5810d766f25a20ee31f2248e534a48",
+      "denser_8fps/E05_response.txt": "4c12a098b9b7bb400abbad1599eb0d583931c34c9ebec0f893d8339a3292b015",
+      "denser_8fps/E02_response.txt": "e11368eb308e71a61fe244278142c69abf212100d72f23e9db9e931d728a5f6f",
+      "denser_8fps/E03_response.txt": "9579f651d5d3ddb443d498bdbdbb99959e4f25532d0fa6d6b174018e48d29ef6",
+      "denser_8fps/E04_response.txt": "ae9c5c560504ff59b87723f5c35c904a6e55b93431cee72957547e18a60528be",
+      "denser_8fps/E09_response.txt": "0c1ddd085a206484a16c17d789cfe1bc10ffb4ba92148b5eb4dd3c898ded4eef",
+      "denser_8fps/E08_response.txt": "b23ec48a32249c009141a7caf2b5c6090123555d1396fd0f5576efd28b70f2bd",
+      "denser_8fps/E06_response.txt": "bdfda5352d66c2e1d61782d719453953cc0d0de0e723c83a4329b7ecbb1fd3f2",
+      "denser_8fps/E01_response.txt": "c43a73f29d2c766131e397be883aefdee43ea6b2f24c73c09b748714716ea153",
+      "denser_8fps/E07_response.txt": "46747a3ca1caacc59420cd9d438854c6e875562ec7d74852f39648476b140235",
+      "baseline_2fps/E05_response.txt": "f1b2b501a7c4f783b8931a91c6ec6c7d89d47c4d7ac5a62a2858e42ec039e052",
+      "baseline_2fps/E02_response.txt": "6b38a29e4b36dbf0c552d47f447b89216b608b94a4ef3f9e80f08c2525789b2d",
+      "baseline_2fps/E03_response.txt": "3bffcbb0f7c8f93a07c4d89ffc27ec9c3eef2cc44c041113ca25e29ff06cec04",
+      "baseline_2fps/E04_response.txt": "00232387e3172701219d38dd83375299687fa706beb8f3feae3c6959c011fe71",
+      "baseline_2fps/E09_response.txt": "54c34723def27177651408d65e0272ecdb51c30b4f1f2f14efc1b394820a4e3d",
+      "baseline_2fps/E08_response.txt": "8f82520d5fa422cfbea9eac1d2b2f467386a2dc6c2b7590671500487da9cdf94",
+      "baseline_2fps/E06_response.txt": "e0305053dc87e793a043cf0c15f3055a12d54dadb1af73b26b27d0acf8b1bf54",
+      "baseline_2fps/E01_response.txt": "ef08fb220038c67f7862f39c0545797e45dab498944861ed9d0c82ce94a7d25e",
+      "baseline_2fps/E07_response.txt": "c567dbc26dc4149adac7dd773df879f7e6c5bb7c70d837da1e1318515a4cf040",
+      "comparison/report.md": "56bc308814bb5e1b27d414d53b072a5065f70ba7a52ddd7663ae0175953f0036",
+      "comparison/comparison.json": "6d63506047d4e7135c18d1bdcb0a636c618e4acbd57933ea1b4e0d6686fe690c"
+    },
+    "video": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+    "transfer_bundle": "b91bd5ebe03929ab16ce25ec224b1b7d8c3f9962a966238f9db7330200325a7e"
+  },
+  "checks": {
+    "all_18_raw_response_hashes_and_parsed_fields_pass": true,
+    "all_18_responses_valid_and_untruncated": true,
+    "protocol_packages_config_and_inference_source_hashes_pass": true,
+    "inference_source_hashes_match_transferred_bundle": true,
+    "expected_reference_provenance_validated": true,
+    "local_decode_native_sampling_and_metadata_match": true,
+    "local_redecode_rgb_hashes_match_local_preparation": true,
+    "remote_rgb_hashes_match_local_decode": false,
+    "shared_remote_control_pixels_match_dense_subset": true,
+    "all_terminal_predictions_and_preflight_records_match": true,
+    "full_comparison_json_reproduces_except_generated_utc": true,
+    "comparison_markdown_reproduces_exactly": true,
+    "generation_preprocessing_totals_and_memory_peaks_match_rows": true,
+    "received_files_unchanged_after_verification": true
+  },
+  "pixel_reproduction": {
+    "conditions": {
+      "baseline_2fps": {
+        "matching_remote_local_rgb_hashes": 0,
+        "total_samples": 48
+      },
+      "denser_8fps": {
+        "matching_remote_local_rgb_hashes": 0,
+        "total_samples": 192
+      }
+    },
+    "local_versions": {
+      "av": "18.1.0",
+      "pillow": "12.3.0"
+    },
+    "remote_av_version": "18.1.0",
+    "remote_pillow_version": null,
+    "interpretation": "All native frame selections/timestamps match. Local RGB hashes repeat local preparation, but differ from recorded Hopper RGB hashes. Within Hopper, every shared 2 fps/8 fps frame hash matches. The cause of cross-machine pixel differences cannot be determined without remote frames or tensors and fuller decoder/resizer provenance."
+  },
+  "summary": {
+    "baseline_2fps": {
+      "valid_responses": 9,
+      "total_excerpts": 9,
+      "rubbing_correct": 2,
+      "rubbing_excerpts": 5,
+      "previously_missed_techniques_correct": 1,
+      "previously_missed_technique_excerpts": 4,
+      "remaining_three_correct": 0,
+      "hidden_correct_abstentions": 2,
+      "hidden_excerpts": 2,
+      "hidden_action_credit_excerpts": 0,
+      "other_controls_correct": 2,
+      "other_control_excerpts": 2
+    },
+    "denser_8fps": {
+      "valid_responses": 9,
+      "total_excerpts": 9,
+      "rubbing_correct": 2,
+      "rubbing_excerpts": 5,
+      "previously_missed_techniques_correct": 1,
+      "previously_missed_technique_excerpts": 4,
+      "remaining_three_correct": 0,
+      "hidden_correct_abstentions": 1,
+      "hidden_excerpts": 2,
+      "hidden_action_credit_excerpts": 0,
+      "other_controls_correct": 2,
+      "other_control_excerpts": 2
+    }
+  },
+  "candidate_gate": {
+    "checks": {
+      "all_responses_valid": true,
+      "remaining_three_improve": false,
+      "no_correct_excerpt_regresses": false,
+      "both_hidden_controls_abstain": false,
+      "no_hidden_action_credit": true
+    },
+    "passes": false,
+    "meaning": "Passing supports testing this cadence on another reviewed performance; it does not approve annotation or training."
+  },
+  "resource_comparison": {
+    "generation_seconds_total": {
+      "baseline": 13.606866253016051,
+      "denser": 18.593457576993387,
+      "difference": 4.986591323977336,
+      "percent_change": 36.647610340639794
+    },
+    "preprocessing_seconds_total": {
+      "baseline": 0.1991902449808549,
+      "denser": 0.5982480219681747,
+      "difference": 0.3990577769873198,
+      "percent_change": 200.34002017803388
+    },
+    "peak_allocated_gib": {
+      "baseline": 18.946436882019043,
+      "denser": 19.683899402618408,
+      "difference": 0.7374625205993652,
+      "percent_change": 3.8923546690683875
+    },
+    "peak_reserved_gib": {
+      "baseline": 19.30078125,
+      "denser": 20.330078125,
+      "difference": 1.029296875,
+      "percent_change": 5.332928556972272
+    }
+  },
+  "shared_resources": {
+    "model_load_seconds": 43.06550751198665,
+    "decode_seconds": 6.575263114995323,
+    "gpu_name": "NVIDIA GeForce RTX 5090"
+  },
+  "output_token_range": [
+    35,
+    58
+  ],
+  "empty_uncertainty_fields": 18,
+  "decision": "Retain 2 fps development baseline; 8 fps provides no technique recovery, loses one correct hidden-control abstention and increases measured resource cost.",
+  "limitations": [
+    "Remote model-weight/config contents and processor tensors were not transferred or independently inspected; CUDA inference was not repeated locally.",
+    "Cross-machine RGB hashes differ; matching local/remote selected-frame pixels are not independently established.",
+    "Execution schedule and resources are recorded telemetry, not independent hardware measurements.",
+    "One previously inspected development performance with approximate reference bounds; not held-out accuracy or training approval."
+  ]
+}

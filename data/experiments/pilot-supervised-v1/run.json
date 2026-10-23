@@ -1,0 +1,28 @@
+{
+  "experiment": "pilot-supervised-v1",
+  "run": "run-002",
+  "training_completed_utc": "2026-10-09T20:50:35.430855+00:00",
+  "reviewed_utc": "2026-10-12T13:56:38.608749+00:00",
+  "status": "completed_verified",
+  "decision": "Retain for diagnostics; do not adopt as technique teacher or deployment model.",
+  "selected_epoch": 1,
+  "training_correct": 16,
+  "training_clips": 27,
+  "validation_correct": 0,
+  "validation_clips": 3,
+  "reserved_test_accessed": false,
+  "backbone_frozen": true,
+  "archive": {
+    "path": "outputs/experiments/pilot-supervised-v1-result.zip",
+    "bytes": 297283,
+    "sha256": "8fde3dd2d92abfda0f1b41a29951ca906e2a00a0187dd52c31f6cbe5cec59f60",
+    "matches_downloaded_checksum": true,
+    "integrity_and_unique_safe_member_names_checked": true
+  },
+  "local_checkpoint": "outputs/experiments/pilot-supervised-v1-result/classifier.pt",
+  "hopper_run_path": "/home/sandb/argus-qwen/experiments/argus-supervised-v1/run-002",
+  "result_manifest_sha256": "e43802e9f840e5e2c5e433ed22240dc5871b938e1c05b1c6ebbeabe9ec337bef",
+  "verification_path": "data/evaluations/pilot-supervised-v1-verification.json",
+  "prior_attempt": "run-001 failed during model import before fitting because einops was missing; one successful fitting run, no hyperparameter search.",
+  "next_step": "Expand independent action/visibility development performances and class coverage, including privacy-preserving C270 evaluation; preserve current performance roles and reserved test before freezing the next experiment."
+}

@@ -1,0 +1,5189 @@
+[
+  {
+    "id": "metc-2021-06-30_09-50-42-13",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_09-50-42",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_09-50-42-13.mp4",
+    "media_sha256": "595b455c522d4723df389b2a523078b3acb15ec7d123f0543a9a5d6f26165b06",
+    "media_bytes": 6850122,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_09-50-42-13.json",
+        "sha256": "4ea4d4355dc95f1c283d7298484a1fc49eeece339372f2dbc1c94451334b969e",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 609,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 609,
+    "rate": "16",
+    "duration_seconds": 38.0625
+  },
+  {
+    "id": "metc-2021-06-30_10-13-48-2-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_10-13-48",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_10-13-48-2-3.mp4",
+    "media_sha256": "efef176b45f683cad45ed2f34685ae9f7c76e9d862fbd79f81a548b7229088d8",
+    "media_bytes": 9154328,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_10-13-48-2-3.json",
+        "sha256": "cfe13fb6ea7044c7cf753e923d986be84cf683b3c145b4e1fe1b44e123bce66b",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 916,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 916,
+    "rate": "16",
+    "duration_seconds": 57.25
+  },
+  {
+    "id": "metc-2021-06-30_11-13-08-3-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_11-13-08",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_11-13-08-3-3.mp4",
+    "media_sha256": "e0d6c1fe1d2f2d686ea2fa3521e38f50ea08c2250300f7b9faa1b1d5f719d880",
+    "media_bytes": 4321031,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_11-13-08-3-3.json",
+        "sha256": "82081aa0ad1d024c1b373f6ec21f5e701f7f0a02b5a549eba57d228ee24a50a0",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 480,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 480,
+    "rate": "16",
+    "duration_seconds": 30.0
+  },
+  {
+    "id": "metc-2021-06-30_11-31-30-4-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_11-31-30",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_11-31-30-4-3.mp4",
+    "media_sha256": "1511042b0ed2dfd7d95827d308f02d69c94e83425e29ad9c9c0df6aaaad1b833",
+    "media_bytes": 9136786,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_11-31-30-4-3.json",
+        "sha256": "7b51b3b2b1b8f42eea3cb2600f16bd8fdd81a8d4f1fca972a57ceabd4c123cfb",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1113,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 1113,
+    "rate": "16",
+    "duration_seconds": 69.5625
+  },
+  {
+    "id": "metc-2021-06-30_11-53-53-5-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_11-53-53",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_11-53-53-5-3.mp4",
+    "media_sha256": "51151e5b9d048614a1bdd087059af6ceb328ed056e481012f365957c8c82dcc2",
+    "media_bytes": 11381460,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_11-53-53-5-3.json",
+        "sha256": "bc7a41f440070f711763fde73479b0ce42d8825cdba0db137b96264749ac2cdc",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1006,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 1006,
+    "rate": "16",
+    "duration_seconds": 62.875
+  },
+  {
+    "id": "metc-2021-06-30_12-04-00-6-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_12-04-00",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_12-04-00-6-3.mp4",
+    "media_sha256": "7027985a4f1d0b674c8b39eb50d908bafc4777c6a073bcecb3f8b17c18836ec5",
+    "media_bytes": 9393440,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_12-04-00-6-3.json",
+        "sha256": "a2659e1638f201c663bc1a4f7674fe13ddbb4bddbe239f591882631f51b0e504",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 892,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 892,
+    "rate": "16",
+    "duration_seconds": 55.75
+  },
+  {
+    "id": "metc-2021-06-30_12-14-47-7-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_12-14-47",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_12-14-47-7-3.mp4",
+    "media_sha256": "71932e6277c5157cb5ac1e89bc0ea13dc5ad9b26ce8beb3c83471c8b939c6be7",
+    "media_bytes": 6668920,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_12-14-47-7-3.json",
+        "sha256": "b5d0e319b5826c6f1757e6c12b29555e7fbde09fc116757a6099b5c39f83b629",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 665,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 665,
+    "rate": "16",
+    "duration_seconds": 41.5625
+  },
+  {
+    "id": "metc-2021-06-30_12-26-18-8-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_12-26-18",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_12-26-18-8-3.mp4",
+    "media_sha256": "0c53d989997b30413fe0f8559cf0ba94a23fc6ef56633b9b066f649dc6f4935d",
+    "media_bytes": 5643554,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_12-26-18-8-3.json",
+        "sha256": "c8a923a24bde353284c133e126f12489f5b0e43e4adfff338d60ecc352a5f80f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 632,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 632,
+    "rate": "16",
+    "duration_seconds": 39.5
+  },
+  {
+    "id": "metc-2021-06-30_12-37-29-9-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_12-37-29",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_12-37-29-9-3.mp4",
+    "media_sha256": "6e6bcb0cebe1b506a0850c2d6d9f6c718d5c823c24d276b26d0ef63ff7ab5eb4",
+    "media_bytes": 6635240,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_12-37-29-9-3.json",
+        "sha256": "a221eb2876b8e51c3ad6eb97de839b4a3c94da3840edb8f42b606ee237c02528",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 747,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 747,
+    "rate": "16",
+    "duration_seconds": 46.6875
+  },
+  {
+    "id": "metc-2021-06-30_12-48-05-10-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_12-48-05",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_12-48-05-10-3.mp4",
+    "media_sha256": "35a3b07882d17074a171bf6f0d06cc9ec766cc26d697bb05c622a2485d29c27c",
+    "media_bytes": 8926058,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_12-48-05-10-3.json",
+        "sha256": "feceeed573d5f421b46183611e61c70ffe390a54c9239002196c95e2db97cf5f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 867,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 867,
+    "rate": "16",
+    "duration_seconds": 54.1875
+  },
+  {
+    "id": "metc-2021-06-30_13-00-50-11-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_13-00-50",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_13-00-50-11-3.mp4",
+    "media_sha256": "1a28438546c2e0e835d47101d6942f585524baa84fffa3bb16d0dc4251cde7b7",
+    "media_bytes": 6232787,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_13-00-50-11-3.json",
+        "sha256": "400b1f8d3499cd6347089ec1f93aa23f8b464ea82f245b61f6bfd3a93a75eb76",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 720,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 720,
+    "rate": "16",
+    "duration_seconds": 45.0
+  },
+  {
+    "id": "metc-2021-06-30_13-12-53-12-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_13-12-53",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_13-12-53-12-3.mp4",
+    "media_sha256": "80877a40de6d3a9a316e8ab3116a21cb4a47442b4e58d884bd64617439e7f954",
+    "media_bytes": 9759934,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_13-12-53-12-3.json",
+        "sha256": "d9ff23c9febaaca86b3d43471461af889d75b7a644baf465be4416da6dbd3c55",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 897,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 897,
+    "rate": "16",
+    "duration_seconds": 56.0625
+  },
+  {
+    "id": "metc-2021-06-30_13-41-51-13-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_13-41-51",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_13-41-51-13-3.mp4",
+    "media_sha256": "98c96103bdaa75a84ea3b298c63329e4995a0ade57224b3c5040891c539c59b5",
+    "media_bytes": 4535347,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_13-41-51-13-3.json",
+        "sha256": "676fe42ffcc0748a22806bdd2641f67d97d76df8440bafbaf944f08b2806125b",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 443,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 443,
+    "rate": "16",
+    "duration_seconds": 27.6875
+  },
+  {
+    "id": "metc-2021-06-30_13-51-53-14-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_13-51-53",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_13-51-53-14-3.mp4",
+    "media_sha256": "7f6ee9886fc365039451b5e51ffeb5131b09354dd790345b17a436ee078a42b7",
+    "media_bytes": 9432418,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_13-51-53-14-3.json",
+        "sha256": "f1aa8fbe93da989e267b602534f7f49a4e9c7ffeeca737b993dbce90a440811a",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 996,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 996,
+    "rate": "16",
+    "duration_seconds": 62.25
+  },
+  {
+    "id": "metc-2021-06-30_14-04-47-15-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_14-04-47",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_14-04-47-15-3.mp4",
+    "media_sha256": "8eb3468604d2aa761886bbe894b823dac378e339849f50cf02755efaa1ab9caa",
+    "media_bytes": 9369593,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_14-04-47-15-3.json",
+        "sha256": "241d173bd1ab48b19777de8371ce12337f778474e677cf0e66f1cbd8163478d0",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 905,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 905,
+    "rate": "16",
+    "duration_seconds": 56.5625
+  },
+  {
+    "id": "metc-2021-06-30_14-16-43-16-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_14-16-43",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_14-16-43-16-3.mp4",
+    "media_sha256": "64a021165f1dd4f8fea6f690370b5fedc6518b72b046bbda1bb8a1cd38aec894",
+    "media_bytes": 4760006,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_14-16-43-16-3.json",
+        "sha256": "89918249dd7583310a2bd3ad55cceb18829ecbb5b7181710bfaca1ba02502c1f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 337,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 337,
+    "rate": "16",
+    "duration_seconds": 21.0625
+  },
+  {
+    "id": "metc-2021-06-30_14-32-41-17-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-06-30_14-32-41",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-06-30_14-32-41-17-3.mp4",
+    "media_sha256": "2e47243bce51b957aaecd482224a5ba48ce4f28039b47ef36f3250f5bb71d27a",
+    "media_bytes": 17892586,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-06-30_14-32-41-17-3.json",
+        "sha256": "52c214c9877721a85235d0c6ae9370e65fcddb3f8fab1fb88d66a25efb52a030",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 2088,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 2088,
+    "rate": "16",
+    "duration_seconds": 130.5
+  },
+  {
+    "id": "metc-2021-07-01_09-23-37-18-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_09-23-37",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_09-23-37-18-3.mp4",
+    "media_sha256": "70953c85dd23060220605b2d63826ad73467b880e15496879fb63b94cd0a5486",
+    "media_bytes": 16120283,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_09-23-37-18-3.json",
+        "sha256": "ce63126a13643161e5c4ea086449ffbe2ee328b45b56056d13cad80e6494386f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1764,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 1764,
+    "rate": "16",
+    "duration_seconds": 110.25
+  },
+  {
+    "id": "metc-2021-07-01_09-54-07-19-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_09-54-07",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_09-54-07-19-3.mp4",
+    "media_sha256": "551b8b642deeadccaf35767ef261768aff95763f29828083af9cd857554bdc72",
+    "media_bytes": 8178183,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_09-54-07-19-3.json",
+        "sha256": "73a082dd7155b8cf9a030a0d886913be089864318e1e3f0024bc8d1b27bebf5c",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 704,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 704,
+    "rate": "16",
+    "duration_seconds": 44.0
+  },
+  {
+    "id": "metc-2021-07-01_09-58-35-20-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_09-58-35",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_09-58-35-20-3.mp4",
+    "media_sha256": "65f7547d4f063cb10d0091a6a19de78be8fcef8e6ae1fd6ea50fcfde8d3c64d9",
+    "media_bytes": 6320780,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_09-58-35-20-3.json",
+        "sha256": "9d4da328dff27b83b410c495a7246b293a42c0698ec2b42857b6c0525d4cec28",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 639,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 639,
+    "rate": "16",
+    "duration_seconds": 39.9375
+  },
+  {
+    "id": "metc-2021-07-01_10-16-37-21-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_10-16-37",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_10-16-37-21-3.mp4",
+    "media_sha256": "516bd160f0dc6280d707306fa13a3a67eedc623480f7ac0320b6a4fdb1619ffa",
+    "media_bytes": 3565464,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_10-16-37-21-3.json",
+        "sha256": "dde70eb57e0c7359d1236632d05aff316089c91798b915c57737b7c3f72ec6e9",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 291,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 291,
+    "rate": "16",
+    "duration_seconds": 18.1875
+  },
+  {
+    "id": "metc-2021-07-01_10-31-36-22-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_10-31-36",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_10-31-36-22-3.mp4",
+    "media_sha256": "7066651ad7c667f626b9eace225e95dfbe3331636c7b6b319db436e6d60c9de8",
+    "media_bytes": 6091751,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_10-31-36-22-3.json",
+        "sha256": "f95536c9b1f80071c4260d0476ed235687949744060da62c67fe9b7b68c544e1",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 684,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 684,
+    "rate": "16",
+    "duration_seconds": 42.75
+  },
+  {
+    "id": "metc-2021-07-01_10-45-15-23-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_10-45-15",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_10-45-15-23-3.mp4",
+    "media_sha256": "3d75868232c83dd59c41100d6005edff0175574c897e4285465465bc4d585649",
+    "media_bytes": 7819138,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_10-45-15-23-3.json",
+        "sha256": "c858f149d8cbc1e45ce306824482fc68b4420203725bd330d03e4e898ea97dee",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 889,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 889,
+    "rate": "16",
+    "duration_seconds": 55.5625
+  },
+  {
+    "id": "metc-2021-07-01_11-02-52-24-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_11-02-52",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_11-02-52-24-3.mp4",
+    "media_sha256": "a80cff37ef5a3536e7185e540b95b33baea963a8ace9fd4df830e204d34c24f5",
+    "media_bytes": 11269175,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_11-02-52-24-3.json",
+        "sha256": "77d1c4338eb1832ef70067ae0df574ed7424862614666e959f923720274df981",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 842,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 842,
+    "rate": "16",
+    "duration_seconds": 52.625
+  },
+  {
+    "id": "metc-2021-07-01_11-07-04-25-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_11-07-04",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_11-07-04-25-3.mp4",
+    "media_sha256": "b171ab423dca348ed6e700caa8704c5c8cb09c56b45c508f66739f3db7df8f77",
+    "media_bytes": 9924866,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_11-07-04-25-3.json",
+        "sha256": "8dbdafccff92d27fc6430c3ab5e106e813bcdd8d26ad4e1de4bf8fcd02e3a239",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1038,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 1038,
+    "rate": "16",
+    "duration_seconds": 64.875
+  },
+  {
+    "id": "metc-2021-07-01_11-21-15-26-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_11-21-15",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_11-21-15-26-3.mp4",
+    "media_sha256": "e71b8c139cafde889384c8ec03437e98eb978b91a42dd13d50fa16ed1f712d9f",
+    "media_bytes": 6562518,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_11-21-15-26-3.json",
+        "sha256": "7a73277af740646405f358cdc8d0a67ec1a3d0102d6ec8bd0d22df056bf7df16",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 554,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 554,
+    "rate": "16",
+    "duration_seconds": 34.625
+  },
+  {
+    "id": "metc-2021-07-01_11-32-02-27-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_11-32-02",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_11-32-02-27-3.mp4",
+    "media_sha256": "c1a5db191998f638d4e1eb645df6d73938b5f942dc0a2ac99ad2bdf964ac3543",
+    "media_bytes": 8086685,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_11-32-02-27-3.json",
+        "sha256": "53d7b9af0b41d7c0e83e6a093e431df40e2a9c3dbb3f38547dc27d9f9ec4f7ed",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 814,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 814,
+    "rate": "16",
+    "duration_seconds": 50.875
+  },
+  {
+    "id": "metc-2021-07-01_11-37-05-28-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_11-37-05",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_11-37-05-28-3.mp4",
+    "media_sha256": "ba52bc5e6fa5cd30971025941a1beffa901eee338204494c54c4209c316026c9",
+    "media_bytes": 7025787,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_11-37-05-28-3.json",
+        "sha256": "bc346ed3cc4c15969a206e3b6bbc4b85faaf53cf2714a89bfa1752c04429e0f1",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 588,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 588,
+    "rate": "16",
+    "duration_seconds": 36.75
+  },
+  {
+    "id": "metc-2021-07-01_11-54-49-29-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_11-54-49",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_11-54-49-29-3.mp4",
+    "media_sha256": "ef54e92d4da86201015f098a2bfbe2bd3afb6774f42210fa64d0044b43765076",
+    "media_bytes": 4488519,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_11-54-49-29-3.json",
+        "sha256": "b8a1e5afb3f99becf3df771db9a6d282d518de702a76d8dd44169fec2d50f535",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 452,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 452,
+    "rate": "16",
+    "duration_seconds": 28.25
+  },
+  {
+    "id": "metc-2021-07-01_12-08-07-30-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_12-08-07",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_12-08-07-30-3.mp4",
+    "media_sha256": "34ea0169c797ef2a2b8e11edb2961efbdc2296b2c5e275c8e6e97aa07c21d9d7",
+    "media_bytes": 6267900,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_12-08-07-30-3.json",
+        "sha256": "729cf402d250338b855675f2a2bd2d33384207779782f80941fdc09cad0cb7e2",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 589,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 589,
+    "rate": "16",
+    "duration_seconds": 36.8125
+  },
+  {
+    "id": "metc-2021-07-01_12-22-14-31-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_12-22-14",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_12-22-14-31-3.mp4",
+    "media_sha256": "1559b3dbebe303c0714793cc9667c829becfc3e20baca26eb561893aea85e5f5",
+    "media_bytes": 4243344,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_12-22-14-31-3.json",
+        "sha256": "42bc552c6302fbc4f7d557b0f47c3ca1652fe8c566e6c4d0761a2c648ab99a33",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 422,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 422,
+    "rate": "16",
+    "duration_seconds": 26.375
+  },
+  {
+    "id": "metc-2021-07-01_12-23-20-32-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_12-23-20",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_12-23-20-32-3.mp4",
+    "media_sha256": "14f11a05c20a0509547e71c3cadd245275f150925c2cb3d44ab85847700893bf",
+    "media_bytes": 2925172,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_12-23-20-32-3.json",
+        "sha256": "3c2df00e36dc6227afe12dcfc094ebe739d0dc45a8502030b9d8ad74079303fa",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 291,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 291,
+    "rate": "16",
+    "duration_seconds": 18.1875
+  },
+  {
+    "id": "metc-2021-07-01_12-38-40-33-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_12-38-40",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_12-38-40-33-3.mp4",
+    "media_sha256": "4e145ee387f00e0d868c098cd573141735d614a2882f96a5b695f9b190004107",
+    "media_bytes": 6542792,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_12-38-40-33-3.json",
+        "sha256": "3cd3f1a7cd81419d84c447ba1996ee65f8f0e27567fdaf0fc71a335bd9d9ebc9",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 646,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 646,
+    "rate": "16",
+    "duration_seconds": 40.375
+  },
+  {
+    "id": "metc-2021-07-01_12-43-53-34-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_12-43-53",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_12-43-53-34-3.mp4",
+    "media_sha256": "97e88df6fa84dc692aa7525c6b21666c0f47003566f043bdc6c5f781edf4d82b",
+    "media_bytes": 7529344,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_12-43-53-34-3.json",
+        "sha256": "490db5c2d54d2d77cd89c8063f05986d88e809bdee8ac44f4a21141376f4822d",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 763,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 763,
+    "rate": "16",
+    "duration_seconds": 47.6875
+  },
+  {
+    "id": "metc-2021-07-01_12-56-17-35-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_12-56-17",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_12-56-17-35-3.mp4",
+    "media_sha256": "bc89eca9280a7e7cdff37e04c4050231983b9847d8d685a76d458ff3e2fbdbbf",
+    "media_bytes": 7030766,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_12-56-17-35-3.json",
+        "sha256": "9f307f02b8336083981ea32d135f2359af8442b036680e13fd9ece518bdbd7e7",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 787,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 787,
+    "rate": "16",
+    "duration_seconds": 49.1875
+  },
+  {
+    "id": "metc-2021-07-01_13-10-00-36-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-07-01_13-10-00",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-07-01_13-10-00-36-3.mp4",
+    "media_sha256": "94a6f70ef089ab73b810cb09fdaa9bd7cea65aed148df2175368a2d261631ed4",
+    "media_bytes": 4632419,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-07-01_13-10-00-36-3.json",
+        "sha256": "2387d57b5196b5131a50348d757d663933097daf88d832eee08b81b79e7dd63f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 415,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 415,
+    "rate": "16",
+    "duration_seconds": 25.9375
+  },
+  {
+    "id": "metc-2021-08-10_10-26-27-38-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_10-26-27",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_10-26-27-38-3.mp4",
+    "media_sha256": "5f3249c060fb0efaa17f34fd3606f247c1a180c5b4d6863108ec501c9c17d9c8",
+    "media_bytes": 5976719,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_10-26-27-38-3.json",
+        "sha256": "f70219e5a7c2c34959fc435053fd16d17b5d803fb4336340089746bfdffde212",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 667,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 667,
+    "rate": "16",
+    "duration_seconds": 41.6875
+  },
+  {
+    "id": "metc-2021-08-10_10-36-36-39-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_10-36-36",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_10-36-36-39-3.mp4",
+    "media_sha256": "1ba8616feec051bf76656a76eee86e43145eb2d3f0d5018ba55e9e2f1106e957",
+    "media_bytes": 4340379,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_10-36-36-39-3.json",
+        "sha256": "13a59975a040f9ac6fdffae857ed3011691ee346ce6673e21332dedd32b58cf1",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 415,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 415,
+    "rate": "16",
+    "duration_seconds": 25.9375
+  },
+  {
+    "id": "metc-2021-08-10_10-41-34-40-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_10-41-34",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_10-41-34-40-3.mp4",
+    "media_sha256": "e76fd0678f2fdd1ef3c77a1b21e53e1f5f5c408af032913bafd15f59f3eb1de6",
+    "media_bytes": 9990168,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_10-41-34-40-3.json",
+        "sha256": "75f0e61e7da8ccc5912416bc0a32bd33fc4d584a930cf5ae813c37a40216fa06",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 985,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 985,
+    "rate": "16",
+    "duration_seconds": 61.5625
+  },
+  {
+    "id": "metc-2021-08-10_10-50-38-41-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_10-50-38",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_10-50-38-41-3.mp4",
+    "media_sha256": "9c3a8c21d52ad1bf6fe933f79ed53c6dd783dfee68275447ba0333a47471a345",
+    "media_bytes": 7412071,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_10-50-38-41-3.json",
+        "sha256": "00100e703b909aec8ce57e591fba53869f239edb09c9ecf99cca7bf53b519291",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 753,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 753,
+    "rate": "16",
+    "duration_seconds": 47.0625
+  },
+  {
+    "id": "metc-2021-08-10_11-02-17-42-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-02-17",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-02-17-42-3.mp4",
+    "media_sha256": "637521f3c4ee455e24796421af5a509faf159ea60756c6c6bd17bcfddea685e0",
+    "media_bytes": 3980710,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-02-17-42-3.json",
+        "sha256": "995d97114821d2ae17e6493d7c771d021a9825f086d7db870a0bfa32e5bfa951",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 351,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 351,
+    "rate": "16",
+    "duration_seconds": 21.9375
+  },
+  {
+    "id": "metc-2021-08-10_11-10-53-44-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-10-53",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-10-53-44-3.mp4",
+    "media_sha256": "b5fe3b4b6bca2d77743ce2040cc8aad5f7d080c19b1bbd5fb0b4dc8103b90b60",
+    "media_bytes": 4339368,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-10-53-44-3.json",
+        "sha256": "502a4bdb87faa1c298712fbf6ea2d0f924bf81f0b6d26970130aa408aa44e5d4",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 428,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 428,
+    "rate": "16",
+    "duration_seconds": 26.75
+  },
+  {
+    "id": "metc-2021-08-10_11-15-03-45-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-15-03",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-15-03-45-3.mp4",
+    "media_sha256": "4ea236a9b790c3e1b3f0c4a5c671f12631bb1dc77e267052b6c6aa07a81bf918",
+    "media_bytes": 7415501,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-15-03-45-3.json",
+        "sha256": "e86862a13fa0509f59afa9a14adf1918a729c69bed58213a56688e753ba42bfc",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 741,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 741,
+    "rate": "16",
+    "duration_seconds": 46.3125
+  },
+  {
+    "id": "metc-2021-08-10_11-21-32-46-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-21-32",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-21-32-46-3.mp4",
+    "media_sha256": "b0bbdb2b7098950719ddca927a19101d482cbbf2ed64fe71428f4616404b7247",
+    "media_bytes": 8382683,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-21-32-46-3.json",
+        "sha256": "8481a5b96eea9cfb0e05eb7ca6a5c05b6cc11187e2baf18f7ab2ca702c013a18",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 780,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 780,
+    "rate": "16",
+    "duration_seconds": 48.75
+  },
+  {
+    "id": "metc-2021-08-10_11-33-45-47-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-33-45",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-33-45-47-3.mp4",
+    "media_sha256": "8d68f42a29d3af2174f30745cebb1e2d6f76789d79b51f21cecba2b3e45d6710",
+    "media_bytes": 8746071,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-33-45-47-3.json",
+        "sha256": "8d29ec95b79245d8b2fda35b889e5e96a4d0b4d968ba7d7823eac10e00838789",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 863,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 863,
+    "rate": "16",
+    "duration_seconds": 53.9375
+  },
+  {
+    "id": "metc-2021-08-10_11-35-45-48-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-35-45",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-35-45-48-3.mp4",
+    "media_sha256": "09e542ef8c8ba1f6f37d59e046ec922af0e5014040a07ad0c3d3f9ea7a51dd45",
+    "media_bytes": 6783298,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-35-45-48-3.json",
+        "sha256": "d03b66f18aa1d62f64a291f9c92ca85815c940cc9b3a3d82778f0d7e4f294523",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 688,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 688,
+    "rate": "16",
+    "duration_seconds": 43.0
+  },
+  {
+    "id": "metc-2021-08-10_11-52-49-49-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-52-49",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-52-49-49-3.mp4",
+    "media_sha256": "2978a00e6ed38d01e0617b7c799601853eb46548ccad2aa8b26186496ffca56e",
+    "media_bytes": 4748733,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-52-49-49-3.json",
+        "sha256": "1134e03fd93b656990bb11b867c2e0fccfb63f655b125bcfe585cc3be9f666b8",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 503,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 503,
+    "rate": "16",
+    "duration_seconds": 31.4375
+  },
+  {
+    "id": "metc-2021-08-10_11-54-08-50-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_11-54-08",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_11-54-08-50-3.mp4",
+    "media_sha256": "519895a14e301ee1b0f2224c069e5a0b6f82aa0c4fb4a9f02d056d164c819069",
+    "media_bytes": 7452419,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_11-54-08-50-3.json",
+        "sha256": "a4ffb77e247be96ec57a65db03e6dc72a35b03cb2e655cad8b77f46c08652f8c",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 680,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 680,
+    "rate": "16",
+    "duration_seconds": 42.5
+  },
+  {
+    "id": "metc-2021-08-10_12-06-30-51-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_12-06-30",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_12-06-30-51-3.mp4",
+    "media_sha256": "aa731a04f4e72a7eadb62501273622e4fde6c2decda410b833f4f82a9367bf3e",
+    "media_bytes": 8982061,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_12-06-30-51-3.json",
+        "sha256": "1b01197f035dd4f4124b70d6623e79d6b6b4ddc67d93243ade98df3d033ea7ea",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 836,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 836,
+    "rate": "16",
+    "duration_seconds": 52.25
+  },
+  {
+    "id": "metc-2021-08-10_13-28-27-52-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_13-28-27",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_13-28-27-52-3.mp4",
+    "media_sha256": "27e22fbd90a74a766d04091b67f291961e2b19562d150ecd457fb720105d11de",
+    "media_bytes": 5152506,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_13-28-27-52-3.json",
+        "sha256": "fb2af0ace9969dc3c691673861c6afd36a74b292045ce59f407d632f82232571",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 492,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 492,
+    "rate": "16",
+    "duration_seconds": 30.75
+  },
+  {
+    "id": "metc-2021-08-10_13-39-24-53-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_13-39-24",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_13-39-24-53-3.mp4",
+    "media_sha256": "fae7374a46f316c4d3b661fe08738c80cecbbd94d456002ddb8c0ed34ace52d8",
+    "media_bytes": 5928352,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_13-39-24-53-3.json",
+        "sha256": "d134678f9abc1cd764da7582913e66ff7f2f079f90417fdbae7c7f796fdf08e0",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 548,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 548,
+    "rate": "16",
+    "duration_seconds": 34.25
+  },
+  {
+    "id": "metc-2021-08-10_13-44-44-54-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-10_13-44-44",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-10_13-44-44-54-3.mp4",
+    "media_sha256": "9f38551243f7b5bf6a2cc6452e5d707350027c302cd3f2dd76bb42cc4da91dca",
+    "media_bytes": 7257242,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-10_13-44-44-54-3.json",
+        "sha256": "5e213691754663cf69282735bcfcf99a2222c0bc5db2be168481758907b2744b",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 884,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 884,
+    "rate": "16",
+    "duration_seconds": 55.25
+  },
+  {
+    "id": "metc-2021-08-12_08-40-02-58-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_08-40-02",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_08-40-02-58-3.mp4",
+    "media_sha256": "fb8cdcd6c9393bc1855db85a266c710fc608b121c02e535dcf804bc1093eaec3",
+    "media_bytes": 6007903,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_08-40-02-58-3.json",
+        "sha256": "838efb20e5f848201955ff857bd88f6c2a8501971aa40dc6e52b0261cdab1b2c",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 551,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 551,
+    "rate": "16",
+    "duration_seconds": 34.4375
+  },
+  {
+    "id": "metc-2021-08-12_08-50-43-59-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_08-50-43",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_08-50-43-59-3.mp4",
+    "media_sha256": "caaa39c23a2d53dd8623a5afc3a89d13e88c9358a87f2aaeafd60ef66d475151",
+    "media_bytes": 187366,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_08-50-43-59-3.json",
+        "sha256": "1d2d0689c7fd42f3577125b3f772e99cf8634da54c713a2823def8aa89a4ee50",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 15,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 15,
+    "rate": "16",
+    "duration_seconds": 0.9375
+  },
+  {
+    "id": "metc-2021-08-12_08-50-50-60-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_08-50-50",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_08-50-50-60-3.mp4",
+    "media_sha256": "54a2df5370bb7a039181bdc1a5fb3713474bc02f8a2e3a6a97b672503bfc04d3",
+    "media_bytes": 7485797,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_08-50-50-60-3.json",
+        "sha256": "818f8477906ed688526564984990fd2dd89fa35ad9376c7d6b16fe364cecd00e",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 740,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 740,
+    "rate": "16",
+    "duration_seconds": 46.25
+  },
+  {
+    "id": "metc-2021-08-12_08-52-13-61-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_08-52-13",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_08-52-13-61-3.mp4",
+    "media_sha256": "87e06ce103defe768d9bf6050477f547f03fb8d87113bbc4c694cbf1ba166da4",
+    "media_bytes": 9631360,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_08-52-13-61-3.json",
+        "sha256": "3ce06f89efcbcc77172428d84dd1be8aae8a7de0bda0382c30a3ad1491e294e3",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 922,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 922,
+    "rate": "16",
+    "duration_seconds": 57.625
+  },
+  {
+    "id": "metc-2021-08-12_11-04-25-62-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_11-04-25",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_11-04-25-62-3.mp4",
+    "media_sha256": "2fde8dd2a79fdc73efcf5d0b9f5b0d44f30af3a9cc7d09931395af6521d36b78",
+    "media_bytes": 4551314,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_11-04-25-62-3.json",
+        "sha256": "b9ef23c48be78cb74dad2c3b87d94073efa15661af4769236640ff6e2cd3018a",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 516,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 516,
+    "rate": "16",
+    "duration_seconds": 32.25
+  },
+  {
+    "id": "metc-2021-08-12_11-08-38-63-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_11-08-38",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_11-08-38-63-3.mp4",
+    "media_sha256": "3030c94eb3c0ebfd0b94318d8f6c15ec1f304002dff8fef78607d1047fd8a270",
+    "media_bytes": 7162266,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_11-08-38-63-3.json",
+        "sha256": "8061631d71e65c7c4e01c17bb2e8e1bbe4c546cefc28e23f6fc90e449dc557ef",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 769,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 769,
+    "rate": "16",
+    "duration_seconds": 48.0625
+  },
+  {
+    "id": "metc-2021-08-12_13-29-25-64-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_13-29-25",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_13-29-25-64-3.mp4",
+    "media_sha256": "b5221165fbeda5b7f38d59c29968435b2208ef9f86bb024c9f73dd76c11b0ae4",
+    "media_bytes": 230592,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_13-29-25-64-3.json",
+        "sha256": "2d5c20b4633127c6ac21040034b41abc775a147b60575efda6850ff8bfa1cd2a",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 23,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 23,
+    "rate": "16",
+    "duration_seconds": 1.4375
+  },
+  {
+    "id": "metc-2021-08-12_13-40-15-65-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_13-40-15",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_13-40-15-65-3.mp4",
+    "media_sha256": "4a253aaff26081f8fc442b63f18bab4cfde921b4399118c132f60bb4ecf9f880",
+    "media_bytes": 8591061,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_13-40-15-65-3.json",
+        "sha256": "d9b68dbee9e007d921fa9c464f227c2af2f5514836bc72fda0ebde15b5688eae",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 694,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 694,
+    "rate": "16",
+    "duration_seconds": 43.375
+  },
+  {
+    "id": "metc-2021-08-12_13-41-28-67-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_13-41-28",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_13-41-28-67-3.mp4",
+    "media_sha256": "aba530a0ff6e12617314f23d93156b38297361d7173de349986afcc7fa093a1c",
+    "media_bytes": 2834922,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_13-41-28-67-3.json",
+        "sha256": "85b93f7b17c79f2a149a021c432b77845fb3ea622f15ea45b43c20d22fd3142f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 271,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 271,
+    "rate": "16",
+    "duration_seconds": 16.9375
+  },
+  {
+    "id": "metc-2021-08-12_13-42-57-66-2",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_13-42-57",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_13-42-57-66-2.mp4",
+    "media_sha256": "7a28e348fa0543d3c8065301f2493b0c8da0973c05b28df6a0cb2d27c40aa489",
+    "media_bytes": 5309595,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_13-42-57-66-2.json",
+        "sha256": "b0775eca5e4897986dd87d02de69cb857e56977d41bb9219397944030e21dbc1",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 440,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 440,
+    "rate": "16",
+    "duration_seconds": 27.5
+  },
+  {
+    "id": "metc-2021-08-12_13-52-51-68-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_13-52-51",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_13-52-51-68-3.mp4",
+    "media_sha256": "363cc6e23e19d57fcc0e6eb014794ee41ab2b6dc696a700274db180da69d9155",
+    "media_bytes": 2068925,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_13-52-51-68-3.json",
+        "sha256": "0a14b6a09f2198156692e5cdb40ce80db00c7066d53e9cdbf75ff9805e767f54",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 204,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 204,
+    "rate": "16",
+    "duration_seconds": 12.75
+  },
+  {
+    "id": "metc-2021-08-12_13-53-56-69-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-12_13-53-56",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-12_13-53-56-69-3.mp4",
+    "media_sha256": "24f31930b68fc8cb2e83e189d1aa1466017d43d0bf873fe6406575820b80bbfb",
+    "media_bytes": 1877761,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-12_13-53-56-69-3.json",
+        "sha256": "8ac6acb37fdd804c4f64f99603e9f993667660b726a3d95c18d6de4b7ca7dc2b",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 153,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 153,
+    "rate": "16",
+    "duration_seconds": 9.5625
+  },
+  {
+    "id": "metc-2021-08-13_12-12-41-70-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-13_12-12-41",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-13_12-12-41-70-3.mp4",
+    "media_sha256": "159ddda4b3b71db5c74de0688b54a2e24be3178b811bcf2f67381e67b01cb339",
+    "media_bytes": 3693801,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-13_12-12-41-70-3.json",
+        "sha256": "d0e4588a9402818d489790c72ff5de80093fbd413cc7c0f4c280cb499b58e44b",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 532,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 532,
+    "rate": "16",
+    "duration_seconds": 33.25
+  },
+  {
+    "id": "metc-2021-08-13_12-20-20-71-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-13_12-20-20",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-13_12-20-20-71-3.mp4",
+    "media_sha256": "e5496278101678a6d076cdcb91befc43c14b8e4e08ed7fb721e1cbcd7e93b4fb",
+    "media_bytes": 2857799,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-13_12-20-20-71-3.json",
+        "sha256": "7a7610ed3a9b543f65e94d55eeef217d6e1a05c26f02dd9698e6ea6086e32a16",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 292,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 292,
+    "rate": "16",
+    "duration_seconds": 18.25
+  },
+  {
+    "id": "metc-2021-08-13_12-28-25-72-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-13_12-28-25",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-13_12-28-25-72-3.mp4",
+    "media_sha256": "cff0353af2e77bf9d914bedb20a0b9af6e73fbe757477e6ca87d787d9a00bd5c",
+    "media_bytes": 5147722,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-13_12-28-25-72-3.json",
+        "sha256": "ec10e525d018612a1e0e0f0596d5120d1a3cbbacdd49de6b516206304ad77b0a",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 538,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 538,
+    "rate": "16",
+    "duration_seconds": 33.625
+  },
+  {
+    "id": "metc-2021-08-13_12-43-51-73-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-13_12-43-51",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-13_12-43-51-73-3.mp4",
+    "media_sha256": "8f8bd0584a04e9e167eb8f3defe4c099e4ca892743995eec380203d3a60a3cd8",
+    "media_bytes": 3095225,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-13_12-43-51-73-3.json",
+        "sha256": "dbc76c31674030c6820e699f38772ec1e7c213d4915e638eeee520eaa20fec9b",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 409,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 409,
+    "rate": "16",
+    "duration_seconds": 25.5625
+  },
+  {
+    "id": "metc-2021-08-13_12-44-56-74-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-13_12-44-56",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-13_12-44-56-74-3.mp4",
+    "media_sha256": "0670efcf24b8235b1f7c51e68e2ef2e841435125040e639b08016f94da9ee970",
+    "media_bytes": 1581535,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-13_12-44-56-74-3.json",
+        "sha256": "0f83961dc127d01696fa99bcbe5f7043491dca6cc3ed16b5a7ea98f2ec283164",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 200,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 200,
+    "rate": "16",
+    "duration_seconds": 12.5
+  },
+  {
+    "id": "metc-2021-08-13_13-19-47-75-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-13_13-19-47",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-13_13-19-47-75-3.mp4",
+    "media_sha256": "e792fc2b068396ed0ae2b42ce2b2d0b066942fcb8aac1eb8cd246a8fc694a780",
+    "media_bytes": 1765624,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-13_13-19-47-75-3.json",
+        "sha256": "deb4d77029adba38087e7f6842c2e2a35987438fb9618d66bc49e4e30fb6c92e",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 193,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 193,
+    "rate": "16",
+    "duration_seconds": 12.0625
+  },
+  {
+    "id": "metc-2021-08-13_13-21-07-76-3",
+    "collection": "metc",
+    "split": "train_development",
+    "performance_group": "metc-2021-08-13_13-21-07",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Videos/2021-08-13_13-21-07-76-3.mp4",
+    "media_sha256": "107c302a070eddc40c2c650f421e68d911d36446a2220da83666d904e3db76f5",
+    "media_bytes": 5746973,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/metc/raw/Interface_number_3/Annotations/Annotator_1/2021-08-13_13-21-07-76-3.json",
+        "sha256": "b76419cb6b822027a1e94f3e9639a9cf7f8e0156d752771887d86d2423eb91dd",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 603,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "reported_frames": 603,
+    "rate": "16",
+    "duration_seconds": 37.6875
+  },
+  {
+    "id": "pskus-2020-06-26_21-26-56_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-26_21-26-56",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-26_21-26-56_camera104.mp4",
+    "media_sha256": "9a398d726f2f52541bea73b588c816afa476dc41d5b2043f3313ec4a2c4c7eec",
+    "media_bytes": 1815858,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-26_21-26-56_camera104.json",
+        "sha256": "03844035e3c6615b4975b6021028b90c4272226229097cab76356823d95eecb9",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 569,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-26_21-26-56_camera104.json",
+        "sha256": "fb461ca9e9ad2d681b56c9de91be03a707d26f066fcb13d816b4f64b5a53293d",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 569,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 569,
+    "rate": "30",
+    "duration_seconds": 18.966666666666665
+  },
+  {
+    "id": "pskus-2020-06-26_21-27-27_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-26_21-27-27",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-26_21-27-27_camera104.mp4",
+    "media_sha256": "0a8723d7dd890e210460f293ca5d6595c76c0e15dc60bf732af5ca6b35f35dff",
+    "media_bytes": 2109851,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-26_21-27-27_camera104.json",
+        "sha256": "abfe79cbd268d58c2820b8dad8b984a6c165be95d5e494622927ad498a4f76ca",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 696,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-26_21-27-27_camera104.json",
+        "sha256": "2264409786664615b9af34e56944ed6f7c199cf65c1fcfa3aff4fc2ca9939ce6",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 696,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 696,
+    "rate": "30",
+    "duration_seconds": 23.2
+  },
+  {
+    "id": "pskus-2020-06-26_21-28-58_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-26_21-28-58",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-26_21-28-58_camera104.mp4",
+    "media_sha256": "7f856b9c1e394bc8baa1cc5492c4db8d83715c53b1cbf8deb0c3731330c6b99b",
+    "media_bytes": 2648198,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-26_21-28-58_camera104.json",
+        "sha256": "1d9b3a8736d01f745294db83be8e9e1dac7543adc35eacb32b4d7c92ffb48b38",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 968,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-26_21-28-58_camera104.json",
+        "sha256": "f548b762d92dfced7e1c1e2a28060d6ce033bfd4e3d9d19883b210d1656060ec",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 968,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 968,
+    "rate": "30",
+    "duration_seconds": 32.266666666666666
+  },
+  {
+    "id": "pskus-2020-06-26_22-24-01_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-26_22-24-01",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-26_22-24-01_camera104.mp4",
+    "media_sha256": "b0217f279ea910f149e60c1ea067b4a6ad50891b5e24f62a926aa0143af79cb9",
+    "media_bytes": 6156089,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-26_22-24-01_camera104.json",
+        "sha256": "e43088ddfae96145d5114d688b33c2a44a85081825946acb8b6cb402229f6b6e",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1996,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-26_22-24-01_camera104.json",
+        "sha256": "89628962ac5f4eca580631b3c390c7451f6ed4d938a2393b35b07626492d18b0",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1996,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1996,
+    "rate": "30",
+    "duration_seconds": 66.53333333333333
+  },
+  {
+    "id": "pskus-2020-06-27_00-03-27_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_00-03-27",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_00-03-27_camera104.mp4",
+    "media_sha256": "91faa3c8c6459cbe9351f6e18874b7d0947b3c811a143d1d1ef0683facfca829",
+    "media_bytes": 1927502,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_00-03-27_camera104.json",
+        "sha256": "35ece6e2a8db6f419a7991c5f5f92d9ee8ce283f087deb069af947bf81cde5b7",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 711,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_00-03-27_camera104.json",
+        "sha256": "3c2ad27a4909dcde697eeb5176ee40231d9832586f074970489c00065d035ee8",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 711,
+        "first_labels": [
+          {
+            "code": 1,
+            "is_washing": 1
+          },
+          {
+            "code": 1,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 711,
+    "rate": "30",
+    "duration_seconds": 23.7
+  },
+  {
+    "id": "pskus-2020-06-27_08-34-53_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_08-34-53",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_08-34-53_camera104.mp4",
+    "media_sha256": "319d4ee4dcd79e6af21a8da1551ff49f585f41f8f98ffdce493d54a7f91039d8",
+    "media_bytes": 2130371,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_08-34-53_camera104.json",
+        "sha256": "ccb4652e93e1eb33f58b5fe7621b137779238b4c6fa121f23be86aba4ae49c0c",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 685,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_08-34-53_camera104.json",
+        "sha256": "85057bbf9bb1a881433744b093fa215b20be6b8bc608e1cc52cc1608f2316175",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 685,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 685,
+    "rate": "30",
+    "duration_seconds": 22.833333333333332
+  },
+  {
+    "id": "pskus-2020-06-27_08-56-39_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_08-56-39",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_08-56-39_camera104.mp4",
+    "media_sha256": "c6d1f5d924a5bf166b603587aaf3c991381be7198daff1e4e8af4d5d517d23f1",
+    "media_bytes": 6085683,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_08-56-39_camera104.json",
+        "sha256": "4a7e5b91b21b638219eb94ae4cdeda8dad7cb1421ab4deab524f3f622d3fe1db",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1837,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_08-56-39_camera104.json",
+        "sha256": "680cd99392c3ae948bb95159f97fe829c180d90eb072cb82289aaab5757834e9",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1837,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1837,
+    "rate": "30",
+    "duration_seconds": 61.233333333333334
+  },
+  {
+    "id": "pskus-2020-06-27_08-59-50_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_08-59-50",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_08-59-50_camera104.mp4",
+    "media_sha256": "4395685a6c0a8aa7bdb9e8a774694662898cc2878f9ae912dcf2b3888f116a55",
+    "media_bytes": 1982095,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_08-59-50_camera104.json",
+        "sha256": "f79a1c9933befa426d254675a9054bdfc48d6972a98c03c3552ea75d596ee9d0",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 766,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_08-59-50_camera104.json",
+        "sha256": "2e7cec70e4713c37ed962f3361c4a4e32ed7682a0f9c4688ac90ba59f33a6c30",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 766,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 766,
+    "rate": "30",
+    "duration_seconds": 25.533333333333335
+  },
+  {
+    "id": "pskus-2020-06-27_09-11-56_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_09-11-56",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_09-11-56_camera104.mp4",
+    "media_sha256": "6df833a08c647e197f38baa9941e393f1ecd9a58d5434f1bd509f4a5e4ae22f1",
+    "media_bytes": 1812599,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_09-11-56_camera104.json",
+        "sha256": "094e15a07c6f449ca9a17ac87c2bdde9170da2fa1655cc0dd7128b4f4fb6c732",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 696,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_09-11-56_camera104.json",
+        "sha256": "4ce57bac7b0cf4ac79bb92a66d207da78f36e20d0705d684af5609bf0cef7443",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 696,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 696,
+    "rate": "30",
+    "duration_seconds": 23.2
+  },
+  {
+    "id": "pskus-2020-06-27_09-47-33_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_09-47-33",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_09-47-33_camera104.mp4",
+    "media_sha256": "c2d0d758b31b7eef3ced9e44979fa637aae75899532ad9941c47ac58e4bc6441",
+    "media_bytes": 5319016,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_09-47-33_camera104.json",
+        "sha256": "2f346426c5e8c94c59e8abc8448dd21076aefcf49b3bad2c3b3ebc6e93378e89",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1667,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_09-47-33_camera104.json",
+        "sha256": "e4c52622b71c678c90fd209bd92b6733603c3941e21c84be3c0c8b2974e6fd69",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1667,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1667,
+    "rate": "30",
+    "duration_seconds": 55.56666666666667
+  },
+  {
+    "id": "pskus-2020-06-27_10-08-30_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_10-08-30",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_10-08-30_camera104.mp4",
+    "media_sha256": "f1a689cc0a639dad5202c996c5d1d21ccd699d6d62fb7e6559cf96e98069ee63",
+    "media_bytes": 3251909,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_10-08-30_camera104.json",
+        "sha256": "dd1c43aa68245583a82c793c9a59e13484aa62a0a0cfd90d1ddf260e26d19f50",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1201,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_10-08-30_camera104.json",
+        "sha256": "b914be468bb2d0ee9db032c7f285eeb79ed3589f8d1bde43b18d9c8f2038f548",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1201,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1201,
+    "rate": "30",
+    "duration_seconds": 40.03333333333333
+  },
+  {
+    "id": "pskus-2020-06-27_10-09-23_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_10-09-23",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_10-09-23_camera104.mp4",
+    "media_sha256": "b0488c8f27fce2e00ece83eaac212fbfe0211683df7f71ae44b5cf6f145eb890",
+    "media_bytes": 3293812,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_10-09-23_camera104.json",
+        "sha256": "df737081ed0624523c335608b9de3e76d610b722eca525e8d9e35f419ac8742a",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1143,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_10-09-23_camera104.json",
+        "sha256": "cb854ffb1e6879979319d59e3ed10c6e018b5f7a3e83b688870c7684b2f7fcad",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1143,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 1
+          },
+          {
+            "code": 0,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1143,
+    "rate": "30",
+    "duration_seconds": 38.1
+  },
+  {
+    "id": "pskus-2020-06-27_10-46-03_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_10-46-03",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_10-46-03_camera104.mp4",
+    "media_sha256": "a37bbcecee5cfb05824180dfad6c62edfcc9768b629f912c538b5a2ff4be564c",
+    "media_bytes": 2185456,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_10-46-03_camera104.json",
+        "sha256": "e75500fb6d9d39169554e0ba8b891e1fd0a3b62fe69db411e86c83a230215a0c",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 675,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_10-46-03_camera104.json",
+        "sha256": "745d49d6d40e5feecf06ac19b2bec70ed28d945e49c7512110b9253a706ad7ff",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 675,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 675,
+    "rate": "30",
+    "duration_seconds": 22.5
+  },
+  {
+    "id": "pskus-2020-06-27_11-22-30_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_11-22-30",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_11-22-30_camera104.mp4",
+    "media_sha256": "26678b9fae824b217e910cd079c9525f43a633662a9c139c2a831da06f50b8c7",
+    "media_bytes": 2600684,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_11-22-30_camera104.json",
+        "sha256": "710503c7deb0a387cbc050cf6ebcc553b15047dd9f10d4d05dafa46ae6364a07",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 851,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_11-22-30_camera104.json",
+        "sha256": "b28fcdea9ba1328b6b7c71ac9e4c37dd97e15a9c06a9149a7e4ac19db220b7d4",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 851,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 851,
+    "rate": "30",
+    "duration_seconds": 28.366666666666667
+  },
+  {
+    "id": "pskus-2020-06-27_11-23-25_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_11-23-25",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_11-23-25_camera104.mp4",
+    "media_sha256": "22c6e220d66e27b5ea39e6c0ac2a404aaa9cd659ac94030a9e9f79c2528c1845",
+    "media_bytes": 1545698,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_11-23-25_camera104.json",
+        "sha256": "99cd50384f6315e5e693c553850fbacd7c3f13f7954cb56297d8d34efcd230d5",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 541,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_11-23-25_camera104.json",
+        "sha256": "8a89bb14ae7d753d4cabb0b0916e11e120d6be665fe6896eca92176a501e7f9a",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 541,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 541,
+    "rate": "30",
+    "duration_seconds": 18.033333333333335
+  },
+  {
+    "id": "pskus-2020-06-27_12-20-16_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_12-20-16",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_12-20-16_camera104.mp4",
+    "media_sha256": "01e61ccd480f6a45ab376691e66427fb128d3e613cd53065700656766728519e",
+    "media_bytes": 6524381,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_12-20-16_camera104.json",
+        "sha256": "bf268caab21f7be71e7ad109c61bfc2e49a8b3b8ccc6fc10e47bcdbb90d57fe5",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 2128,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_12-20-16_camera104.json",
+        "sha256": "f60dd790b8eefea869377d5bf1cc64ed1e8dace7ec47fdba7de5384ca0817e6f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 2128,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 2128,
+    "rate": "30",
+    "duration_seconds": 70.93333333333334
+  },
+  {
+    "id": "pskus-2020-06-27_13-30-05_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_13-30-05",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_13-30-05_camera104.mp4",
+    "media_sha256": "f8412201d767d16fd33a4ad73f8af81bab4c17896e945456a8ab26a2d5156872",
+    "media_bytes": 1491561,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_13-30-05_camera104.json",
+        "sha256": "d7e29c1e7143929108e13ef3d8f0d89a30b301b88b7a58e98c35f0563eeefb00",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 526,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_13-30-05_camera104.json",
+        "sha256": "f623f643b19cbae565bb47c72d3517447b2bcaa2c33a2935d09228d8c2860be0",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 526,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 526,
+    "rate": "30",
+    "duration_seconds": 17.533333333333335
+  },
+  {
+    "id": "pskus-2020-06-27_13-47-56_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_13-47-56",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_13-47-56_camera104.mp4",
+    "media_sha256": "bc0f2937211bf44a0cbc4febe891129f2f99fd9ec65940c21566c1f7d1eae53c",
+    "media_bytes": 2363527,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_13-47-56_camera104.json",
+        "sha256": "494496948877dbe1a3ebb71f19ab0d3be93860f0e147dd386102f4d97697c60d",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 781,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_13-47-56_camera104.json",
+        "sha256": "987b76dcad832aef817c5d2b88a1f55ddfb4dc798f8fed118b17bbe3ac40580a",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 781,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 781,
+    "rate": "30",
+    "duration_seconds": 26.033333333333335
+  },
+  {
+    "id": "pskus-2020-06-27_15-14-23_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_15-14-23",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_15-14-23_camera104.mp4",
+    "media_sha256": "32399f430669b9c6f1df87720540581fb6399501922fb8d452e6234f32f47495",
+    "media_bytes": 1966068,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_15-14-23_camera104.json",
+        "sha256": "93d14261d7aa5aeff9a68b4b0d49305cbc6154b3eae1a5815927d4fc17dc02a6",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 695,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_15-14-23_camera104.json",
+        "sha256": "fe905b4306b16390bfccbd4c320f335f0cdb425e53599febd229a4fdcf007721",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 695,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 695,
+    "rate": "30",
+    "duration_seconds": 23.166666666666668
+  },
+  {
+    "id": "pskus-2020-06-27_15-15-01_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_15-15-01",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_15-15-01_camera104.mp4",
+    "media_sha256": "6979568dc27e9c887d13a513ffe001dc2364d4764e7d8d386718fde7483c01ae",
+    "media_bytes": 1428497,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_15-15-01_camera104.json",
+        "sha256": "1f9cb4266b17858eae45ad1940e9314c65296bf3b90b38520138df5cc4ef5a22",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 517,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_15-15-01_camera104.json",
+        "sha256": "4017109ccefb38fe1e990498ecbc4912daa64cfa00ca29cd421f465439a35093",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 517,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 517,
+    "rate": "30",
+    "duration_seconds": 17.233333333333334
+  },
+  {
+    "id": "pskus-2020-06-27_15-59-17_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_15-59-17",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_15-59-17_camera104.mp4",
+    "media_sha256": "bc4a957d1ddfd11b92552dc3e15c932c6532334a84fee2196088f24f9c6dc039",
+    "media_bytes": 1984680,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_15-59-17_camera104.json",
+        "sha256": "417f03e3ce4ba80d2b94d3f2b6eeefbad966ed80d135d28af6dbb33121197281",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 736,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_15-59-17_camera104.json",
+        "sha256": "5382b87a47ca1b961b737411ce34f230ef963f0f90dba1986cbe43b532ba80d5",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 736,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 736,
+    "rate": "30",
+    "duration_seconds": 24.533333333333335
+  },
+  {
+    "id": "pskus-2020-06-27_15-59-58_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_15-59-58",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_15-59-58_camera104.mp4",
+    "media_sha256": "43f10523905be94592268a82fff2314e1cd4a03e0f76c4ca6b13c14825a6fd5b",
+    "media_bytes": 2837205,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_15-59-58_camera104.json",
+        "sha256": "cdc6c6e7f6d2ef1a1e05343cbd985e9a1bc8b0dc853028a4b22153513a7ad1bd",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1085,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_15-59-58_camera104.json",
+        "sha256": "61cff24bae9e68ec5e67c89906e83d1d4d3f4634f516db331b034bd1d18995cb",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1085,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1085,
+    "rate": "30",
+    "duration_seconds": 36.166666666666664
+  },
+  {
+    "id": "pskus-2020-06-27_16-07-48_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_16-07-48",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_16-07-48_camera104.mp4",
+    "media_sha256": "b1083b9ee66fed72bf060ab195ed5daf9dd203e04e68db7dd6d4d47cbc424683",
+    "media_bytes": 1823394,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_16-07-48_camera104.json",
+        "sha256": "e4f206b12dd4fb444af3a126c8f601182155c7e140f67dda04c9bdd1244ef0da",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 692,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_16-07-48_camera104.json",
+        "sha256": "e1c632109c9a990c01aa782874ad6e2b9d1b3014f0a9dac3a0a4077fdefd9413",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 692,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 692,
+    "rate": "30",
+    "duration_seconds": 23.066666666666666
+  },
+  {
+    "id": "pskus-2020-06-27_17-58-37_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_17-58-37",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_17-58-37_camera104.mp4",
+    "media_sha256": "b9bfd968ac3033b093f79552d4f6a6cc715294b1914a1f135f62b806b612431e",
+    "media_bytes": 2006963,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_17-58-37_camera104.json",
+        "sha256": "9627052fc4359368f9a90b9cb70b9ef93f7ae261225f25659aa92079bdd0aa18",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 686,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_17-58-37_camera104.json",
+        "sha256": "80bc03a6a823ea53c1990a5d2cc708aef750303e8ceb161e6376580abaa01c29",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 686,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 686,
+    "rate": "30",
+    "duration_seconds": 22.866666666666667
+  },
+  {
+    "id": "pskus-2020-06-27_17-59-12_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_17-59-12",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_17-59-12_camera104.mp4",
+    "media_sha256": "8c92a213bcffe6e90888c44017343f5a93141f6cbfc9e157411a4f2eab0576db",
+    "media_bytes": 2493857,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_17-59-12_camera104.json",
+        "sha256": "44529fbb3035c361f1d6c175a6e88815a9f413f0ba9c850f08f0641e977e3f4e",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 942,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_17-59-12_camera104.json",
+        "sha256": "9d5a62b706e70395af28544351e5df065afded99e7581643287c544be0907147",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 942,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 942,
+    "rate": "30",
+    "duration_seconds": 31.4
+  },
+  {
+    "id": "pskus-2020-06-27_19-25-25_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_19-25-25",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_19-25-25_camera104.mp4",
+    "media_sha256": "e3669c3c6956176dfcc36c03b149846af812b744f2f2c9b9e26e3bd4271f956c",
+    "media_bytes": 3432335,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_19-25-25_camera104.json",
+        "sha256": "b4a3a3c15aaf9fd23efbc809fbec12b1e20ff62818c84ffd83774550d7f2b21f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1231,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_19-25-25_camera104.json",
+        "sha256": "9a0535a2b5a1f8c1a7852faec70636ef844434b07b4d8f2b8e1fe1994b7c9539",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1231,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1231,
+    "rate": "30",
+    "duration_seconds": 41.03333333333333
+  },
+  {
+    "id": "pskus-2020-06-27_22-21-50_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_22-21-50",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_22-21-50_camera104.mp4",
+    "media_sha256": "db36a170839a7ad2260a668f2dcb43df6dba561848f1fdd3e7b29967b0e2f51b",
+    "media_bytes": 1589433,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_22-21-50_camera104.json",
+        "sha256": "1f90053b53ad616b15de7837f30a80846a82df8c48f376ffc665af98d63f8178",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 577,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_22-21-50_camera104.json",
+        "sha256": "acb396cb1e2acf8ad964b6d1e70afbc120af48669520a6d2467ea31c5d558852",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 577,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 577,
+    "rate": "30",
+    "duration_seconds": 19.233333333333334
+  },
+  {
+    "id": "pskus-2020-06-27_22-22-34_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_22-22-34",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_22-22-34_camera104.mp4",
+    "media_sha256": "e1635ff965c31e86fb44bba210f3b5106a39b56cd0efaebe0db437b50966f24d",
+    "media_bytes": 2006353,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_22-22-34_camera104.json",
+        "sha256": "33e224351c56bf4cf28bfb70464b5005d1c000afff7a367210494f851fb806ca",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 759,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_22-22-34_camera104.json",
+        "sha256": "7257861b5904abc1b4b47236cb4434c13ba825d83b91e3848973935527060641",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 759,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 759,
+    "rate": "30",
+    "duration_seconds": 25.3
+  },
+  {
+    "id": "pskus-2020-06-27_22-51-30_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_22-51-30",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_22-51-30_camera104.mp4",
+    "media_sha256": "1759b9a2c925a205b40aafe7f7a983fe59025a6411a146a8aef2360d101b04b3",
+    "media_bytes": 1854840,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_22-51-30_camera104.json",
+        "sha256": "7e76349d6c736f8db84936899dadf1a501dec188e23ab09fe10a5141ea5a0ea4",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 692,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_22-51-30_camera104.json",
+        "sha256": "58e5fffd23a3848d063a52708c265ec374a5fb34fb89d01ee3db39cf116e0a99",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 692,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 692,
+    "rate": "30",
+    "duration_seconds": 23.066666666666666
+  },
+  {
+    "id": "pskus-2020-06-27_23-09-59_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-27_23-09-59",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-27_23-09-59_camera104.mp4",
+    "media_sha256": "98c16058393694d548c8ef1e1d10e064da11187d1882c8320b4be3e9ea7ea076",
+    "media_bytes": 4994311,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-27_23-09-59_camera104.json",
+        "sha256": "996820e05242ceb229d0e9dd7062a37acfc862ad16ccaccb0ae411e91ecffb9d",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1870,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-27_23-09-59_camera104.json",
+        "sha256": "781fcc1cc90d10c8c3ffe5aa8a8149639896a17c6c32c02eb0ce8175eb70b18f",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1870,
+        "first_labels": [
+          {
+            "code": 1,
+            "is_washing": 1
+          },
+          {
+            "code": 1,
+            "is_washing": 1
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1870,
+    "rate": "30",
+    "duration_seconds": 62.333333333333336
+  },
+  {
+    "id": "pskus-2020-06-28_00-02-17_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_00-02-17",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_00-02-17_camera104.mp4",
+    "media_sha256": "ce539193256391d30fdd95fbf95c6344ef44992f4937b243a489dc1f684c9a96",
+    "media_bytes": 1348709,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_00-02-17_camera104.json",
+        "sha256": "1d3014c1e50618c6a6f7c1e37a2edc22d96b55e5fa6cb0ab1caadf85adc2bf9d",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 590,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_00-02-17_camera104.json",
+        "sha256": "ee879abe266e569b6cc2073f843fce9cc69b0d875bd4433a200a0029bcc402cb",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 590,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 590,
+    "rate": "30",
+    "duration_seconds": 19.666666666666668
+  },
+  {
+    "id": "pskus-2020-06-28_02-46-35_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_02-46-35",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_02-46-35_camera104.mp4",
+    "media_sha256": "02ab458dc797d1cb25770eaba12551b8bff760a0f9897a0052c50475fb98a378",
+    "media_bytes": 2582831,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_02-46-35_camera104.json",
+        "sha256": "fd9db547d6782f621958cac0f58c1c10b3c77b030b50ca51fd290a9c640b095b",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1068,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_02-46-35_camera104.json",
+        "sha256": "4a7ee1fb90fc7104b58ed7f494c09d184c50f9a7d3f6d60d4590b78a4f6d7373",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1068,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1068,
+    "rate": "30",
+    "duration_seconds": 35.6
+  },
+  {
+    "id": "pskus-2020-06-28_07-40-50_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_07-40-50",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_07-40-50_camera104.mp4",
+    "media_sha256": "b681da6ae373ce170b838133fbe83fc044947f640390297bcc5e620c40e73228",
+    "media_bytes": 1458707,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_07-40-50_camera104.json",
+        "sha256": "9e6baed1e0df3df7e4bf0fae3316ae7022f3909542dd5eedfdf5cc07ea8bc0dd",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 514,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_07-40-50_camera104.json",
+        "sha256": "38a38be49ec395c306b38665d16e1217c60573b897e9dd899a122cdacb796256",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 514,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 514,
+    "rate": "30",
+    "duration_seconds": 17.133333333333333
+  },
+  {
+    "id": "pskus-2020-06-28_07-41-40_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_07-41-40",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_07-41-40_camera104.mp4",
+    "media_sha256": "01308a10cb12d4eb410db4ce366b3acf9aa622cb1cd9bf8223bdf1e4649e361e",
+    "media_bytes": 2612587,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_07-41-40_camera104.json",
+        "sha256": "768e19ed747c6c08c2ea1ff528666cd70a89af68c6caea6d62b76853ca302515",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1006,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_07-41-40_camera104.json",
+        "sha256": "155e7bc04ded17379629246e91c122898113148f9a2d330c940b2ded72c646f1",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1006,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1006,
+    "rate": "30",
+    "duration_seconds": 33.53333333333333
+  },
+  {
+    "id": "pskus-2020-06-28_08-30-42_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_08-30-42",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_08-30-42_camera104.mp4",
+    "media_sha256": "3151b9ab53750bfaf4c3b4500c6e1f09aaade7f048f20aaa16c88130d9516182",
+    "media_bytes": 2938797,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_08-30-42_camera104.json",
+        "sha256": "0ee824ff6f5afffaaa6b5653ad8a3e158d7bc14e9fdb3daa1f1e1ead483f7e99",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 956,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_08-30-42_camera104.json",
+        "sha256": "bf720d8487c82f9bafa6bcfd6de167989254b7a2ed2b9626304e053ec2737fbb",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 956,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 956,
+    "rate": "30",
+    "duration_seconds": 31.866666666666667
+  },
+  {
+    "id": "pskus-2020-06-28_08-47-01_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_08-47-01",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_08-47-01_camera104.mp4",
+    "media_sha256": "320b319ce9edb5a09ee27d032257ba8748cb0b11b17a0d56d683bb0ac673d907",
+    "media_bytes": 3489475,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_08-47-01_camera104.json",
+        "sha256": "d35a59062bce6029d641fc837899b5d23364995cb3254bbaea95d31009a326ff",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1160,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_08-47-01_camera104.json",
+        "sha256": "8fe0511216d100d0e8fb446bdafe66ab64d85151a80ba25c2ecc508e88983c8c",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1160,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1160,
+    "rate": "30",
+    "duration_seconds": 38.666666666666664
+  },
+  {
+    "id": "pskus-2020-06-28_11-05-06_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_11-05-06",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_11-05-06_camera104.mp4",
+    "media_sha256": "53b48bbaac5be304ae530277bc1d015b2ce439be1d917a06197768d22593cb76",
+    "media_bytes": 4157404,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_11-05-06_camera104.json",
+        "sha256": "e7ab2d4ce932e164af7434833971f1828ab3bf3291dcf7937d2e27c30f9acbc9",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1197,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_11-05-06_camera104.json",
+        "sha256": "66e892aef094dfc0526d4badd3709ec9605c47b79e63a72ee5f9740bd74b7598",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1197,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1197,
+    "rate": "30",
+    "duration_seconds": 39.9
+  },
+  {
+    "id": "pskus-2020-06-28_11-15-03_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_11-15-03",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_11-15-03_camera104.mp4",
+    "media_sha256": "6e83278060e6f80f1b90979680b8664d945551f82868174a71c1bfa69f7dd8ce",
+    "media_bytes": 3655982,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_11-15-03_camera104.json",
+        "sha256": "474e9d111a4e2bdbb2477e3690b140ed9e6a35c377e6f79b01fe59f40d790414",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1138,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_11-15-03_camera104.json",
+        "sha256": "caf29a9a3b3cc658b00069b4f54cccc4227d239c4102926f24923e80f74e6565",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1138,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1138,
+    "rate": "30",
+    "duration_seconds": 37.93333333333333
+  },
+  {
+    "id": "pskus-2020-06-28_11-46-16_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_11-46-16",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_11-46-16_camera104.mp4",
+    "media_sha256": "f4dd959cf4ece8808a7611580b06d5f19a3d562f47f81a63f40b7d704c3a042b",
+    "media_bytes": 3508067,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_11-46-16_camera104.json",
+        "sha256": "7dfc38cab21f6933abb3e3aeb0e5550de3e8a69bf39a97fac225fb21306c5118",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1016,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1016,
+    "rate": "30",
+    "duration_seconds": 33.86666666666667
+  },
+  {
+    "id": "pskus-2020-06-28_12-16-28_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_12-16-28",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_12-16-28_camera104.mp4",
+    "media_sha256": "8dcbd33faacc5b8e2c920dbe350c61be7b71268e1785ce9e3c755ae188424210",
+    "media_bytes": 4685834,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator1/2020-06-28_12-16-28_camera104.json",
+        "sha256": "93592e996003b9b76311ce5b3735e45ca77a1257d275b1d360a2026f3bf9aba1",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1366,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      },
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_12-16-28_camera104.json",
+        "sha256": "cb5a227c87056536ca1d60ff60e7e3ba6f48369e28235500c141ecfb95e064cf",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 1366,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 1366,
+    "rate": "30",
+    "duration_seconds": 45.53333333333333
+  },
+  {
+    "id": "pskus-2020-06-28_12-22-35_camera104",
+    "collection": "pskus",
+    "split": "validation_development",
+    "performance_group": "pskus-2020-06-28_12-22-35",
+    "media_path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Videos/2020-06-28_12-22-35_camera104.mp4",
+    "media_sha256": "670d80a4e850a1307f414dfa156ddb1499b5a78a4b9619f27ca65042726a53d5",
+    "media_bytes": 3311930,
+    "annotations": [
+      {
+        "path": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/pskus/raw/DataSet4/Annotations/Annotator2/2020-06-28_12-22-35_camera104.json",
+        "sha256": "c5b61845717c994c09b8152160bf28db3c40b5634c20a7dc2042a22e4d55ac91",
+        "keys": [
+          "labels",
+          "is_ring_present",
+          "is_armband_present",
+          "is_long_nails_present"
+        ],
+        "frames": 844,
+        "first_labels": [
+          {
+            "code": 0,
+            "is_washing": 0
+          },
+          {
+            "code": 0,
+            "is_washing": 0
+          }
+        ]
+      }
+    ],
+    "resolution": [
+      320,
+      240
+    ],
+    "reported_frames": 844,
+    "rate": "30",
+    "duration_seconds": 28.133333333333333
+  }
+]

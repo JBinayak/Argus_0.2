@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-10-08T18:53:41.555978+00:00",
+  "training_approved": false,
+  "seed_sha256": "53f02fed7df77adc02d822422d7515240324007a2ca331406ad5f9d3b2c73be7",
+  "files_sha256": {
+    "jhu-reference.json": "79c7966ad9ad8b711a13589c1143d3aad8e7094f6b3ab6667a581afe588e52c3",
+    "review-return.json": "1b24d9b667b3c01d972bd5fc678d999f7e122303ecdd055f9aa559cd427ba81d",
+    "who-reference.json": "03d90a8fac91de11134fec653a8377e72c8a6c04b9d849a4be5d7ecf64ef8f3d"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "experiment": "who_technique_excerpts_v1",
+  "clip_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+  "selection": "Fixed development excerpts; order differs from procedure order. Expected labels are stored separately and are not loaded by inference.",
+  "excerpts": [
+    {"id": "E01", "start": 49, "end": 52},
+    {"id": "E02", "start": 30, "end": 32},
+    {"id": "E03", "start": 16, "end": 19},
+    {"id": "E04", "start": 6, "end": 9},
+    {"id": "E05", "start": 42, "end": 45},
+    {"id": "E06", "start": 0, "end": 3},
+    {"id": "E07", "start": 35, "end": 38},
+    {"id": "E08", "start": 14, "end": 15},
+    {"id": "E09", "start": 22, "end": 25}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "verified_launch_packet_ready_awaiting_authenticated_transfer",
+  "created_utc": "2026-10-20T17:02:04.461338+00:00",
+  "archive_path": "outputs/hopper/argus-qwen8b-v2.zip",
+  "archive_sha256": "872d5de3e9eb081a6948db586b097219c3f6b23057c7571260a6c7c43bc8f80a",
+  "archive_bytes": 480588868,
+  "packet_manifest_sha256": "cc5c5b39b1bc44fabf32229a3af9cc73c4cf3a6f048771399a93621290056412",
+  "data_manifest_sha256": "401e08246faa6078afd5694f3e1d591bf9a03f73a07981e0991865bc0cdb9eb6",
+  "plan_sha256": "acc34467d4f1e09b784f5bd4be1ebd4ebed7ef5fc37ddafe1b60567df70c4785",
+  "cpu_examples_checked": 194,
+  "reviewed_processor_hashes_matched": 194,
+  "fresh_zip_extraction_and_hashes_verified": true,
+  "unit_tests_passed": 4,
+  "training_started": false,
+  "gpu_smoke_run": false,
+  "reserved_test_accessed": false,
+  "remote_access_blocker": "New SSH connection requires user authentication; passwordless authentication failed."
+}

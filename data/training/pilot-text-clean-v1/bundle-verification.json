@@ -1,0 +1,23 @@
+{
+  "verified_utc": "2026-10-09T20:32:48.884314+00:00",
+  "bundle_inventory_sha256": "568b0b3466c31aed7c44a5868de9d0187524f6ef709c1232f1f52e0687a09820",
+  "method": "Extract each ZIP into a fresh temporary folder and execute its shipped standalone verifier, with no original sources or project imports. Check adjacent archive SHA-256 and decode every bundled frame.",
+  "bundles": [
+    {
+      "verified": true,
+      "kind": "trainval",
+      "clips": 30,
+      "decoded_frames": 2138,
+      "decode_skipped": false,
+      "archive_sha256": "11c3554af434ed7057f03132acf7fff0e28854e121c8bc9fed7607ea8776c1d9"
+    },
+    {
+      "verified": true,
+      "kind": "reserved-test",
+      "clips": 7,
+      "decoded_frames": 432,
+      "decode_skipped": false,
+      "archive_sha256": "99db805aa9d954cab9ca3dc243057d15fed2dc7923d6bc4efabd4a6c3d06dc8f"
+    }
+  ]
+}

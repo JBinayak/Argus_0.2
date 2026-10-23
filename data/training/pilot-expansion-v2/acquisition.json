@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "id": "metc",
+      "record": "5808789",
+      "archive": "Interface_number_1.zip",
+      "bytes": 945598972,
+      "md5": "ac5fb8cf8614963ff2f0463dec596399",
+      "license": "cc-by-4.0",
+      "split": "train_development",
+      "archive_sha256": "43d2a676a0e1a673d8b2c7d1fe1678c861de0be9d87277ab28ebe206cb745757",
+      "metadata_sha256": "b2eeaf2b1fdef404f87a794f0c70b347e0d31ff6ed874171babd274f0c278dad"
+    },
+    {
+      "id": "pskus",
+      "record": "4537209",
+      "archive": "DataSet1.zip",
+      "bytes": 582548414,
+      "md5": "be7d8776e6222705175298b7dbf720c6",
+      "license": "cc-by-sa-4.0",
+      "split": "validation_development",
+      "archive_sha256": "b51e48d716ff584a14803503e11f05c1e584d68645b2be25050941373004b55f",
+      "metadata_sha256": "4a4855d96bbfdb3cd365dc2d8d6f41485deca41360c099594b2b9dec249ce18d"
+    }
+  ],
+  "videos": 188,
+  "reserved_test_accessed": false
+}

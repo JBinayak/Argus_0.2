@@ -1,0 +1,42 @@
+{
+  "dataset_id": "pilot-expansion-v1",
+  "status": "released_and_verified",
+  "released_utc": "2026-10-12T14:55:06.868320+00:00",
+  "verified_date_local": "2026-10-13",
+  "kind": "trainval_expansion",
+  "approval_record": "data/training/pilot-expansion-v1/approval.json",
+  "human_confirmed": false,
+  "assistant_reviewed": true,
+  "approved_training_clips": 35,
+  "development_validation_clips": 16,
+  "reviewed_candidates": 88,
+  "excluded_candidates": 37,
+  "prepared_frames": 1847,
+  "native_seconds": 92.80416666666666,
+  "performance_counts": {
+    "validation_development": 12,
+    "train_development": 23
+  },
+  "participant_identity_verified": false,
+  "new_training_job_started": false,
+  "reserved_test_accessed": false,
+  "base_release_record_sha256": "ea7c106e97febc40d1a99b4972aa9d070dd111634933d0981826b9fd134b2bae",
+  "files_sha256": {
+    "dataset.json": "da7ff2f4d9058cd9380c8b0610dc7143a18620627c1ec96a2e92dcc53ce6cd3f",
+    "approval.json": "270c1d7d7dab506e75514886748b31b426d72e0c0a84a1163fbb5c25c26daee9",
+    "manifest.json": "e9ef4605108a9a41e634872a200929f76eeb66e2d17918e7d7cecc6823b265ea",
+    "visual-review.json": "2442ca00eeb61c5e81f01cccfb6df289e43762ee2520723264ee968756c29b7f",
+    "candidate-draft.json": "f297d703a671a41aafdbcafe4f3a1813c826f510f3068d4e4b5e0623c6f5dfbb",
+    "sources.json": "0e7d2e2d8c398567d3a77eee699bfa8045c720434dc3872275de9190627b838e",
+    "collection-roles.json": "9602e92aa6b52e71fcb3b5b7fec0cbcf2a4e5dd6a801c2be0ca9a76f1e1efc36",
+    "coverage-after.json": "c7c5eb6771f62adba75e260bce9b01729c68728f89dddf5c27c5b87136fbef37"
+  },
+  "verification_path": "data/evaluations/pilot-expansion-v1-local-verification.json",
+  "verification_sha256": "f41133d69600ce71602f81e57176c1354b1d2c45eee5991911574035879cf11d",
+  "remote_root": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1",
+  "remote_release": "/home/sandb/argus-qwen/experiments/argus-dataset-expansion-v1/release-001",
+  "known_input_confounds": [
+    "Native source clocks/branding and environmental cues are not masked in this expansion. The pixel-only policy excludes external metadata fields, not visible overlays.",
+    "Hospital and training cameras differ; participant identities and participant independence are unverified."
+  ]
+}

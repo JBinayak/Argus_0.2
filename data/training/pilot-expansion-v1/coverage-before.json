@@ -1,0 +1,69 @@
+{
+  "baseline": "pilot-text-clean-v1",
+  "reserved_test_scored": false,
+  "classes": [
+    {
+      "action": "dry_hands",
+      "train_development": 1,
+      "validation_development": 0,
+      "new_edi_direct_label_available": false,
+      "gap": "Needs additional directly reviewed source; EDI code 0 cannot supply this target."
+    },
+    {
+      "action": "insufficient_visibility",
+      "train_development": 4,
+      "validation_development": 0,
+      "new_edi_direct_label_available": false,
+      "gap": "Needs additional directly reviewed source; EDI code 0 cannot supply this target."
+    },
+    {
+      "action": "rub_dorsum",
+      "train_development": 4,
+      "validation_development": 0,
+      "new_edi_direct_label_available": true,
+      "gap": "Expand with source codes 1\u20136 after annotation and visual checks."
+    },
+    {
+      "action": "rub_finger_backs",
+      "train_development": 4,
+      "validation_development": 0,
+      "new_edi_direct_label_available": true,
+      "gap": "Expand with source codes 1\u20136 after annotation and visual checks."
+    },
+    {
+      "action": "rub_fingertips",
+      "train_development": 4,
+      "validation_development": 0,
+      "new_edi_direct_label_available": true,
+      "gap": "Expand with source codes 1\u20136 after annotation and visual checks."
+    },
+    {
+      "action": "rub_interlaced_palms",
+      "train_development": 1,
+      "validation_development": 1,
+      "new_edi_direct_label_available": true,
+      "gap": "Expand with source codes 1\u20136 after annotation and visual checks."
+    },
+    {
+      "action": "rub_palms",
+      "train_development": 2,
+      "validation_development": 1,
+      "new_edi_direct_label_available": true,
+      "gap": "Expand with source codes 1\u20136 after annotation and visual checks."
+    },
+    {
+      "action": "rub_thumb",
+      "train_development": 4,
+      "validation_development": 1,
+      "new_edi_direct_label_available": true,
+      "gap": "Expand with source codes 1\u20136 after annotation and visual checks."
+    },
+    {
+      "action": "water_contact",
+      "train_development": 3,
+      "validation_development": 0,
+      "new_edi_direct_label_available": false,
+      "gap": "Needs additional directly reviewed source; EDI code 0 cannot supply this target."
+    }
+  ]
+}

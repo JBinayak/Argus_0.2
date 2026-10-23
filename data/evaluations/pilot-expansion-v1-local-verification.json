@@ -1,0 +1,59 @@
+{
+  "bundle_sha256": "bccccb2d82e9ed1d5dc03a5ca8c649824bb2402e5fa3783981ca7d46333beb03",
+  "bytes": 368303064,
+  "safe_unique_zip_members": true,
+  "zip_integrity": true,
+  "local": {
+    "verified": true,
+    "kind": "trainval_expansion",
+    "clips": 51,
+    "counts": {
+      "validation_development": {
+        "rub_palms": 4,
+        "rub_dorsum": 4,
+        "rub_finger_backs": 4,
+        "rub_thumb": 4
+      },
+      "train_development": {
+        "rub_dorsum": 9,
+        "rub_finger_backs": 5,
+        "rub_thumb": 8,
+        "rub_palms": 7,
+        "rub_fingertips": 5,
+        "rub_interlaced_palms": 1
+      }
+    },
+    "performance_counts": {
+      "validation_development": 12,
+      "train_development": 23
+    },
+    "decoded_frames": 1847,
+    "decode_skipped": false,
+    "reserved_test_accessed": false,
+    "manifest_sha256": "e9ef4605108a9a41e634872a200929f76eeb66e2d17918e7d7cecc6823b265ea"
+  },
+  "local_decode_evidence": {
+    "command": "PYTHONPATH=/private/tmp/argus-expansion-verification <bundled-python> scripts/verify_expansion_bundle.py outputs/datasets/pilot-expansion-v1-trainval --decode",
+    "exit_code": 0,
+    "av_version": "19.0.1",
+    "pixel_hashes_match": true,
+    "verified_date_local": "2026-10-13"
+  },
+  "base_release_record_sha256": "ea7c106e97febc40d1a99b4972aa9d070dd111634933d0981826b9fd134b2bae",
+  "candidate_draft_sha256": "f297d703a671a41aafdbcafe4f3a1813c826f510f3068d4e4b5e0623c6f5dfbb",
+  "visual_review_sha256": "2442ca00eeb61c5e81f01cccfb6df289e43762ee2520723264ee968756c29b7f",
+  "reviewed_candidates": 88,
+  "excluded_candidates": 37,
+  "existing_role_counts_reproduced": true,
+  "hopper_pre_archive_decode": {
+    "verified": true,
+    "decoded_frames": 1847,
+    "manifest_sha256": "e9ef4605108a9a41e634872a200929f76eeb66e2d17918e7d7cecc6823b265ea",
+    "evidence": "Successful release-001.log EXPANSION_RELEASED output observed through the VS Code terminal on 2026-10-12."
+  },
+  "hopper_portable_archive_decode": {
+    "verified": true,
+    "decoded_frames": 1847,
+    "evidence": "The shipped verifier ran with --decode after extraction into a fresh transfer-verify-001 folder; PORTABLE_TRANSFER_VERIFIED 368303064 was observed through VS Code on 2026-10-12."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "source_release_sha256": "6cf2ad8fe38fffa71f5467c1277ef0551cea723ca6cbb7a2e7aa9e4c83e2dfed",
+  "bundles": [
+    {
+      "kind": "trainval_expansion",
+      "path": "outputs/datasets/pilot-expansion-v1-trainval.zip",
+      "sha256": "bccccb2d82e9ed1d5dc03a5ca8c649824bb2402e5fa3783981ca7d46333beb03",
+      "bytes": 368303064,
+      "clips": 51,
+      "frames": 1847,
+      "zip_integrity": "passed",
+      "safe_unique_zip_members": true,
+      "full_native_frame_decode": "passed_on_hopper_and_mac",
+      "manifest_sha256": "e9ef4605108a9a41e634872a200929f76eeb66e2d17918e7d7cecc6823b265ea"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "experiment": "who_technique_excerpts_v1",
+  "run_id": "who_technique_excerpts_rci526ug",
+  "status": "local_artifact_integrity_and_evaluation_verified",
+  "reviewed_client_date": "2026-10-08",
+  "verified_utc": "2026-10-08T15:34:54.986929+00:00",
+  "training_approved": false,
+  "reference_adjudication": "pending",
+  "local_run_path": "/Users/binayakgurubacharya/git/Argus_0.2/outputs/hopper/who_technique_excerpts_rci526ug/run.json",
+  "input_sha256": {
+    "run": "5a7de94909983cfa40d6f8ecac2904c5b4c5e1efad18d93ad0e5aa57c6daf9be",
+    "plan": "ee27eb86fad275ced2f95b7c01f9bbbfdb1082fd36535dcbb0726a568fe35f99",
+    "reference": "0bfd4bba3bca2ae027a86bcc34415ad766ccf4b463c14088dc5f2cb0b9a0d730",
+    "source_reference": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b"
+  },
+  "evaluation_archive": "data/evaluations/who-technique-excerpts-rci526ug-evaluation.json",
+  "evaluation_sha256": "4647591b631c9aab6198a29f8e6a06794f8485139fceb5f26043dbca02f4ab6d",
+  "raw_response_files_verified": 9,
+  "raw_response_sha256": {
+    "E01": "ef08fb220038c67f7862f39c0545797e45dab498944861ed9d0c82ce94a7d25e",
+    "E02": "6b38a29e4b36dbf0c552d47f447b89216b608b94a4ef3f9e80f08c2525789b2d",
+    "E03": "3bffcbb0f7c8f93a07c4d89ffc27ec9c3eef2cc44c041113ca25e29ff06cec04",
+    "E04": "00232387e3172701219d38dd83375299687fa706beb8f3feae3c6959c011fe71",
+    "E05": "f1b2b501a7c4f783b8931a91c6ec6c7d89d47c4d7ac5a62a2858e42ec039e052",
+    "E06": "e0305053dc87e793a043cf0c15f3055a12d54dadb1af73b26b27d0acf8b1bf54",
+    "E07": "c567dbc26dc4149adac7dd773df879f7e6c5bb7c70d837da1e1318515a4cf040",
+    "E08": "8f82520d5fa422cfbea9eac1d2b2f467386a2dc6c2b7590671500487da9cdf94",
+    "E09": "54c34723def27177651408d65e0272ecdb51c30b4f1f2f14efc1b394820a4e3d"
+  },
+  "source_files_sha256": {
+    "qwen_who_technique_excerpts.py": "37fb1ae03e4283b2d2701b913a09392cd7ac05e6654cebb4234c06cec077b4a0",
+    "qwen_who_resolution_experiment.py": "1bf363b92e63a2fff8104b5860c5e5d3da5b2909dd45214a0a3b2f2a58983759",
+    "qwen_label_who_pilot.py": "4c4bc437beeda07dcc13079b2406a4666c032093540d451acb0524ea84937d08",
+    "qwen_video_smoke_test.py": "45f24cb2c53ca5008b1ed16da41f6d49546797718e67d82af475046d9ffc62f8"
+  },
+  "checks": {
+    "input_hashes_match_received_evaluation": true,
+    "local_source_video_matches_recorded_hash": true,
+    "native_frame_plan_matches_prior_real_local_decode": true,
+    "all_recorded_controls_shapes_grids_and_prompts_pass": true,
+    "recorded_model_config_and_package_versions_match_frozen_baseline_protocol": true,
+    "inference_sources_match_local_files_and_frozen_bundle": true,
+    "raw_response_hashes_and_text_match_run": true,
+    "reparsed_predictions_and_truncation_flags_match": true,
+    "complete_evaluation_reproduces_except_calculation_timestamp": true,
+    "downloaded_markdown_reproduces_from_evaluation_json": true,
+    "terminal_predictions_and_preflight_records_match_full_run": true
+  },
+  "summary": {
+    "valid_responses": 9,
+    "total_excerpts": 9,
+    "rubbing_correct": 2,
+    "rubbing_excerpts": 5,
+    "previously_missed_techniques_correct": 1,
+    "previously_missed_technique_excerpts": 4,
+    "hidden_correct_abstentions": 2,
+    "hidden_excerpts": 2,
+    "hidden_action_credit_excerpts": 0,
+    "other_controls_correct": 2,
+    "other_control_excerpts": 2
+  },
+  "resources": {
+    "model_load_seconds": 43.44552542301244,
+    "generation_seconds_total": 14.031039014953421,
+    "peak_allocated_gib": 18.946494102478027,
+    "peak_reserved_gib": 19.30078125
+  },
+  "observations": {
+    "generated_tokens_by_excerpt": {
+      "E01": 45,
+      "E02": 35,
+      "E03": 39,
+      "E04": 37,
+      "E05": 38,
+      "E06": 38,
+      "E07": 40,
+      "E08": 47,
+      "E09": 42
+    },
+    "uncertainty_fields_empty": 9
+  },
+  "limitations": [
+    "Recorded remote execution is verified through received artifacts; CUDA inference and remote model-weight hashes are not independently repeated.",
+    "Processed input tensors are not present for independent inspection.",
+    "One selected excerpt per supported rubbing class on an already-inspected development performance; approximate reference and human adjudication remain pending."
+  ]
+}

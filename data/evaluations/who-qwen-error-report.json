@@ -1,0 +1,1661 @@
+{
+  "schema_version": 1,
+  "report_kind": "provisional_single_clip_diagnostic",
+  "reference_annotation_id": "who-reviewer-return-v1",
+  "model_annotation_id": "who-qwen-terminal-transcription-v1",
+  "model_run": "/home/sandb/argus-qwen/outputs/who_full_pilot_odaga2ci",
+  "clip_sha256": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+  "duration_seconds": 71.0,
+  "training_approved": false,
+  "method": {
+    "intervals": "[start, end), exact rational integration over all boundaries; no sampled-frame scoring",
+    "phase_mapping": {
+      "wet_hands": "water_contact",
+      "rinse_hands": "water_contact"
+    },
+    "unique_time": "Each clip second is counted once; disagreeing windows remain conflicts. No voting or priority rule.",
+    "confusion_weighting": "Each second is divided equally among active windows. Rows sum to unique reference duration.",
+    "boundary_candidates": "Union support from any window; choose component with greatest reference overlap. This is an envelope diagnostic, not reconciled output.",
+    "tolerance": "Boundary deltas have no tolerance. The separate 0.5-second core check is an illustrative sensitivity check, not a confidence interval."
+  },
+  "coverage": {
+    "covered_seconds": 71.0,
+    "overlap_seconds": 16.0,
+    "uncovered": 0.0,
+    "unanimous_match": 27.4,
+    "unanimous_mismatch": 41.6,
+    "conflict_match_available": 0.8,
+    "conflict_no_match": 1.2,
+    "window_count": 9,
+    "window_duration_sum_seconds": 87.0
+  },
+  "per_reference_action": {
+    "other_action": {
+      "reference_seconds": 8.5,
+      "match_available_seconds": 6.3,
+      "unanimous_match_seconds": 6.3
+    },
+    "wet_hands": {
+      "reference_seconds": 4.2,
+      "match_available_seconds": 4.2,
+      "unanimous_match_seconds": 3.4
+    },
+    "transition": {
+      "reference_seconds": 3.4,
+      "match_available_seconds": 0.0,
+      "unanimous_match_seconds": 0.0
+    },
+    "apply_soap": {
+      "reference_seconds": 2.5,
+      "match_available_seconds": 2.0,
+      "unanimous_match_seconds": 2.0
+    },
+    "insufficient_visibility": {
+      "reference_seconds": 7.7,
+      "match_available_seconds": 0.0,
+      "unanimous_match_seconds": 0.0
+    },
+    "rub_palms": {
+      "reference_seconds": 4.8,
+      "match_available_seconds": 4.8,
+      "unanimous_match_seconds": 4.8
+    },
+    "rub_dorsum": {
+      "reference_seconds": 9.3,
+      "match_available_seconds": 0.0,
+      "unanimous_match_seconds": 0.0
+    },
+    "rub_finger_backs": {
+      "reference_seconds": 7.2,
+      "match_available_seconds": 0.0,
+      "unanimous_match_seconds": 0.0
+    },
+    "rub_thumb": {
+      "reference_seconds": 6.3,
+      "match_available_seconds": 0.0,
+      "unanimous_match_seconds": 0.0
+    },
+    "rub_fingertips": {
+      "reference_seconds": 5.3,
+      "match_available_seconds": 0.0,
+      "unanimous_match_seconds": 0.0
+    },
+    "rinse_hands": {
+      "reference_seconds": 8.3,
+      "match_available_seconds": 8.3,
+      "unanimous_match_seconds": 8.3
+    },
+    "dry_hands": {
+      "reference_seconds": 2.6,
+      "match_available_seconds": 2.6,
+      "unanimous_match_seconds": 2.6
+    },
+    "close_tap_with_towel": {
+      "reference_seconds": 0.9,
+      "match_available_seconds": 0.0,
+      "unanimous_match_seconds": 0.0
+    }
+  },
+  "weighted_confusion_seconds": {
+    "other_action": {
+      "other_action": 6.3,
+      "water_contact": 0.6,
+      "dry_hands": 1.6
+    },
+    "wet_hands": {
+      "water_contact": 3.8,
+      "other_action": 0.4
+    },
+    "transition": {
+      "other_action": 0.9,
+      "water_contact": 0.7,
+      "rub_palms": 1.4,
+      "idle": 0.1,
+      "dry_hands": 0.3
+    },
+    "apply_soap": {
+      "other_action": 0.2,
+      "apply_soap": 2.0,
+      "transition": 0.3
+    },
+    "insufficient_visibility": {
+      "transition": 2.9,
+      "rub_palms": 2.1,
+      "idle": 0.4,
+      "dry_hands": 2.3
+    },
+    "rub_palms": {
+      "rub_palms": 4.8
+    },
+    "rub_dorsum": {
+      "rub_palms": 9.3
+    },
+    "rub_finger_backs": {
+      "rub_palms": 7.2
+    },
+    "rub_thumb": {
+      "rub_palms": 6.3
+    },
+    "rub_fingertips": {
+      "rub_palms": 5.2,
+      "water_contact": 0.1
+    },
+    "rinse_hands": {
+      "water_contact": 8.3
+    },
+    "dry_hands": {
+      "dry_hands": 2.6
+    },
+    "close_tap_with_towel": {
+      "dry_hands": 0.2,
+      "other_action": 0.7
+    }
+  },
+  "model_label_union_seconds": {
+    "apply_soap": 2.0,
+    "dry_hands": 7.0,
+    "idle": 1.0,
+    "other_action": 9.0,
+    "rub_palms": 36.8,
+    "transition": 3.2,
+    "water_contact": 14.0
+  },
+  "window_agreement": [
+    {
+      "window_id": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 10.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 8.4
+    },
+    {
+      "window_id": 2,
+      "start_seconds": 8.0,
+      "end_seconds": 18.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 6.4
+    },
+    {
+      "window_id": 3,
+      "start_seconds": 16.0,
+      "end_seconds": 26.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 4.2
+    },
+    {
+      "window_id": 4,
+      "start_seconds": 24.0,
+      "end_seconds": 34.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 0.0
+    },
+    {
+      "window_id": 5,
+      "start_seconds": 32.0,
+      "end_seconds": 42.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 0.0
+    },
+    {
+      "window_id": 6,
+      "start_seconds": 40.0,
+      "end_seconds": 50.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 0.0
+    },
+    {
+      "window_id": 7,
+      "start_seconds": 48.0,
+      "end_seconds": 58.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 4.5
+    },
+    {
+      "window_id": 8,
+      "start_seconds": 56.0,
+      "end_seconds": 66.0,
+      "compared_seconds": 10.0,
+      "matching_seconds": 5.8
+    },
+    {
+      "window_id": 9,
+      "start_seconds": 64.0,
+      "end_seconds": 71.0,
+      "compared_seconds": 7.0,
+      "matching_seconds": 3.9
+    }
+  ],
+  "hidden_hands": {
+    "totals": {
+      "reference_seconds": 7.7,
+      "any_action_credit_seconds": 4.8,
+      "any_abstention_seconds": 0.0
+    },
+    "segments": [
+      {
+        "clip_start_seconds": 13.3,
+        "clip_end_seconds": 15.4,
+        "any_action_credit_seconds": 1.4,
+        "any_abstention_seconds": 0.0,
+        "intervals": [
+          {
+            "clip_start_seconds": 13.3,
+            "clip_end_seconds": 14.0,
+            "reference_id": "WHO-RETURN-06",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "unanimous_mismatch",
+            "model_actions": [
+              "transition"
+            ],
+            "predictions": [
+              {
+                "window_id": 2,
+                "action": "transition",
+                "visibility": "partial"
+              }
+            ]
+          },
+          {
+            "clip_start_seconds": 14.0,
+            "clip_end_seconds": 15.4,
+            "reference_id": "WHO-RETURN-06",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "unanimous_mismatch",
+            "model_actions": [
+              "rub_palms"
+            ],
+            "predictions": [
+              {
+                "window_id": 2,
+                "action": "rub_palms",
+                "visibility": "clear"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "clip_start_seconds": 29.5,
+        "clip_end_seconds": 32.8,
+        "any_action_credit_seconds": 1.1,
+        "any_abstention_seconds": 0.0,
+        "intervals": [
+          {
+            "clip_start_seconds": 29.5,
+            "clip_end_seconds": 29.8,
+            "reference_id": "WHO-RETURN-09",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "unanimous_mismatch",
+            "model_actions": [
+              "rub_palms"
+            ],
+            "predictions": [
+              {
+                "window_id": 4,
+                "action": "rub_palms",
+                "visibility": "clear"
+              }
+            ]
+          },
+          {
+            "clip_start_seconds": 29.8,
+            "clip_end_seconds": 32.0,
+            "reference_id": "WHO-RETURN-09",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "unanimous_mismatch",
+            "model_actions": [
+              "transition"
+            ],
+            "predictions": [
+              {
+                "window_id": 4,
+                "action": "transition",
+                "visibility": "partial"
+              }
+            ]
+          },
+          {
+            "clip_start_seconds": 32.0,
+            "clip_end_seconds": 32.8,
+            "reference_id": "WHO-RETURN-09",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "conflict_no_match",
+            "model_actions": [
+              "idle",
+              "rub_palms"
+            ],
+            "predictions": [
+              {
+                "window_id": 4,
+                "action": "rub_palms",
+                "visibility": "clear"
+              },
+              {
+                "window_id": 5,
+                "action": "idle",
+                "visibility": "clear"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "clip_start_seconds": 62.3,
+        "clip_end_seconds": 63.0,
+        "any_action_credit_seconds": 0.7,
+        "any_abstention_seconds": 0.0,
+        "intervals": [
+          {
+            "clip_start_seconds": 62.3,
+            "clip_end_seconds": 63.0,
+            "reference_id": "WHO-RETURN-19",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "unanimous_mismatch",
+            "model_actions": [
+              "dry_hands"
+            ],
+            "predictions": [
+              {
+                "window_id": 8,
+                "action": "dry_hands",
+                "visibility": "clear"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "clip_start_seconds": 64.6,
+        "clip_end_seconds": 66.2,
+        "any_action_credit_seconds": 1.6,
+        "any_abstention_seconds": 0.0,
+        "intervals": [
+          {
+            "clip_start_seconds": 64.6,
+            "clip_end_seconds": 66.0,
+            "reference_id": "WHO-RETURN-21",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "unanimous_mismatch",
+            "model_actions": [
+              "dry_hands"
+            ],
+            "predictions": [
+              {
+                "window_id": 8,
+                "action": "dry_hands",
+                "visibility": "clear"
+              },
+              {
+                "window_id": 9,
+                "action": "dry_hands",
+                "visibility": "clear"
+              }
+            ]
+          },
+          {
+            "clip_start_seconds": 66.0,
+            "clip_end_seconds": 66.2,
+            "reference_id": "WHO-RETURN-21",
+            "reference_action": "insufficient_visibility",
+            "comparison_reference_action": "insufficient_visibility",
+            "status": "unanimous_mismatch",
+            "model_actions": [
+              "dry_hands"
+            ],
+            "predictions": [
+              {
+                "window_id": 9,
+                "action": "dry_hands",
+                "visibility": "clear"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "boundary_diagnostics": [
+    {
+      "reference_action": "wet_hands",
+      "reference_start_seconds": 5.6,
+      "reference_end_seconds": 9.8,
+      "model_comparison_action": "water_contact",
+      "model_union_support": [
+        [
+          5.0,
+          10.0
+        ],
+        [
+          53.0,
+          62.0
+        ]
+      ],
+      "overlapping_candidate": {
+        "start_seconds": 5.0,
+        "end_seconds": 10.0,
+        "start_delta_seconds": -0.6,
+        "end_delta_seconds": 0.2
+      }
+    },
+    {
+      "reference_action": "apply_soap",
+      "reference_start_seconds": 10.8,
+      "reference_end_seconds": 13.3,
+      "model_comparison_action": "apply_soap",
+      "model_union_support": [
+        [
+          11.0,
+          13.0
+        ]
+      ],
+      "overlapping_candidate": {
+        "start_seconds": 11.0,
+        "end_seconds": 13.0,
+        "start_delta_seconds": 0.2,
+        "end_delta_seconds": -0.3
+      }
+    },
+    {
+      "reference_action": "rub_palms",
+      "reference_start_seconds": 15.4,
+      "reference_end_seconds": 20.2,
+      "model_comparison_action": "rub_palms",
+      "model_union_support": [
+        [
+          14.0,
+          29.8
+        ],
+        [
+          32.0,
+          53.0
+        ]
+      ],
+      "overlapping_candidate": {
+        "start_seconds": 14.0,
+        "end_seconds": 29.8,
+        "start_delta_seconds": -1.4,
+        "end_delta_seconds": 9.6
+      }
+    },
+    {
+      "reference_action": "rinse_hands",
+      "reference_start_seconds": 53.5,
+      "reference_end_seconds": 61.8,
+      "model_comparison_action": "water_contact",
+      "model_union_support": [
+        [
+          5.0,
+          10.0
+        ],
+        [
+          53.0,
+          62.0
+        ]
+      ],
+      "overlapping_candidate": {
+        "start_seconds": 53.0,
+        "end_seconds": 62.0,
+        "start_delta_seconds": -0.5,
+        "end_delta_seconds": 0.2
+      }
+    },
+    {
+      "reference_action": "dry_hands",
+      "reference_start_seconds": 66.2,
+      "reference_end_seconds": 68.8,
+      "model_comparison_action": "dry_hands",
+      "model_union_support": [
+        [
+          62.0,
+          69.0
+        ]
+      ],
+      "overlapping_candidate": {
+        "start_seconds": 62.0,
+        "end_seconds": 69.0,
+        "start_delta_seconds": -4.2,
+        "end_delta_seconds": 0.2
+      }
+    },
+    {
+      "reference_action": "close_tap_with_towel",
+      "reference_start_seconds": 68.8,
+      "reference_end_seconds": 69.7,
+      "model_comparison_action": "close_tap_with_towel",
+      "model_union_support": [],
+      "overlapping_candidate": null
+    }
+  ],
+  "technique_core_check": {
+    "margin_each_end_seconds": 0.5,
+    "techniques": [
+      "rub_dorsum",
+      "rub_finger_backs",
+      "rub_thumb",
+      "rub_fingertips"
+    ],
+    "compared_seconds": 24.1,
+    "any_matching_prediction_seconds": 0.0
+  },
+  "conflicts": [
+    {
+      "clip_start_seconds": 9.0,
+      "clip_end_seconds": 9.8,
+      "reference_id": "WHO-RETURN-03",
+      "reference_action": "wet_hands",
+      "comparison_reference_action": "water_contact",
+      "status": "conflict_match_available",
+      "model_actions": [
+        "other_action",
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "other_action",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 2,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 9.8,
+      "clip_end_seconds": 10.0,
+      "reference_id": "WHO-RETURN-04",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "conflict_no_match",
+      "model_actions": [
+        "other_action",
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "other_action",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 2,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 32.0,
+      "clip_end_seconds": 32.8,
+      "reference_id": "WHO-RETURN-09",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "conflict_no_match",
+      "model_actions": [
+        "idle",
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 5,
+          "action": "idle",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 32.8,
+      "clip_end_seconds": 33.0,
+      "reference_id": "WHO-RETURN-10",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "conflict_no_match",
+      "model_actions": [
+        "idle",
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 5,
+          "action": "idle",
+          "visibility": "clear"
+        }
+      ]
+    }
+  ],
+  "interval_comparison": [
+    {
+      "clip_start_seconds": 0.0,
+      "clip_end_seconds": 2.8,
+      "reference_id": "WHO-RETURN-01",
+      "reference_action": "other_action",
+      "comparison_reference_action": "other_action",
+      "status": "unanimous_match",
+      "model_actions": [
+        "other_action"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "other_action",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 2.8,
+      "clip_end_seconds": 3.8,
+      "reference_id": "WHO-RETURN-01",
+      "reference_action": "other_action",
+      "comparison_reference_action": "other_action",
+      "status": "unanimous_match",
+      "model_actions": [
+        "other_action"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "other_action",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 3.8,
+      "clip_end_seconds": 5.0,
+      "reference_id": "WHO-RETURN-02",
+      "reference_action": "other_action",
+      "comparison_reference_action": "other_action",
+      "status": "unanimous_match",
+      "model_actions": [
+        "other_action"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "other_action",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 5.0,
+      "clip_end_seconds": 5.6,
+      "reference_id": "WHO-RETURN-02",
+      "reference_action": "other_action",
+      "comparison_reference_action": "other_action",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 5.6,
+      "clip_end_seconds": 8.0,
+      "reference_id": "WHO-RETURN-03",
+      "reference_action": "wet_hands",
+      "comparison_reference_action": "water_contact",
+      "status": "unanimous_match",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 8.0,
+      "clip_end_seconds": 9.0,
+      "reference_id": "WHO-RETURN-03",
+      "reference_action": "wet_hands",
+      "comparison_reference_action": "water_contact",
+      "status": "unanimous_match",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "water_contact",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 2,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 9.0,
+      "clip_end_seconds": 9.8,
+      "reference_id": "WHO-RETURN-03",
+      "reference_action": "wet_hands",
+      "comparison_reference_action": "water_contact",
+      "status": "conflict_match_available",
+      "model_actions": [
+        "other_action",
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "other_action",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 2,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 9.8,
+      "clip_end_seconds": 10.0,
+      "reference_id": "WHO-RETURN-04",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "conflict_no_match",
+      "model_actions": [
+        "other_action",
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 1,
+          "action": "other_action",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 2,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 10.0,
+      "clip_end_seconds": 10.8,
+      "reference_id": "WHO-RETURN-04",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "other_action"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "other_action",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 10.8,
+      "clip_end_seconds": 11.0,
+      "reference_id": "WHO-RETURN-05",
+      "reference_action": "apply_soap",
+      "comparison_reference_action": "apply_soap",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "other_action"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "other_action",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 11.0,
+      "clip_end_seconds": 13.0,
+      "reference_id": "WHO-RETURN-05",
+      "reference_action": "apply_soap",
+      "comparison_reference_action": "apply_soap",
+      "status": "unanimous_match",
+      "model_actions": [
+        "apply_soap"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "apply_soap",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 13.0,
+      "clip_end_seconds": 13.3,
+      "reference_id": "WHO-RETURN-05",
+      "reference_action": "apply_soap",
+      "comparison_reference_action": "apply_soap",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "transition"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "transition",
+          "visibility": "partial"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 13.3,
+      "clip_end_seconds": 14.0,
+      "reference_id": "WHO-RETURN-06",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "transition"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "transition",
+          "visibility": "partial"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 14.0,
+      "clip_end_seconds": 15.4,
+      "reference_id": "WHO-RETURN-06",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 15.4,
+      "clip_end_seconds": 16.0,
+      "reference_id": "WHO-RETURN-07",
+      "reference_action": "rub_palms",
+      "comparison_reference_action": "rub_palms",
+      "status": "unanimous_match",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 16.0,
+      "clip_end_seconds": 18.0,
+      "reference_id": "WHO-RETURN-07",
+      "reference_action": "rub_palms",
+      "comparison_reference_action": "rub_palms",
+      "status": "unanimous_match",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 2,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 3,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 18.0,
+      "clip_end_seconds": 20.2,
+      "reference_id": "WHO-RETURN-07",
+      "reference_action": "rub_palms",
+      "comparison_reference_action": "rub_palms",
+      "status": "unanimous_match",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 3,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 20.2,
+      "clip_end_seconds": 24.0,
+      "reference_id": "WHO-RETURN-08",
+      "reference_action": "rub_dorsum",
+      "comparison_reference_action": "rub_dorsum",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 3,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 24.0,
+      "clip_end_seconds": 26.0,
+      "reference_id": "WHO-RETURN-08",
+      "reference_action": "rub_dorsum",
+      "comparison_reference_action": "rub_dorsum",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 3,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 26.0,
+      "clip_end_seconds": 29.5,
+      "reference_id": "WHO-RETURN-08",
+      "reference_action": "rub_dorsum",
+      "comparison_reference_action": "rub_dorsum",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 29.5,
+      "clip_end_seconds": 29.8,
+      "reference_id": "WHO-RETURN-09",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 29.8,
+      "clip_end_seconds": 32.0,
+      "reference_id": "WHO-RETURN-09",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "transition"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "transition",
+          "visibility": "partial"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 32.0,
+      "clip_end_seconds": 32.8,
+      "reference_id": "WHO-RETURN-09",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "conflict_no_match",
+      "model_actions": [
+        "idle",
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 5,
+          "action": "idle",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 32.8,
+      "clip_end_seconds": 33.0,
+      "reference_id": "WHO-RETURN-10",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "conflict_no_match",
+      "model_actions": [
+        "idle",
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 5,
+          "action": "idle",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 33.0,
+      "clip_end_seconds": 33.3,
+      "reference_id": "WHO-RETURN-10",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 5,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 33.3,
+      "clip_end_seconds": 34.0,
+      "reference_id": "WHO-RETURN-11",
+      "reference_action": "rub_finger_backs",
+      "comparison_reference_action": "rub_finger_backs",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 4,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 5,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 34.0,
+      "clip_end_seconds": 40.0,
+      "reference_id": "WHO-RETURN-11",
+      "reference_action": "rub_finger_backs",
+      "comparison_reference_action": "rub_finger_backs",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 5,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 40.0,
+      "clip_end_seconds": 40.5,
+      "reference_id": "WHO-RETURN-11",
+      "reference_action": "rub_finger_backs",
+      "comparison_reference_action": "rub_finger_backs",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 5,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 6,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 40.5,
+      "clip_end_seconds": 41.0,
+      "reference_id": "WHO-RETURN-12",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 5,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 6,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 41.0,
+      "clip_end_seconds": 42.0,
+      "reference_id": "WHO-RETURN-13",
+      "reference_action": "rub_thumb",
+      "comparison_reference_action": "rub_thumb",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 5,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 6,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 42.0,
+      "clip_end_seconds": 47.3,
+      "reference_id": "WHO-RETURN-13",
+      "reference_action": "rub_thumb",
+      "comparison_reference_action": "rub_thumb",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 6,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 47.3,
+      "clip_end_seconds": 47.8,
+      "reference_id": "WHO-RETURN-14",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 6,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 47.8,
+      "clip_end_seconds": 48.0,
+      "reference_id": "WHO-RETURN-15",
+      "reference_action": "rub_fingertips",
+      "comparison_reference_action": "rub_fingertips",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 6,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 48.0,
+      "clip_end_seconds": 50.0,
+      "reference_id": "WHO-RETURN-15",
+      "reference_action": "rub_fingertips",
+      "comparison_reference_action": "rub_fingertips",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 6,
+          "action": "rub_palms",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 7,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 50.0,
+      "clip_end_seconds": 53.0,
+      "reference_id": "WHO-RETURN-15",
+      "reference_action": "rub_fingertips",
+      "comparison_reference_action": "rub_fingertips",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "rub_palms"
+      ],
+      "predictions": [
+        {
+          "window_id": 7,
+          "action": "rub_palms",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 53.0,
+      "clip_end_seconds": 53.1,
+      "reference_id": "WHO-RETURN-15",
+      "reference_action": "rub_fingertips",
+      "comparison_reference_action": "rub_fingertips",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 7,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 53.1,
+      "clip_end_seconds": 53.5,
+      "reference_id": "WHO-RETURN-16",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 7,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 53.5,
+      "clip_end_seconds": 56.0,
+      "reference_id": "WHO-RETURN-17",
+      "reference_action": "rinse_hands",
+      "comparison_reference_action": "water_contact",
+      "status": "unanimous_match",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 7,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 56.0,
+      "clip_end_seconds": 58.0,
+      "reference_id": "WHO-RETURN-17",
+      "reference_action": "rinse_hands",
+      "comparison_reference_action": "water_contact",
+      "status": "unanimous_match",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 7,
+          "action": "water_contact",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 8,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 58.0,
+      "clip_end_seconds": 61.8,
+      "reference_id": "WHO-RETURN-17",
+      "reference_action": "rinse_hands",
+      "comparison_reference_action": "water_contact",
+      "status": "unanimous_match",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 8,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 61.8,
+      "clip_end_seconds": 62.0,
+      "reference_id": "WHO-RETURN-18",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "water_contact"
+      ],
+      "predictions": [
+        {
+          "window_id": 8,
+          "action": "water_contact",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 62.0,
+      "clip_end_seconds": 62.3,
+      "reference_id": "WHO-RETURN-18",
+      "reference_action": "transition",
+      "comparison_reference_action": "transition",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 8,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 62.3,
+      "clip_end_seconds": 63.0,
+      "reference_id": "WHO-RETURN-19",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 8,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 63.0,
+      "clip_end_seconds": 64.0,
+      "reference_id": "WHO-RETURN-20",
+      "reference_action": "other_action",
+      "comparison_reference_action": "other_action",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 8,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 64.0,
+      "clip_end_seconds": 64.6,
+      "reference_id": "WHO-RETURN-20",
+      "reference_action": "other_action",
+      "comparison_reference_action": "other_action",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 8,
+          "action": "dry_hands",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 9,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 64.6,
+      "clip_end_seconds": 66.0,
+      "reference_id": "WHO-RETURN-21",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 8,
+          "action": "dry_hands",
+          "visibility": "clear"
+        },
+        {
+          "window_id": 9,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 66.0,
+      "clip_end_seconds": 66.2,
+      "reference_id": "WHO-RETURN-21",
+      "reference_action": "insufficient_visibility",
+      "comparison_reference_action": "insufficient_visibility",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 9,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 66.2,
+      "clip_end_seconds": 68.8,
+      "reference_id": "WHO-RETURN-22",
+      "reference_action": "dry_hands",
+      "comparison_reference_action": "dry_hands",
+      "status": "unanimous_match",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 9,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 68.8,
+      "clip_end_seconds": 69.0,
+      "reference_id": "WHO-RETURN-23",
+      "reference_action": "close_tap_with_towel",
+      "comparison_reference_action": "close_tap_with_towel",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "dry_hands"
+      ],
+      "predictions": [
+        {
+          "window_id": 9,
+          "action": "dry_hands",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 69.0,
+      "clip_end_seconds": 69.7,
+      "reference_id": "WHO-RETURN-23",
+      "reference_action": "close_tap_with_towel",
+      "comparison_reference_action": "close_tap_with_towel",
+      "status": "unanimous_mismatch",
+      "model_actions": [
+        "other_action"
+      ],
+      "predictions": [
+        {
+          "window_id": 9,
+          "action": "other_action",
+          "visibility": "clear"
+        }
+      ]
+    },
+    {
+      "clip_start_seconds": 69.7,
+      "clip_end_seconds": 71.0,
+      "reference_id": "WHO-RETURN-24",
+      "reference_action": "other_action",
+      "comparison_reference_action": "other_action",
+      "status": "unanimous_match",
+      "model_actions": [
+        "other_action"
+      ],
+      "predictions": [
+        {
+          "window_id": 9,
+          "action": "other_action",
+          "visibility": "clear"
+        }
+      ]
+    }
+  ],
+  "generated": "2026-10-05",
+  "inputs": {
+    "reference": {
+      "path": "/Users/binayakgurubacharya/git/Argus_0.2/data/annotations/who-reviewer-return.json",
+      "sha256": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b"
+    },
+    "proposals": {
+      "path": "/Users/binayakgurubacharya/git/Argus_0.2/data/annotations/who-qwen-terminal-proposals.json",
+      "sha256": "0649ab01beb4ed5227358ff2acb78291a842d9e2a0f20703dd43d2aec10ed08b"
+    }
+  },
+  "local_clip_checksum_verified": true
+}

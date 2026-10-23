@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "dataset_id": "qwen8b-reviewed-v2",
+  "clips": 194,
+  "original_clips_preserved": 81,
+  "added_clips": 113,
+  "counts": {
+    "validation_development": {
+      "rub_palms": 10,
+      "rub_interlaced_palms": 6,
+      "rub_thumb": 11,
+      "rub_dorsum": 11,
+      "rub_finger_backs": 8,
+      "water_contact": 1,
+      "dry_hands": 1,
+      "insufficient_visibility": 3,
+      "rub_fingertips": 6
+    },
+    "train_development": {
+      "rub_palms": 22,
+      "rub_dorsum": 28,
+      "rub_interlaced_palms": 10,
+      "rub_finger_backs": 22,
+      "rub_thumb": 25,
+      "rub_fingertips": 22,
+      "water_contact": 3,
+      "insufficient_visibility": 4,
+      "dry_hands": 1
+    }
+  },
+  "prepared_frames_verified": 3104,
+  "native_addition_frames_audited": 4557,
+  "manifest_sha256": "401e08246faa6078afd5694f3e1d591bf9a03f73a07981e0991865bc0cdb9eb6",
+  "reserved_test_accessed": false,
+  "participant_independence_verified": false,
+  "archive_sha256": "0586d635ec503b896b3e6fa40a8c4e715d3460caddf0ba8489a549261a4dbf35",
+  "archive_bytes": 478435584,
+  "archive_path": "outputs/datasets/qwen8b-reviewed-v2.zip",
+  "new_training_started": false
+}

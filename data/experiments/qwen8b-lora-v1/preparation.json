@@ -1,0 +1,46 @@
+{
+  "status": "offline_preparation_verified",
+  "archive_sha256": "582401f8b2860bbc4a016ff835a62e4623bea5def084e8338e9e14215e74e5d0",
+  "archive_bytes": 185531785,
+  "packet_manifest_sha256": "83d4bbb251a5fe2b020c2759679c65b9c32024cc77b1d12d0ab519975e583845",
+  "data_manifest_sha256": "d3226a8324bc20adbd910c5169c8ce37ea1e707b6f1ef2727d60dfabbd98440c",
+  "native_frames_verified": 3985,
+  "prepared_frames": 1296,
+  "counts": {
+    "train_development": {
+      "rub_palms": 9,
+      "rub_dorsum": 13,
+      "rub_interlaced_palms": 2,
+      "rub_finger_backs": 9,
+      "rub_thumb": 12,
+      "rub_fingertips": 9,
+      "water_contact": 3,
+      "insufficient_visibility": 4,
+      "dry_hands": 1
+    },
+    "validation_development": {
+      "rub_palms": 5,
+      "rub_interlaced_palms": 1,
+      "rub_thumb": 5,
+      "rub_dorsum": 4,
+      "rub_finger_backs": 4
+    }
+  },
+  "processor_examples": 81,
+  "token_range": [
+    1736,
+    1740
+  ],
+  "focused_tests_passed": 8,
+  "sampled_visual_review": "10 midpoint frames across all five source collections; expected fit/padding/masks and hand regions retained",
+  "reserved_test_accessed": false,
+  "pretrained_8b_weights_downloaded": false,
+  "gpu_smoke_passed": false,
+  "gpu_training_started": false,
+  "remaining_checks": [
+    "Hopper overlay installation and imports",
+    "CUDA/bitsandbytes forward/backward memory fit",
+    "GPU adapter save/reload parity",
+    "Recognition results"
+  ]
+}

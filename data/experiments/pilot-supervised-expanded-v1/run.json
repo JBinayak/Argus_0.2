@@ -1,0 +1,45 @@
+{
+  "experiment": "pilot-supervised-expanded-v1",
+  "run": "run-001",
+  "status": "completed_verified",
+  "launcher_pid": 1208469,
+  "hopper_run_path": "/home/sandb/argus-qwen/experiments/argus-supervised-expanded-v1/run-001",
+  "plan_sha256": "cb327bf1c851346deb412908b67de6d9f29e7cb8c5c746e39de497e96638ff4b",
+  "launch_archive_sha256": "cedbb97c077b2b21251a7db46c274902d1ec078c0c0086aac76fd054357393b2",
+  "reserved_test_accessed": false,
+  "hyperparameter_search": false,
+  "launch_note": "An initial inline Python command was corrupted by native terminal text entry and failed to parse before launching any job. The verified archive was then extracted with the Python zipfile CLI and the unchanged file-based launcher started with nohup.",
+  "training_completed_utc": "2026-10-13T16:06:11.842234+00:00",
+  "verified_date_local": "2026-10-13",
+  "selected_epoch": 1,
+  "training_correct": 23,
+  "training_clips": 62,
+  "validation_correct": 0,
+  "validation_clips": 19,
+  "previous_head_validation_correct": 4,
+  "majority_validation_correct": 4,
+  "acceptance": {
+    "checks": {
+      "beats_previous_correct": false,
+      "beats_majority_correct": false,
+      "beats_previous_macro_f1": false,
+      "beats_majority_macro_f1": false,
+      "every_supported_class_has_a_correct_clip": false
+    },
+    "passed": false,
+    "scope": "Development signal only; no deployment or teacher adoption claim."
+  },
+  "decision": "Fails the frozen development-signal gate; retain for diagnosis. No adoption or deployment.",
+  "archive": {
+    "path": "outputs/experiments/pilot-supervised-expanded-v1-result.zip",
+    "sha256": "19c95c8a2190403e5b1bb3e064cc0a510ba0a8ce7468e34dc641f2209b3e545d",
+    "bytes": 669465,
+    "checksum_verified": true,
+    "safe_unique_members_and_zip_integrity": true
+  },
+  "result_manifest_sha256": "43002f5b9763ad33df919f846d64d628774a49d3500fb512b4a46ee9f345d6c9",
+  "verification_path": "data/evaluations/pilot-supervised-expanded-v1-verification.json",
+  "verification_sha256": "9ebc255b0cbf0a46110d799ef2c5a7ae9f43cc127e4a759f9124abfa230754ac",
+  "local_checkpoint": "outputs/experiments/pilot-supervised-expanded-v1-result/classifier.pt",
+  "next_step": "Audit source/feature transfer and validation-loss deterioration after the first update using training data; address missing validation classes and freeze a new hypothesis before another fitting experiment. Keep PAHO reserved."
+}

@@ -1,0 +1,31 @@
+{
+  "experiment": "pilot-supervised-expanded-v1",
+  "run": "run-001",
+  "status": "completed_verified",
+  "started_utc": "2026-10-13T16:04:35.689984+00:00",
+  "plan_sha256": "cb327bf1c851346deb412908b67de6d9f29e7cb8c5c746e39de497e96638ff4b",
+  "launch_manifest_sha256": "9a61e17d2681c0a012df70ba438ad154956057b3b09f3c7a8583bc23d1316faa",
+  "command": [
+    "/home/sandb/argus-qwen/.venv/bin/python",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-expanded-v1/launcher/pilot-supervised-expanded-v1-launch/train_pilot_expanded.py",
+    "--bundle",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-expanded-v1/base-inputs/pilot-text-clean-v1-trainval",
+    "--expansion",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-expanded-v1/expansion-inputs/pilot-expansion-v1-trainval",
+    "--repo",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-v1/source/vjepa2-204698b45b3712590f06245fbfba32d3be539812",
+    "--checkpoint",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-v1/vjepa2_1_vitb_dist_vitG_384.pt",
+    "--upstream",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-v1/upstream.json",
+    "--previous-head",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-v1/run-002/classifier.pt",
+    "--plan",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-expanded-v1/launcher/pilot-supervised-expanded-v1-launch/plan.json",
+    "--output",
+    "/home/sandb/argus-qwen/experiments/argus-supervised-expanded-v1/run-001"
+  ],
+  "reserved_test_accessed": false,
+  "hyperparameter_search": false,
+  "completed_utc": "2026-10-13T16:06:13.126336+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "files_sha256": {
+    "features.pt": "e1c3aa8b6d5b0fd853e90971ad6933bc411d8b2ae97d81ae7ce9f86d286a765e",
+    "classifier.pt": "e8c4f8aa323cc23af382a423bcb1be2ba9f7e9f676f273a0dfd00abaaca1043c",
+    "result.json": "073646a98b93f1fd6b8687a6a7119af079d218a851506c89037f67825a6644cf",
+    "history.json": "5db90128fea7db2e65264f3bc494f223306cfa32be2ddd921b17ac385823d435",
+    "frozen-experiment.json": "2fa1fcbd2a1285dab79fa6a543fe24529f36e079d44740b735d3fb4046fcc30b",
+    "sampling-audit.json": "ffcffafc90c5878da89a5ca512a24b61d6d23135f3f6720952e0309fbef56b44",
+    "predictions.json": "4c83a15146cfe48254a1179bc6803f4e9c81eb708613e9fdda92e9c294b6d3d3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "audit": "pilot-probe-audit-v1",
+  "plan_sha256": "c07e77955997caee4bcb146aa8fe5d4111b4b5e93bf8db3fd8ceef5f38cde68b",
+  "archive": "outputs/experiments/pilot-probe-audit-v1-launch.zip",
+  "archive_sha256": "253d2106fd230d5b1f01ac5a72430b8547906240c9bde2c8dbcbfe320eebdae0",
+  "files_sha256": {
+    "audit_probe_failure.py": "0c1877453dfb4fa07f8894978756fb7bc59fc715977b2452eeeb4231ba03328b",
+    "analyze_probe_arrays.py": "ebc152e9ca76e44b7915bd4c613640ad85df5747e8a0c32981cdc454154d92fb",
+    "audit-plan.json": "c07e77955997caee4bcb146aa8fe5d4111b4b5e93bf8db3fd8ceef5f38cde68b"
+  },
+  "reserved_test_accessed": false
+}

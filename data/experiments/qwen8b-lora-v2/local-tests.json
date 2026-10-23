@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "unit_tests_passed": 4,
+  "shell_syntax_passed": true,
+  "python_syntax_passed": true,
+  "code_sha256": {
+    "scripts/qwen8b_v2_common.py": "fac0add6fd6d441030534337695c0e6ec78fcc88fc8941482489bc3c75949078",
+    "scripts/run_qwen8b_v2.py": "e2b3858334a345540546aa9fdb192089f805814f826884d0657e5c3cf7df9408",
+    "scripts/score_qwen8b_v2.py": "ffc7593b4ef775f442f93cd3bc6005e7c3b59c1e42c2926f52262687b9e95e02",
+    "scripts/prepare_qwen8b_v2.py": "9def0168862566deca76f13caddec93d97c7b4e1b004bc84119575d78832d35c",
+    "scripts/test_qwen8b_v2.py": "78d9085ecc670e512a586d5e9ef128651d367e65dade5ae2b8a4e5bd98c3cb8e",
+    "scripts/hopper/setup_qwen8b_v2.sh": "4e9e28cb5d029ca737143d61059963c4089dbe1b642e42aabbf2549cdc4bb5eb",
+    "scripts/hopper/run_qwen8b_v2.sh": "88a22d080268389a4b1c7c2e569b4edf0dedd789fd3ec6a053590191cb464ede"
+  },
+  "gpu_smoke_run": false,
+  "training_started": false
+}

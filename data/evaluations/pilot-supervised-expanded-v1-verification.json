@@ -1,0 +1,62 @@
+{
+  "archive_sha256": "19c95c8a2190403e5b1bb3e064cc0a510ba0a8ce7468e34dc641f2209b3e545d",
+  "archive_bytes": 669465,
+  "safe_unique_members": true,
+  "zip_integrity": true,
+  "shipped_source_and_plan_match_local": true,
+  "local": {
+    "verified": true,
+    "replayed_selected_and_previous_heads": false,
+    "approved_targets_and_native_samples_checked": true,
+    "sampled_frames": 1296,
+    "epochs": 250,
+    "selected_epoch": 1,
+    "training_correct": 23,
+    "training_clips": 62,
+    "validation_correct": 0,
+    "validation_clips": 19,
+    "previous_head_validation_correct": 4,
+    "majority_validation_correct": 4,
+    "acceptance": {
+      "checks": {
+        "beats_previous_correct": false,
+        "beats_majority_correct": false,
+        "beats_previous_macro_f1": false,
+        "beats_majority_macro_f1": false,
+        "every_supported_class_has_a_correct_clip": false
+      },
+      "passed": false,
+      "scope": "Development signal only; no deployment or teacher adoption claim."
+    },
+    "reserved_test_accessed": false,
+    "result_manifest_sha256": "43002f5b9763ad33df919f846d64d628774a49d3500fb512b4a46ee9f345d6c9"
+  },
+  "hopper": {
+    "verified": true,
+    "replayed_selected_and_previous_heads": true,
+    "approved_targets_and_native_samples_checked": true,
+    "sampled_frames": 1296,
+    "epochs": 250,
+    "selected_epoch": 1,
+    "training_correct": 23,
+    "training_clips": 62,
+    "validation_correct": 0,
+    "validation_clips": 19,
+    "previous_head_validation_correct": 4,
+    "majority_validation_correct": 4,
+    "acceptance": {
+      "checks": {
+        "beats_previous_correct": false,
+        "beats_majority_correct": false,
+        "beats_previous_macro_f1": false,
+        "beats_majority_macro_f1": false,
+        "every_supported_class_has_a_correct_clip": false
+      },
+      "passed": false,
+      "scope": "Development signal only; no deployment or teacher adoption claim."
+    },
+    "reserved_test_accessed": false,
+    "result_manifest_sha256": "43002f5b9763ad33df919f846d64d628774a49d3500fb512b4a46ee9f345d6c9"
+  },
+  "original_30_sampling_and_normalized_inputs_match": true
+}

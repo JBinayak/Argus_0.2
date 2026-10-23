@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "experiment": "who_technique_excerpts_v1",
+  "status": "prepared_local_checks_passed_gpu_pending",
+  "created_utc": "2026-10-07T21:19:26.799081+00:00",
+  "training_approved": false,
+  "checks": {
+    "real_source_video_decoded_with_baseline_helper": true,
+    "native_frame_selection_matches_baseline_cadence": true,
+    "sampled_frames_inspected_by_assistant": 48,
+    "cpu_protocol_and_scoring_tests_passed": 8,
+    "shell_wrapper_syntax_checked": true,
+    "actual_processor_preflight": "pending_on_hopper",
+    "cuda_inference": "pending_on_hopper"
+  },
+  "input_sha256": {
+    "videos/trimmed/pilot/01_who_handwash.mp4": "30369859b3e149105ff5f70ce796892d7029d37e5d2d7d9fd360e4ecbd78230a",
+    "data/experiments/who-technique-excerpts-v1.json": "ee27eb86fad275ced2f95b7c01f9bbbfdb1082fd36535dcbb0726a568fe35f99",
+    "data/annotations/who-technique-excerpts-reference.json": "0bfd4bba3bca2ae027a86bcc34415ad766ccf4b463c14088dc5f2cb0b9a0d730",
+    "data/annotations/who-reviewer-return.json": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b",
+    "videos/review/who-technique-excerpts-v1.jpg": "c6c903cb43c26d05453fedf2fe4f41633228698cc550fae6d51e998052de2437"
+  },
+  "sampled_frame_plan": [
+    {
+      "id": "E01",
+      "start": 49,
+      "end": 52,
+      "indices": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "sampled_clip_seconds": [
+        49.0,
+        49.52,
+        50.0,
+        50.52,
+        51.0,
+        51.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38,
+          50,
+          63
+        ],
+        "total_num_frames": 75,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E02",
+      "start": 30,
+      "end": 32,
+      "indices": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "sampled_clip_seconds": [
+        30.0,
+        30.52,
+        31.0,
+        31.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38
+        ],
+        "total_num_frames": 50,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E03",
+      "start": 16,
+      "end": 19,
+      "indices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "sampled_clip_seconds": [
+        16.0,
+        16.52,
+        17.0,
+        17.52,
+        18.0,
+        18.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38,
+          50,
+          63
+        ],
+        "total_num_frames": 75,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E04",
+      "start": 6,
+      "end": 9,
+      "indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "sampled_clip_seconds": [
+        6.0,
+        6.52,
+        7.0,
+        7.52,
+        8.0,
+        8.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38,
+          50,
+          63
+        ],
+        "total_num_frames": 75,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E05",
+      "start": 42,
+      "end": 45,
+      "indices": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "sampled_clip_seconds": [
+        42.0,
+        42.52,
+        43.0,
+        43.52,
+        44.0,
+        44.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38,
+          50,
+          63
+        ],
+        "total_num_frames": 75,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E06",
+      "start": 0,
+      "end": 3,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sampled_clip_seconds": [
+        0.0,
+        0.52,
+        1.0,
+        1.52,
+        2.0,
+        2.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38,
+          50,
+          63
+        ],
+        "total_num_frames": 75,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E07",
+      "start": 35,
+      "end": 38,
+      "indices": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "sampled_clip_seconds": [
+        35.0,
+        35.52,
+        36.0,
+        36.52,
+        37.0,
+        37.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38,
+          50,
+          63
+        ],
+        "total_num_frames": 75,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E08",
+      "start": 14,
+      "end": 15,
+      "indices": [
+        28,
+        29
+      ],
+      "sampled_clip_seconds": [
+        14.0,
+        14.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13
+        ],
+        "total_num_frames": 25,
+        "video_backend": "pyav"
+      }
+    },
+    {
+      "id": "E09",
+      "start": 22,
+      "end": 25,
+      "indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "sampled_clip_seconds": [
+        22.0,
+        22.52,
+        23.0,
+        23.52,
+        24.0,
+        24.52
+      ],
+      "metadata": {
+        "fps": 25.0,
+        "frames_indices": [
+          0,
+          13,
+          25,
+          38,
+          50,
+          63
+        ],
+        "total_num_frames": 75,
+        "video_backend": "pyav"
+      }
+    }
+  ],
+  "visual_review": {
+    "scope": "All selected sampled frames at baseline dimensions; no new continuous playback or human adjudication.",
+    "observations": {
+      "E01": "Fingertips contact the opposite palm; contact arrangement changes as hands switch.",
+      "E02": "Face and shoulders visible, hands absent.",
+      "E03": "Opposing palms in contact, position changes across frames.",
+      "E04": "Hands positioned in visible running water stream.",
+      "E05": "Opposing hand wraps around thumb, changing grip/position.",
+      "E06": "Person approaches the sink and reaches forward.",
+      "E07": "Bent/interlocked fingers contact the opposite hand, with changing rubbing position.",
+      "E08": "Torso and sink visible, hands absent.",
+      "E09": "Opposing palm contacts the back of a hand with interlaced fingers."
+    }
+  },
+  "limitations": [
+    "This is a selected development diagnostic with approximate reference boundaries.",
+    "CPU test predictions are synthetic and are not inference results.",
+    "Model and package checks will be enforced on Hopper."
+  ]
+}

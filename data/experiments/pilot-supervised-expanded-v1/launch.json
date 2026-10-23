@@ -1,0 +1,19 @@
+{
+  "experiment": "pilot-supervised-expanded-v1",
+  "plan_sha256": "cb327bf1c851346deb412908b67de6d9f29e7cb8c5c746e39de497e96638ff4b",
+  "launch_archive": "outputs/experiments/pilot-supervised-expanded-v1-launch.zip",
+  "launch_archive_sha256": "cedbb97c077b2b21251a7db46c274902d1ec078c0c0086aac76fd054357393b2",
+  "launch_archive_bytes": 24571,
+  "files_sha256": {
+    "train_pilot_expanded.py": "cd51e749e01c25bdf51d6e80b0fe1d560ccb4e1866f52ac607eaea9f894dbc6f",
+    "train_pilot_supervised.py": "ce2061707630fbc14c0646ff358de155e4c348fb1c17412d8b3b1a4d5d1ac120",
+    "verify_text_clean_bundle.py": "4843f932205deb4cb949398ad4015340183a0008c8cd6534ab152ae7630d0d5b",
+    "verify_expansion_bundle.py": "8d7aac9e1c8be8dde62099a93fbe16f6901a119bec467cc4b73e95195a29ac60",
+    "verify_pilot_expanded_result.py": "b796a68e17dddbef6c02ea39f87e2bc63ac87f4f22c1dde19a671e4d380f30e7",
+    "launch_expanded_probe.py": "4f0501aad2d9e4b254ed232c15457035e567d2ff1d5486d61fec315bf19ceb72",
+    "plan.json": "cb327bf1c851346deb412908b67de6d9f29e7cb8c5c746e39de497e96638ff4b"
+  },
+  "status": "prepared_for_hopper",
+  "reserved_test_accessed": false,
+  "hyperparameter_search": false
+}

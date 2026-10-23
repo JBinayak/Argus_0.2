@@ -1,0 +1,96 @@
+{
+  "train_development": {
+    "dry_hands": {
+      "previous": 1,
+      "added": 0,
+      "total": 1
+    },
+    "insufficient_visibility": {
+      "previous": 4,
+      "added": 0,
+      "total": 4
+    },
+    "rub_dorsum": {
+      "previous": 13,
+      "added": 15,
+      "total": 28
+    },
+    "rub_finger_backs": {
+      "previous": 9,
+      "added": 13,
+      "total": 22
+    },
+    "rub_fingertips": {
+      "previous": 9,
+      "added": 13,
+      "total": 22
+    },
+    "rub_interlaced_palms": {
+      "previous": 2,
+      "added": 8,
+      "total": 10
+    },
+    "rub_palms": {
+      "previous": 9,
+      "added": 13,
+      "total": 22
+    },
+    "rub_thumb": {
+      "previous": 12,
+      "added": 13,
+      "total": 25
+    },
+    "water_contact": {
+      "previous": 3,
+      "added": 0,
+      "total": 3
+    }
+  },
+  "validation_development": {
+    "dry_hands": {
+      "previous": 0,
+      "added": 1,
+      "total": 1
+    },
+    "insufficient_visibility": {
+      "previous": 0,
+      "added": 3,
+      "total": 3
+    },
+    "rub_dorsum": {
+      "previous": 4,
+      "added": 7,
+      "total": 11
+    },
+    "rub_finger_backs": {
+      "previous": 4,
+      "added": 4,
+      "total": 8
+    },
+    "rub_fingertips": {
+      "previous": 0,
+      "added": 6,
+      "total": 6
+    },
+    "rub_interlaced_palms": {
+      "previous": 1,
+      "added": 5,
+      "total": 6
+    },
+    "rub_palms": {
+      "previous": 5,
+      "added": 5,
+      "total": 10
+    },
+    "rub_thumb": {
+      "previous": 5,
+      "added": 6,
+      "total": 11
+    },
+    "water_contact": {
+      "previous": 0,
+      "added": 1,
+      "total": 1
+    }
+  }
+}

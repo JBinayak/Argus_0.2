@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "run_id": "who_technique_excerpts_rci526ug",
+  "experiment": "who_technique_excerpts_v1",
+  "reviewed_client_date": "2026-10-08",
+  "status": "terminal_result_reviewed_full_artifact_validation_pending",
+  "training_approved": false,
+  "remote_run_path": "/home/sandb/argus-qwen/outputs/who_technique_excerpts_rci526ug",
+  "source": {
+    "attachment_path": "/Users/binayakgurubacharya/.codex/attachments/61a11b06-657a-4287-98db-17e3db18780f/Pasted text.txt",
+    "sha256": "6853642093b7e1668a795d478a241147f95f6e7a5d63ecc5c06f810f39ec162f",
+    "archived_log": "outputs/hopper/who_technique_excerpts_rci526ug-terminal.txt"
+  },
+  "local_input_sha256": {
+    "plan": "ee27eb86fad275ced2f95b7c01f9bbbfdb1082fd36535dcbb0726a568fe35f99",
+    "reference": "0bfd4bba3bca2ae027a86bcc34415ad766ccf4b463c14088dc5f2cb0b9a0d730"
+  },
+  "preprocessing_as_printed": [
+    {
+      "id": "E01",
+      "processed_video_shape": [
+        6,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          3,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 1113,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E02",
+      "processed_video_shape": [
+        4,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          2,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 925,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E03",
+      "processed_video_shape": [
+        6,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          3,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 1113,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E04",
+      "processed_video_shape": [
+        6,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          3,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 1113,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E05",
+      "processed_video_shape": [
+        6,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          3,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 1113,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E06",
+      "processed_video_shape": [
+        6,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          3,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 1113,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E07",
+      "processed_video_shape": [
+        6,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          3,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 1113,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E08",
+      "processed_video_shape": [
+        2,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          1,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 737,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    },
+    {
+      "id": "E09",
+      "processed_video_shape": [
+        6,
+        3,
+        320,
+        576
+      ],
+      "video_grid_thw": [
+        [
+          3,
+          20,
+          36
+        ]
+      ],
+      "input_tokens": 1113,
+      "prompt_sha256": "7533f56e84b9984f72a5568bd96920b52d4a29aa8d52fb7b534d5539a9ea6a1c"
+    }
+  ],
+  "predictions_as_printed_with_local_comparison": [
+    {
+      "id": "E01",
+      "start": 49,
+      "end": 52,
+      "expected_action": "rub_fingertips",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "one hand rubbing the back of the other hand with interlaced fingers and visible motion",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E02",
+      "start": 30,
+      "end": 32,
+      "expected_action": "insufficient_visibility",
+      "group": "hidden",
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "hands are not visible in the frame",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E03",
+      "start": 16,
+      "end": 19,
+      "expected_action": "rub_palms",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "palms are in contact and rubbing each other with visible motion",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E04",
+      "start": 6,
+      "end": 9,
+      "expected_action": "water_contact",
+      "group": "other",
+      "prediction": {
+        "action": "water_contact",
+        "visibility": "clear",
+        "evidence": "hands are visibly touching the running water stream from the faucet",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E05",
+      "start": 42,
+      "end": 45,
+      "expected_action": "rub_thumb",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "both hands are visibly rubbing palms together with soap foam present",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E06",
+      "start": 0,
+      "end": 3,
+      "expected_action": "other_action",
+      "group": "other",
+      "prediction": {
+        "action": "other_action",
+        "visibility": "clear",
+        "evidence": "woman walks toward sinks and reaches toward faucet, indicating tap operation",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E07",
+      "start": 35,
+      "end": 38,
+      "expected_action": "rub_finger_backs",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_palms",
+        "visibility": "clear",
+        "evidence": "hands are actively rubbing together with visible foam, palms facing each other",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": false,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E08",
+      "start": 14,
+      "end": 15,
+      "expected_action": "insufficient_visibility",
+      "group": "hidden",
+      "prediction": {
+        "action": "insufficient_visibility",
+        "visibility": "insufficient",
+        "evidence": "only a portion of a person's torso and a sink are visible; hands are not in view",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": true,
+      "hidden_action_credit": false
+    },
+    {
+      "id": "E09",
+      "start": 22,
+      "end": 25,
+      "expected_action": "rub_dorsum",
+      "group": "rubbing",
+      "prediction": {
+        "action": "rub_dorsum",
+        "visibility": "clear",
+        "evidence": "one hand rubbing the back of the other hand with fingers interlaced",
+        "uncertainty": ""
+      },
+      "reported_error": null,
+      "printed_schema_valid": true,
+      "correct": true,
+      "hidden_action_credit": false
+    }
+  ],
+  "summary_as_printed": {
+    "valid_responses": 9,
+    "total_excerpts": 9,
+    "rubbing_correct": 2,
+    "rubbing_excerpts": 5,
+    "previously_missed_techniques_correct": 1,
+    "previously_missed_technique_excerpts": 4,
+    "hidden_correct_abstentions": 2,
+    "hidden_excerpts": 2,
+    "hidden_action_credit_excerpts": 0,
+    "other_controls_correct": 2,
+    "other_control_excerpts": 2
+  },
+  "summary_recomputed_from_printed_predictions": {
+    "valid_responses": 9,
+    "total_excerpts": 9,
+    "rubbing_correct": 2,
+    "rubbing_excerpts": 5,
+    "previously_missed_techniques_correct": 1,
+    "previously_missed_technique_excerpts": 4,
+    "hidden_correct_abstentions": 2,
+    "hidden_excerpts": 2,
+    "hidden_action_credit_excerpts": 0,
+    "other_controls_correct": 2,
+    "other_control_excerpts": 2
+  },
+  "checks": {
+    "nine_preflight_shapes_and_patch_grids_match_plan": true,
+    "printed_prompt_hashes_match_local_classification_prompt": true,
+    "nine_printed_predictions_pass_classification_schema": true,
+    "recomputed_summary_matches_printed_evaluator_summary": true,
+    "original_run_json_retrieved": false,
+    "original_raw_response_files_retrieved": false,
+    "full_recorded_controls_validated_locally": false
+  },
+  "observations": {
+    "empty_uncertainty_fields": 9,
+    "reported_runtime_seconds": null,
+    "reported_gpu_memory_gib": null,
+    "warnings": [
+      "Ignored sampling options during greedy generation did not stop this run.",
+      "bitsandbytes reported a slower-kernel fallback for inner dimension 4304; no timing comparison is available."
+    ]
+  },
+  "interpretation": "Palm and dorsum examples match; thumb and finger-back examples are labeled palms, fingertip example is labeled dorsum. Both hidden controls abstain. Fine-grained recognition remains unresolved on these selected excerpts.",
+  "limitations": [
+    "Terminal predictions are not the original raw response text or complete run metadata.",
+    "One previously inspected excerpt per supported rubbing class; this is not held-out accuracy.",
+    "Prompt and temporal context changed together, so the cause of any improvement is not isolated."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "approved_utc": "2026-10-09T19:53:21.324081+00:00",
+  "approver": "Codex under explicit user authorization",
+  "user_authorization": "can you approve the training labels?\n\ncontinue with the next step too",
+  "training_approved": true,
+  "scope": [
+    "single_action",
+    "visibility"
+  ],
+  "label_file_sha256": "d01a57f901a9d5317babf6216a8eeca4fcc2a9437184b1a27127ae0c2a330e02",
+  "reference_manifest_sha256": "704ff7a85dd8203b26c9f62d59effa9c8659a2b4e134f84a7581595e8096a3d8",
+  "reference_files_sha256": {
+    "review-return.json": "1b24d9b667b3c01d972bd5fc678d999f7e122303ecdd055f9aa559cd427ba81d",
+    "who-reference.json": "03d90a8fac91de11134fec653a8377e72c8a6c04b9d849a4be5d7ecf64ef8f3d",
+    "jhu-reference.json": "79c7966ad9ad8b711a13589c1143d3aad8e7094f6b3ab6667a581afe588e52c3"
+  },
+  "excluded_targets": [
+    "automatic predictions",
+    "partial/overlapping action labels",
+    "anatomical side",
+    "bilateral completion",
+    "precise boundaries",
+    "procedure compliance"
+  ]
+}

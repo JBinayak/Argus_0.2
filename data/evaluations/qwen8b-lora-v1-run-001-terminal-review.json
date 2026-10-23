@@ -1,0 +1,6384 @@
+{
+  "experiment": "qwen8b-lora-v1",
+  "run": "run-001",
+  "reviewed_date_local": "2026-10-20",
+  "status": "terminal_review_only",
+  "provenance": {
+    "transcript_path": "outputs/experiments/qwen8b-lora-v1-run-001-terminal.txt",
+    "transcript_sha256": "e7c314bf7dea88fa8df56decd5a749014d2ace458a497535b84d158c93d55a7d",
+    "prepared_dataset_manifest_sha256": "d3226a8324bc20adbd910c5169c8ce37ea1e707b6f1ef2727d60dfabbd98440c",
+    "scope": "Exact printed predictions aligned with the local verified development references. Remote run files, adapter hashes, runtime/memory records and initial validation loss have not been retrieved or verified."
+  },
+  "reported_gpu": "NVIDIA GeForce RTX 5090",
+  "reported_trainable_parameters": 21823488,
+  "reported_optimizer_updates": 24,
+  "gpu_smoke_reported_complete": true,
+  "training_reported_complete": true,
+  "reported_selected_epoch": 3,
+  "reported_epoch_summaries": [
+    {
+      "epoch": 1,
+      "validation_loss": 0.7844373854367357,
+      "reported_selected_epoch": 1
+    },
+    {
+      "epoch": 2,
+      "validation_loss": 0.3923220987382688,
+      "reported_selected_epoch": 2
+    },
+    {
+      "epoch": 3,
+      "validation_loss": 0.34053016728476476,
+      "reported_selected_epoch": 3
+    }
+  ],
+  "base": {
+    "correct": 3,
+    "total": 19,
+    "accuracy": 0.15789473684210525,
+    "macro_f1": 0.06666666666666667,
+    "invalid_outputs": 0,
+    "per_class": {
+      "dry_hands": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "insufficient_visibility": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "rub_dorsum": {
+        "support": 4,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_finger_backs": {
+        "support": 4,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_fingertips": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "rub_interlaced_palms": {
+        "support": 1,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_palms": {
+        "support": 5,
+        "correct": 3,
+        "f1": 0.3333333333333333
+      },
+      "rub_thumb": {
+        "support": 5,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "water_contact": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      }
+    },
+    "confusion_labels": [
+      "dry_hands",
+      "insufficient_visibility",
+      "rub_dorsum",
+      "rub_finger_backs",
+      "rub_fingertips",
+      "rub_interlaced_palms",
+      "rub_palms",
+      "rub_thumb",
+      "water_contact",
+      "invalid"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "selected": {
+    "correct": 8,
+    "total": 19,
+    "accuracy": 0.42105263157894735,
+    "macro_f1": 0.32625152625152626,
+    "invalid_outputs": 0,
+    "per_class": {
+      "dry_hands": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "insufficient_visibility": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "rub_dorsum": {
+        "support": 4,
+        "correct": 4,
+        "f1": 0.6153846153846154
+      },
+      "rub_finger_backs": {
+        "support": 4,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_fingertips": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "rub_interlaced_palms": {
+        "support": 1,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_palms": {
+        "support": 5,
+        "correct": 2,
+        "f1": 0.5714285714285714
+      },
+      "rub_thumb": {
+        "support": 5,
+        "correct": 2,
+        "f1": 0.4444444444444444
+      },
+      "water_contact": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      }
+    },
+    "confusion_labels": [
+      "dry_hands",
+      "insufficient_visibility",
+      "rub_dorsum",
+      "rub_finger_backs",
+      "rub_fingertips",
+      "rub_interlaced_palms",
+      "rub_palms",
+      "rub_thumb",
+      "water_contact",
+      "invalid"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "majority_label": "rub_dorsum",
+  "majority": {
+    "correct": 4,
+    "total": 19,
+    "accuracy": 0.21052631578947367,
+    "macro_f1": 0.06956521739130435,
+    "invalid_outputs": 0,
+    "per_class": {
+      "dry_hands": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "insufficient_visibility": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "rub_dorsum": {
+        "support": 4,
+        "correct": 4,
+        "f1": 0.34782608695652173
+      },
+      "rub_finger_backs": {
+        "support": 4,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_fingertips": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      },
+      "rub_interlaced_palms": {
+        "support": 1,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_palms": {
+        "support": 5,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_thumb": {
+        "support": 5,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "water_contact": {
+        "support": 0,
+        "correct": 0,
+        "f1": null
+      }
+    },
+    "confusion_labels": [
+      "dry_hands",
+      "insufficient_visibility",
+      "rub_dorsum",
+      "rub_finger_backs",
+      "rub_fingertips",
+      "rub_interlaced_palms",
+      "rub_palms",
+      "rub_thumb",
+      "water_contact",
+      "invalid"
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "acceptance": {
+    "passed": false,
+    "checks": {
+      "adapter_selected": true,
+      "beats_base_correct": true,
+      "beats_majority_correct": true,
+      "beats_base_macro_f1": true,
+      "beats_majority_macro_f1": true,
+      "every_supported_class_correct": false
+    },
+    "scope": "Development signal only; missing validation classes are untested."
+  },
+  "base_by_source_episode": {
+    "source_collection": {
+      "pskus": {
+        "correct": 2,
+        "total": 16,
+        "accuracy": 0.125,
+        "macro_f1": 0.07142857142857142,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 4,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_finger_backs": {
+            "support": 4,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 4,
+            "correct": 2,
+            "f1": 0.2857142857142857
+          },
+          "rub_thumb": {
+            "support": 4,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "safe_hands": {
+        "correct": 1,
+        "total": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 1,
+            "f1": 0.5
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "performance_group": {
+      "pskus-2020-06-26_21-26-56": {
+        "correct": 1,
+        "total": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.2222222222222222,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 1,
+            "f1": 0.6666666666666666
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-26_22-24-01": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_08-56-39": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_09-11-56": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_10-46-03": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_12-20-16": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_15-14-23": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_15-59-17": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_08-30-42": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_11-05-06": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_11-15-03": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_12-16-28": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "safe_hands": {
+        "correct": 1,
+        "total": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 1,
+            "f1": 0.5
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "episode_macro_accuracy": 0.1282051282051282
+  },
+  "selected_by_source_episode": {
+    "source_collection": {
+      "pskus": {
+        "correct": 6,
+        "total": 16,
+        "accuracy": 0.375,
+        "macro_f1": 0.3380952380952381,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 4,
+            "correct": 4,
+            "f1": 0.6666666666666666
+          },
+          "rub_finger_backs": {
+            "support": 4,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 4,
+            "correct": 1,
+            "f1": 0.4
+          },
+          "rub_thumb": {
+            "support": 4,
+            "correct": 1,
+            "f1": 0.2857142857142857
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "safe_hands": {
+        "correct": 2,
+        "total": 3,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "performance_group": {
+      "pskus-2020-06-26_21-26-56": {
+        "correct": 2,
+        "total": 3,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.5555555555555555,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 1,
+            "f1": 0.6666666666666666
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-26_22-24-01": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_08-56-39": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_09-11-56": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_10-46-03": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_12-20-16": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_15-14-23": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-27_15-59-17": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_08-30-42": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_11-05-06": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_11-15-03": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "pskus-2020-06-28_12-16-28": {
+        "correct": 0,
+        "total": 1,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_palms": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_thumb": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "safe_hands": {
+        "correct": 2,
+        "total": 3,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "invalid_outputs": 0,
+        "per_class": {
+          "dry_hands": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "insufficient_visibility": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_dorsum": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_finger_backs": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_fingertips": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          },
+          "rub_interlaced_palms": {
+            "support": 1,
+            "correct": 0,
+            "f1": 0.0
+          },
+          "rub_palms": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "rub_thumb": {
+            "support": 1,
+            "correct": 1,
+            "f1": 1.0
+          },
+          "water_contact": {
+            "support": 0,
+            "correct": 0,
+            "f1": null
+          }
+        },
+        "confusion_labels": [
+          "dry_hands",
+          "insufficient_visibility",
+          "rub_dorsum",
+          "rub_finger_backs",
+          "rub_fingertips",
+          "rub_interlaced_palms",
+          "rub_palms",
+          "rub_thumb",
+          "water_contact",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "episode_macro_accuracy": 0.41025641025641024
+  },
+  "predictions": [
+    {
+      "id": "safe_hands-eval-001",
+      "target": "rub_palms",
+      "base": "rub_palms",
+      "selected": "rub_palms"
+    },
+    {
+      "id": "safe_hands-eval-002",
+      "target": "rub_interlaced_palms",
+      "base": "rub_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "safe_hands-eval-003",
+      "target": "rub_thumb",
+      "base": "rub_palms",
+      "selected": "rub_thumb"
+    },
+    {
+      "id": "edi-076",
+      "target": "rub_palms",
+      "base": "rub_palms",
+      "selected": "rub_palms"
+    },
+    {
+      "id": "edi-078",
+      "target": "rub_dorsum",
+      "base": "rub_interlaced_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-084",
+      "target": "rub_finger_backs",
+      "base": "rub_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-080",
+      "target": "rub_dorsum",
+      "base": "rub_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-077",
+      "target": "rub_dorsum",
+      "base": "water_contact",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-088",
+      "target": "rub_thumb",
+      "base": "rub_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-079",
+      "target": "rub_dorsum",
+      "base": "rub_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-087",
+      "target": "rub_thumb",
+      "base": "rub_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-074",
+      "target": "rub_palms",
+      "base": "rub_interlaced_palms",
+      "selected": "rub_fingertips"
+    },
+    {
+      "id": "edi-083",
+      "target": "rub_finger_backs",
+      "base": "water_contact",
+      "selected": "rub_thumb"
+    },
+    {
+      "id": "edi-086",
+      "target": "rub_thumb",
+      "base": "rub_palms",
+      "selected": "rub_fingertips"
+    },
+    {
+      "id": "edi-082",
+      "target": "rub_finger_backs",
+      "base": "rub_palms",
+      "selected": "rub_dorsum"
+    },
+    {
+      "id": "edi-085",
+      "target": "rub_thumb",
+      "base": "water_contact",
+      "selected": "rub_thumb"
+    },
+    {
+      "id": "edi-075",
+      "target": "rub_palms",
+      "base": "water_contact",
+      "selected": "rub_fingertips"
+    },
+    {
+      "id": "edi-073",
+      "target": "rub_palms",
+      "base": "rub_palms",
+      "selected": "rub_fingertips"
+    },
+    {
+      "id": "edi-081",
+      "target": "rub_finger_backs",
+      "base": "rub_palms",
+      "selected": "rub_thumb"
+    }
+  ],
+  "reserved_test_access_during_review": false,
+  "new_training_started_during_review": false
+}

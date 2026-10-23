@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "local_artifact_integrity_and_comparison_verified",
+  "verified_utc": "2026-10-07T20:04:52.575779+00:00",
+  "training_approved": false,
+  "reference_adjudication": "pending",
+  "run_id": "who_resolution_0q6ydghn",
+  "local_run_path": "/Users/binayakgurubacharya/git/Argus_0.2/outputs/hopper/who_resolution_0q6ydghn/run.json",
+  "input_sha256": {
+    "run": "0166ae133acdf83b5b03920cf2f9efea5eebc81fc185ba7bc803f35b72c747e0",
+    "reference": "8d0697705a173f8529ab6efe0849554088c8603c23fe50829b7a0f5d1378437b",
+    "historical": "0649ab01beb4ed5227358ff2acb78291a842d9e2a0f20703dd43d2aec10ed08b"
+  },
+  "recorded_inference_sources_match_local_sha256": {
+    "qwen_who_resolution_experiment.py": "1bf363b92e63a2fff8104b5860c5e5d3da5b2909dd45214a0a3b2f2a58983759",
+    "qwen_label_who_pilot.py": "4c4bc437beeda07dcc13079b2406a4666c032093540d451acb0524ea84937d08",
+    "qwen_video_smoke_test.py": "45f24cb2c53ca5008b1ed16da41f6d49546797718e67d82af475046d9ffc62f8"
+  },
+  "raw_response_files_verified": 18,
+  "raw_response_sha256": {
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_01_response.txt": "50cef1e45f5430e6162a206317960da93478b591915a30d7697dfd3a4c09ecc7",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_02_response.txt": "8619c2e8edd102f8bc6d0a23c6ff8a0279a297ef90c183780a48a99d177190fd",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_03_response.txt": "13188d425668e5e16e3af420bbf0c4bfb6635777e5b569eaad4f414ec51adeaa",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_04_response.txt": "c1277eee9eaf046bda3ac7e225e350b317c7849663a3bafe747c93c945646edf",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_05_response.txt": "230ad5b501b27d070b25019016243002aecc148047f5b9da5cbc5a064d509b8c",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_06_response.txt": "6b0ba0a62415c7692b58e9178d016eb706ef9cab933600507a1ff9b2c7d13055",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_07_response.txt": "ad102151c081c8c8d9f894ca198e037727e0534446201dec74f61deb6f093428",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_08_response.txt": "e3ebe6be7707d32d3572b997f2d8aa7f92585e323f8e2a12628b566e8068d7a4",
+    "outputs/hopper/who_resolution_0q6ydghn/baseline/window_09_response.txt": "7d5f314644e2177703cf2fbccaf911aa177ab4ef4ae50d26b8b36b65e3082585",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_01_response.txt": "4fd6f139f6a18291debf911313eef9e59fd7d413065a82cd1086bd6619170720",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_02_response.txt": "650234661da771184d1e97c4ed0db07791e3386567bcf3e2b6ea418d5d555195",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_03_response.txt": "98653019231c03f0424464e3fb0c1b68a47bb9430ec7eca846e1deb90e5fb5e5",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_04_response.txt": "d0b426efa11a94ff090977b802a78fe6da582240052840fd6fb2bc399171aa16",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_05_response.txt": "db130746a2b762e50969e8a40fd6a69f9749bfad684e3c44581743d6ece455ac",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_06_response.txt": "83f28f48182a16fc8437b4a06faf748d2ad911b1f086a8d61fc746f6645a8c1f",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_07_response.txt": "9b42f958dac088c838dd9762a041105d61a82ec120ed3823d2c9a0abe57a4028",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_08_response.txt": "8946addeca9d47289bc2ae3981e37ca4910499c6fbde43fe6b6d28501fc4f8cc",
+    "outputs/hopper/who_resolution_0q6ydghn/higher_resolution/window_09_response.txt": "e05ff107e940ec412c482f6ed203f824a2089e1d03729c98ba5bad2fa834615b"
+  },
+  "checks": {
+    "local_clip_hash_matches_recorded_video": true,
+    "both_conditions_pass_full_protocol_validation": true,
+    "exported_proposals_match_run_segments": true,
+    "raw_files_match_recorded_responses": true,
+    "reparsed_raw_responses_match_all_recorded_segments": true,
+    "condition_generation_totals_match_window_sums": true,
+    "all_comparison_fields_except_generation_timestamp_reproduce_locally": true,
+    "received_markdown_matches_comparison_json": true
+  },
+  "comparison_archive": "data/evaluations/who-resolution-0q6ydghn-comparison.json",
+  "comparison_sha256": "6b42092aeb4f890e52006ebb6ac4c846d5ca07ce271c5a17091bdc370aeb5efb",
+  "summary": {
+    "baseline": {
+      "unanimous_label_match_seconds": 27.4,
+      "conflict_seconds": 2.0,
+      "uncovered_clip_seconds": 0.0,
+      "window_gap_seconds": 0.0,
+      "four_technique_unanimous_match_seconds": 0.0,
+      "four_technique_any_match_seconds": 0.0,
+      "four_technique_core_any_match_seconds": 0.0,
+      "hidden_any_action_credit_seconds": 4.8,
+      "hidden_any_abstention_seconds": 0.0
+    },
+    "higher_resolution": {
+      "unanimous_label_match_seconds": 27.9,
+      "conflict_seconds": 4.0,
+      "uncovered_clip_seconds": 0.6,
+      "window_gap_seconds": 0.8,
+      "four_technique_unanimous_match_seconds": 0.0,
+      "four_technique_any_match_seconds": 0.0,
+      "four_technique_core_any_match_seconds": 0.0,
+      "hidden_any_action_credit_seconds": 4.0,
+      "hidden_any_abstention_seconds": 0.0
+    }
+  },
+  "resources": {
+    "baseline": {
+      "generation_seconds_total": 56.70809284693678,
+      "condition_wall_seconds": 57.36115619499469,
+      "peak_allocated_gib": 19.517821788787842,
+      "peak_reserved_gib": 19.759765625,
+      "input_tokens_per_window": [
+        2427,
+        2427,
+        2427,
+        2427,
+        2427,
+        2427,
+        2427,
+        2427,
+        1861
+      ]
+    },
+    "higher_resolution": {
+      "generation_seconds_total": 72.95375014402089,
+      "condition_wall_seconds": 74.54129086001194,
+      "peak_allocated_gib": 22.003646850585938,
+      "peak_reserved_gib": 23.091796875,
+      "input_tokens_per_window": [
+        7827,
+        7827,
+        7827,
+        7827,
+        7827,
+        7827,
+        7827,
+        7827,
+        5641
+      ]
+    }
+  },
+  "candidate_improvement_under_declared_rule": false,
+  "limitations": [
+    "Run metadata describes remote execution; local review does not rerun CUDA inference or independently hash remote model weights.",
+    "Reference timestamps are approximate and exposed during development; this is not held-out evaluation."
+  ]
+}

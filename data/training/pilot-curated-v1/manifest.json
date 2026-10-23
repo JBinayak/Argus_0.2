@@ -1,0 +1,7 @@
+{
+  "training_approved": true,
+  "files_sha256": {
+    "labels.json": "d01a57f901a9d5317babf6216a8eeca4fcc2a9437184b1a27127ae0c2a330e02",
+    "approval.json": "2adb66338d0f0cbdd427792d61619ee30a0b90c0a796380ace1f2beeaac2555b"
+  }
+}

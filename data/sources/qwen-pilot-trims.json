@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "created": "2026-09-29",
+  "source_inventory": "data/sources/qwen-pilot-videos.json",
+  "review_method": "Timestamped contact sheets: videos 1-4 every 5 seconds plus boundary frames at 0.25-1 second intervals; video 5 first 130 seconds every 5 seconds; video 6 every 15 seconds; videos 7-8 every 20 seconds. This is scope/boundary screening, not exhaustive action annotation.",
+  "processing": {
+    "spatial_crop": false,
+    "resize": false,
+    "playback_speed_change": false,
+    "video_codec": "libx264",
+    "crf": 18,
+    "preset": "veryfast",
+    "audio_codec": "aac",
+    "audio_bitrate": "128k",
+    "timestamp_mapping": "original_seconds = clip_seconds + source_start_seconds; boundaries quantized to native video frames",
+    "notes": "Contiguous time trims only, preserving scene context, original frame rate, and internal edits. Source timing may already be edited; trimmed duration is not proof of real procedure duration. Embedded captions remain and must not be treated as visual action evidence."
+  },
+  "clips": [
+    {
+      "number": 1,
+      "source_start_seconds": 10,
+      "source_end_seconds": 81,
+      "output_path": "videos/trimmed/pilot/01_who_handwash.mp4",
+      "purpose": "routine_handwashing_labeling_candidate",
+      "reason": "Retain approach to sink through drying, towel-mediated tap interaction and departure; remove opening title and closing logo.",
+      "training_approved": false
+    },
+    {
+      "number": 2,
+      "source_start_seconds": 9.6,
+      "source_end_seconds": 69.8,
+      "output_path": "videos/trimmed/pilot/02_johns_hopkins.mp4",
+      "purpose": "routine_handwashing_labeling_candidate",
+      "reason": "Retain transition into initial tap/wetting action through towel-mediated tap closure and final sink state; omit summary and closing slides.",
+      "training_approved": false
+    },
+    {
+      "number": 3,
+      "source_start_seconds": 23.5,
+      "source_end_seconds": 64,
+      "output_path": "videos/trimmed/pilot/03_safe_hands_challenge.mp4",
+      "purpose": "routine_handwashing_labeling_candidate",
+      "reason": "Remove spoken introduction and closing campaign slate; retain a short lead-in before wetting and the demonstration through drying.",
+      "training_approved": false
+    },
+    {
+      "number": 4,
+      "source_start_seconds": 8.1,
+      "source_end_seconds": 58.5,
+      "output_path": "videos/trimmed/pilot/04_paho_water_conservation.mp4",
+      "purpose": "routine_handwashing_labeling_candidate",
+      "reason": "Retain initial sink action through drying and towel disposal, with a short transition margin; omit opening card and closing information/credits.",
+      "training_approved": false
+    },
+    {
+      "number": 5,
+      "source_start_seconds": 0,
+      "source_end_seconds": 120,
+      "output_path": "videos/trimmed/reference/05_aseptic_practices_first_2_minutes.mp4",
+      "purpose": "user_requested_reference_only",
+      "reason": "Honor requested first two minutes exactly. Sampled footage includes PPE preparation and surgical hand/forearm washing; excluded from routine handwashing pilot.",
+      "training_approved": false
+    }
+  ],
+  "held_sources": [
+    {"number": 6, "reason": "Sampled footage shows surgical hand and forearm scrubbing, rinsing and drying. No standalone routine handwashing sequence identified; original retained, no pilot trim."},
+    {"number": 7, "reason": "Sampled footage shows surgical preparation and brush/forearm scrubbing. No standalone routine handwashing sequence identified; original retained, no pilot trim."},
+    {"number": 8, "reason": "Sampled footage shows surgical alcohol handrub followed by surgical hand/forearm scrubbing. No standalone routine handwashing sequence identified; original retained, no pilot trim."}
+  ]
+}

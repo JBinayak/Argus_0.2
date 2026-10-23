@@ -1,0 +1,6 @@
+transformers==5.19.0
+bitsandbytes==0.50.2
+qwen-vl-utils==0.0.14
+av==18.1.0
+accelerate>=1.2,<2
+Pillow>=10

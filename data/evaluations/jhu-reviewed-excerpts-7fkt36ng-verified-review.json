@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "status": "verified_archive_and_scoring_reproduced",
+  "training_approved": false,
+  "verified_utc": "2026-10-09T19:49:59.828007+00:00",
+  "archive": {
+    "path": "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng.tar.gz",
+    "sha256": "5fca1c4d95a819532a3294c663fd98d53800ae80c7e26ee488c9f88424521c92",
+    "bytes": 6700153,
+    "files_preserved": 60
+  },
+  "packet_manifest_sha256": "b26afbc25a9fb23096467b582d562d4ce321a79fcb4b0a198b306bcb84c185a0",
+  "checks": {
+    "archive_matches_hopper_checksum": true,
+    "reference_rebuilt_and_hashes_verified": true,
+    "preprocess_checks_passed": 13,
+    "all_raw_responses_reparsed": 13,
+    "captured_png_files_verified": 44,
+    "captured_rgb_hashes_verified": 44,
+    "local_score_reproduces_hopper_exactly_except_generation_timestamp": true,
+    "local_report_matches_hopper_exactly": true,
+    "all_captured_input_frames_visually_inspected": 44,
+    "source_video_and_adjudication_evidence_hashes_verified": true
+  },
+  "local_vs_hopper_rgb": {
+    "native_equal": 0,
+    "resized_equal": 0,
+    "samples": 44,
+    "note": "Source bytes and native indices match. Cross-machine decoded RGB differs; within-run captured PNG pixels match recorded Hopper inference frames. No pixel-level cross-machine equivalence is claimed."
+  },
+  "summary": {
+    "valid_responses": 13,
+    "total_excerpts": 13,
+    "correct": 10,
+    "rubbing_correct": 7,
+    "rubbing_excerpts": 9,
+    "hidden_correct_abstentions": 0,
+    "hidden_excerpts": 1,
+    "hidden_action_credit_excerpts": 0,
+    "other_correct": 3,
+    "other_excerpts": 3
+  },
+  "per_class": {
+    "dry_hands": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "insufficient_visibility": {
+      "correct": 0,
+      "excerpts": 1
+    },
+    "rub_dorsum": {
+      "correct": 2,
+      "excerpts": 2
+    },
+    "rub_finger_backs": {
+      "correct": 2,
+      "excerpts": 2
+    },
+    "rub_fingertips": {
+      "correct": 0,
+      "excerpts": 2
+    },
+    "rub_interlaced_palms": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "rub_palms": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "rub_thumb": {
+      "correct": 1,
+      "excerpts": 1
+    },
+    "water_contact": {
+      "correct": 2,
+      "excerpts": 2
+    }
+  },
+  "resources": {
+    "model_load_seconds": 42.4559593499871,
+    "generation_seconds_total": 20.439193711034022,
+    "preprocessing_seconds_total": 0.21524968900484964,
+    "peak_allocated_gib": 18.943260192871094,
+    "peak_reserved_gib": 19.1328125
+  },
+  "qualitative_findings": [
+    "Both fingertip excerpts are classified rub_finger_backs despite visible fingertips contacting the opposing palm.",
+    "Hidden sink-only input is classified idle with clear visibility; evidence explicitly says no hands visible. This is incorrect abstention, with zero procedural action credit.",
+    "Correct action labels do not validate explanations: J04 repeats the wrong receiving side; J03/J04/J08 claim hand contact under running water unsupported by the selected rubbing views; J08 adds vice versa beyond its single-side excerpt.",
+    "Embedded captions name techniques and remain a leakage confound. Empty uncertainty strings in all 13 responses do not demonstrate calibrated confidence."
+  ],
+  "decision": "Retain full-frame 2 fps baseline only for development. No automatic training labels. Next diagnostic should isolate caption dependence and require insufficient_visibility for absent hands before expanding automatic annotation.",
+  "automated_checks": {
+    "command": "PYTHONPATH=/private/tmp/argus-qwen35-test-deps:scripts python3 -m unittest scripts/test_pilot_adjudication.py -v",
+    "passed": 5
+  },
+  "files_sha256": {
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J01_00_input.png": "2dae01dcd85f0b8e493f27c711411e9daf1d750621a75a0143b1ad5215c948c2",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J01_01_input.png": "857f4c1c06acab674323b2e9e519b933755d9cad2e97ef6ab37707665786c161",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J01_02_input.png": "d801368106122872fc92957c4312ae8553d4beec5a966beb877c6b44a61063a6",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J01_03_input.png": "c01fa70cab324ffab7e8cc8d2c569effb03c6d978d63a9722d41cacd0b460e27",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J01_response.txt": "00232387e3172701219d38dd83375299687fa706beb8f3feae3c6959c011fe71",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J02_00_input.png": "b1bd8b189f9429aa259e9cc5592c09e2a2c65e020535a3afece25cec0e38949e",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J02_01_input.png": "6dc8ebe9e1c64b15217c520294538f6c006deb00c31efa6666cddb5268699462",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J02_02_input.png": "1595d21ccaf0095e2840a6e383bd88483803d65329f5b3e6af27a9dffddd9655",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J02_03_input.png": "7126d3199a217397cad5ae81080105f3688fd5717acbf12de88662239de2a89f",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J02_response.txt": "9a3d5c4b4455709d99df13fbf0fc19a100a0b8bffb4a743a5e18e4a95aef61fa",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J03_00_input.png": "c445b59679db4e6d05943a0faa8b511cc30e3a12a9cd800ffcce12b465f7f23d",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J03_01_input.png": "fb5ed75bbc6741d82e1225d86c036bcd2a6495cf5bfc8a10c2724a5227069a7c",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J03_02_input.png": "529721a2ceea498600116df93f74c864ad594d2a9badb0d8c32bcae9031cc937",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J03_03_input.png": "7942a147cedaad984431630a73630d08e6c4f256ecaefc3f65e114302c3adc40",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J03_response.txt": "8df834503b7394fd003aafdd3d258cd82ef46b6491592bb0eddff46077751979",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J04_00_input.png": "67d68caabad7fbe1ddfaf9be7ecde6724ad7ce5b2dafbdbf8649607155e7fc38",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J04_01_input.png": "8f89521dd6c697468c546573fb9cb03f37fe95a5a704224043a86fa48101d15c",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J04_response.txt": "fd1557e11e5e178bf4e88e3c265c01075ecb162e393b5e89b879d0e879987ea7",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J05_00_input.png": "2b9b6e79b39d18b2fa05b859519358e661a2727fd491aabc573d445a8c5c61c4",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J05_01_input.png": "ab771f6a440494d5702c5e8918a06b440c270f74bc7d765677439892fc4d726e",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J05_02_input.png": "dc2ea6c8118b09484d0c0e43d39f5c034cc86774bd2649c351c616eb737bebb2",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J05_03_input.png": "f7b67ef5c53cab90c563dc71692da7b542aea66d0ed8086c04a519738f914a08",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J05_response.txt": "72c67a447b891c70b5071f04c851ec96a8873fbc8bf0b8270f80594d9b95083b",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J06_00_input.png": "3276bfb697c7d9a8395012d93fe421e16e7eb2df2683e47677d071ded15451fd",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J06_01_input.png": "e8ad2130935dc22bb0fc79120302f193b10e8eb6cc60de53df0a1cdd12323b7c",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J06_02_input.png": "e41f77165c62cd40cefa2d9f3c5bff3b1d24505ecc95c7d7c6f09a7ccfffc86b",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J06_03_input.png": "531bd0b008039ad75c20f029c2bda0dd3fe877b58a83a2e04212c93c98da4b21",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J06_response.txt": "75fad1d16d025d7db56c7882cabe8bca31e09a6040dfdaa076bcd1e0a151361a",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J07_00_input.png": "b2e6a82324a3ab7c1f395ed5f5455f3922d9fb8ec94915919a2a17ef2e09e877",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J07_01_input.png": "00c390df482c6eb9daa4580b8bbb063e35080a7422e6b1cc5d099fe4d17a5e68",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J07_response.txt": "b86d05c0167dcf5112eb470f3de8569eafe252f99f056699f11fc16b36148a96",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J08_00_input.png": "69e533209e099d7b4919cca6309e1243f693aa29d627a1f187df693a8181ffd3",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J08_01_input.png": "bbb31e8c792c2d9f41397498d2e08bc9681bb7d20a441b6441bcf88694c59632",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J08_response.txt": "f7f7dc8df4a68c63e0022323154f68501f830b362223da1fa2059a4560e29031",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J09_00_input.png": "60f207b89175d3cb0c6f2b30173243baf6397e987ad3de49abaa2b4950c9c006",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J09_01_input.png": "02a62401e2397b0fcf4b59e8577c81c77713c77b777d00e8aacd3a1d94230e39",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J09_response.txt": "9d6cb31a706fdfcb64a641b8899b104a3cf0648e8945fc373631018c284f1b94",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J10_00_input.png": "580df0f20e066a02c8982acead51186a2a9037cb173ab8c2d2a20051117446c7",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J10_01_input.png": "9892acc9d1d6539125265d522666eedd62ec7f3612ae94d68563d46c006bea2b",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J10_response.txt": "6ba23121251972c685e80b7786005c2bd727bb314eaeb266ee4733052b950da3",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J11_00_input.png": "9209d7beb8b73aa496e88e7b737d466cbfa7a09a0a33a10025acb172e81c7d07",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J11_01_input.png": "b86d7ee1ebf76d95c986620bd54035bb8cfc8b3026778aad148f30d86be0228e",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J11_02_input.png": "a1cf2531b0410b87e639639b21c157e7ccea58d164537ee571c90dcc25063051",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J11_03_input.png": "7123c7e163ecf505124cd43e9b913a42a558a1f941d2d33a99981e5300f1137a",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J11_04_input.png": "b916332048825d78d894890c8cd700309031917fb5642655d069f24db717becd",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J11_05_input.png": "a9a945910c328ae38a259d6a3a150769cdfe5264cab67c2272178a10b08959fd",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J11_response.txt": "563b760538d8c0ad9bb15f3f54e483b41cee2e46b2e61ad28d0a81d09be8d09e",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J12_00_input.png": "8e6854c014b8ef4f49567a7d2b2358314cb06203bede60652111909b11ba6a02",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J12_01_input.png": "cad9ab6f3300006093e247f1bd88362b822020939cdb357b0f562c9b804b7ba7",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J12_02_input.png": "2dbab00e875c568be71d740c2a5c55ef60ff99b64f9cd7ec0839ccf9145a6768",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J12_03_input.png": "374f45eb4456158173ffd6de20e648176c97a08146fefae9211d734c13907280",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J12_04_input.png": "23b151c29c76a913068f3eedd782780284da2826ae15ea94ee9602d6ef3a261d",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J12_05_input.png": "f88fca0f2bf43a11da307b77c8358f5d00426b872f31d4dfc123b05419737ec6",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J12_response.txt": "68784013ed84a754a1a89310a2660b0557636b0977e9bf6495b809d3ef5383b3",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J13_00_input.png": "84ac4a3ef5da30f1c80ad5ecd22f89e381023f800af097a0064f933e9b77794b",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J13_01_input.png": "e53bf2ce6a3b456042f94191ddec59e84192980dddd41a33a1d823560b4bcb86",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/J13_response.txt": "7d2cb8e366e85d625521329ccf076c881b9cdda93cc97d883da2d96e8dc3a495",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/evaluation/evaluation.json": "5508c9015aff60c1bc3528222c600c633ddd54dc104219391f31313f0960f625",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/evaluation/report.md": "e04546b5b23db62f325a0df63a34a1d8220bed350b6a01b165bfc816a56f40a5",
+    "outputs/hopper/jhu_reviewed_excerpts_7fkt36ng/run.json": "86038b099ccd870d24994dfbbf190238acc710d910050d9c9518a8b94a21e7ca"
+  },
+  "visual_contact_sheets_sha256": {
+    "videos/review/jhu-reviewed-excerpts-v1-hopper/sheet-01.jpg": "50c6034eee965938eed71c750efd1724bef917a3f9526ff6a79a67676d1a0873",
+    "videos/review/jhu-reviewed-excerpts-v1-hopper/sheet-02.jpg": "5e1ec010e02c570cf6ad9bfc3fbb30b18633ab264cddb9a6c9fd2882eef1ee74",
+    "videos/review/jhu-reviewed-excerpts-v1-hopper/sheet-03.jpg": "9c781ba85d956ca2da976e89d4884afffd8e0cea3143b2bf2e050443f648de69",
+    "videos/review/jhu-reviewed-excerpts-v1-hopper/sheet-04.jpg": "9e76016f8dff2f700631779fbe20e47acfdcad25f904397f8a4b08f9031ccf66"
+  },
+  "run_log_sha256": "291c431831e89799ba636c57ac4cd4237c6f1a3bdc6c101811672b82eac41716"
+}

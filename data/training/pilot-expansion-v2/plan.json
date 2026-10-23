@@ -1,0 +1,50 @@
+{
+  "dataset_id": "pilot-expansion-v2",
+  "status": "acquisition_and_review",
+  "sources": [
+    {
+      "id": "metc",
+      "record": "5808789",
+      "archive": "Interface_number_1.zip",
+      "bytes": 945598972,
+      "md5": "ac5fb8cf8614963ff2f0463dec596399",
+      "license": "cc-by-4.0",
+      "split": "train_development"
+    },
+    {
+      "id": "pskus",
+      "record": "4537209",
+      "archive": "DataSet1.zip",
+      "bytes": 582548414,
+      "md5": "be7d8776e6222705175298b7dbf720c6",
+      "license": "cc-by-sa-4.0",
+      "split": "validation_development"
+    }
+  ],
+  "collection_roles": {
+    "metc": "train_development",
+    "pskus": "validation_development",
+    "safe_hands": "validation_development",
+    "who": "train_development",
+    "jhu": "train_development",
+    "paho": "test_reserved"
+  },
+  "purpose": "Reviewed additional rubbing actions, emphasizing interlaced palms/finger backs; fill missing validation classes without using PAHO.",
+  "approval": "Publisher labels and candidate timestamps are unapproved until direct assistant visual review under user authorization.",
+  "reserved_test_accessed": false,
+  "new_training_started": false,
+  "new_volunteer_footage_authorized": false,
+  "candidate_policy": {
+    "half_second_boundary_margins": true,
+    "min_frames": 16,
+    "min_seconds": 1,
+    "max_seconds": 2,
+    "max_per_action_recording": 1,
+    "validation_min_annotators": 2,
+    "consensus": "unanimous code and washing status across available source annotations",
+    "training_cap_per_class": 16,
+    "validation_cap_per_class": 8,
+    "ranking": "sha256(expansion-v2|source_id|action)",
+    "existing_recording_groups_excluded": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "archive_sha256": "aa59011d782c3f3d6cb19d4b488f1a10dd2cdbede794d1c214e156f086b460de",
+  "archive_bytes": 997535401,
+  "snapshot_manifest_sha256": "a041fae88909fd45988660e7a204ff7b3d7a11cfa5007da0f7855fc4a4b2dd0a",
+  "both_fresh_gpu_replays_passed": true
+}

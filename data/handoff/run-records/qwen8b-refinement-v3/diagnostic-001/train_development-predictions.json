@@ -1,0 +1,687 @@
+[
+  {
+    "id": "jhu-001",
+    "raw_response": "rub_palms",
+    "seconds": 0.7947428280021995
+  },
+  {
+    "id": "jhu-002",
+    "raw_response": "rub_palms",
+    "seconds": 0.3541750118602067
+  },
+  {
+    "id": "jhu-003",
+    "raw_response": "rub_palms",
+    "seconds": 0.3537474418990314
+  },
+  {
+    "id": "jhu-004",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.42358225490897894
+  },
+  {
+    "id": "jhu-005",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32393456902354956
+  },
+  {
+    "id": "jhu-006",
+    "raw_response": "rub_thumb",
+    "seconds": 0.331402116920799
+  },
+  {
+    "id": "jhu-007",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3848340280819684
+  },
+  {
+    "id": "jhu-008",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4151149911340326
+  },
+  {
+    "id": "jhu-009",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41657663602381945
+  },
+  {
+    "id": "jhu-010",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41593551402911544
+  },
+  {
+    "id": "jhu-011",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4165400289930403
+  },
+  {
+    "id": "jhu-012",
+    "raw_response": "insufficient_visibility",
+    "seconds": 0.354700842872262
+  },
+  {
+    "id": "who-013",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.42924123094417155
+  },
+  {
+    "id": "who-014",
+    "raw_response": "insufficient_visibility",
+    "seconds": 0.3548115461599082
+  },
+  {
+    "id": "who-015",
+    "raw_response": "rub_palms",
+    "seconds": 0.36588882096111774
+  },
+  {
+    "id": "who-016",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3863003470469266
+  },
+  {
+    "id": "who-017",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.38718651910312474
+  },
+  {
+    "id": "who-018",
+    "raw_response": "insufficient_visibility",
+    "seconds": 0.3543990128673613
+  },
+  {
+    "id": "who-019",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.383501545060426
+  },
+  {
+    "id": "who-020",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.38949776091612875
+  },
+  {
+    "id": "who-021",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32374619389884174
+  },
+  {
+    "id": "who-022",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3309047028888017
+  },
+  {
+    "id": "who-023",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.41462740302085876
+  },
+  {
+    "id": "who-024",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32313910801894963
+  },
+  {
+    "id": "who-025",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3228533009532839
+  },
+  {
+    "id": "who-026",
+    "raw_response": "insufficient_visibility",
+    "seconds": 0.3544771820306778
+  },
+  {
+    "id": "who-027",
+    "raw_response": "dry_hands",
+    "seconds": 0.36720685800537467
+  },
+  {
+    "id": "edi-019",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32424945989623666
+  },
+  {
+    "id": "edi-048",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32298475597053766
+  },
+  {
+    "id": "edi-054",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3241183420177549
+  },
+  {
+    "id": "edi-016",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4144926299341023
+  },
+  {
+    "id": "edi-010",
+    "raw_response": "rub_palms",
+    "seconds": 0.3543328361120075
+  },
+  {
+    "id": "edi-017",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.41434776200912893
+  },
+  {
+    "id": "edi-063",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3357320730574429
+  },
+  {
+    "id": "edi-052",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32324978802353144
+  },
+  {
+    "id": "edi-068",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4168564910069108
+  },
+  {
+    "id": "edi-026",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.4158068960532546
+  },
+  {
+    "id": "edi-051",
+    "raw_response": "rub_thumb",
+    "seconds": 0.322465657023713
+  },
+  {
+    "id": "edi-020",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.4144781711511314
+  },
+  {
+    "id": "edi-038",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3234206179622561
+  },
+  {
+    "id": "edi-012",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.42780212312936783
+  },
+  {
+    "id": "edi-066",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4149170219898224
+  },
+  {
+    "id": "edi-024",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3364256168715656
+  },
+  {
+    "id": "edi-002",
+    "raw_response": "rub_palms",
+    "seconds": 0.35539364092983305
+  },
+  {
+    "id": "edi-007",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4148347128648311
+  },
+  {
+    "id": "edi-022",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41572010493837297
+  },
+  {
+    "id": "edi-057",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32314254716038704
+  },
+  {
+    "id": "edi-005",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4158081200439483
+  },
+  {
+    "id": "edi-070",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3235417031683028
+  },
+  {
+    "id": "edi-037",
+    "raw_response": "rub_thumb",
+    "seconds": 0.33648549811914563
+  },
+  {
+    "id": "edi-060",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32556183193810284
+  },
+  {
+    "id": "edi-071",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32476006308570504
+  },
+  {
+    "id": "edi-056",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.418301269877702
+  },
+  {
+    "id": "edi-023",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4158053840510547
+  },
+  {
+    "id": "edi-011",
+    "raw_response": "rub_palms",
+    "seconds": 0.354963303077966
+  },
+  {
+    "id": "edi-013",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4159611810464412
+  },
+  {
+    "id": "edi-045",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3365458808839321
+  },
+  {
+    "id": "edi-053",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3253399298992008
+  },
+  {
+    "id": "edi-015",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41718738293275237
+  },
+  {
+    "id": "edi-040",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32470861612819135
+  },
+  {
+    "id": "edi-055",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3236823540646583
+  },
+  {
+    "id": "edi-001",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4289065778721124
+  },
+  {
+    "id": "x2-087",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3241920641157776
+  },
+  {
+    "id": "x2-034",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.4247943249065429
+  },
+  {
+    "id": "x2-037",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4172624999191612
+  },
+  {
+    "id": "x2-072",
+    "raw_response": "rub_palms",
+    "seconds": 0.36459954595193267
+  },
+  {
+    "id": "x2-081",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3232229300774634
+  },
+  {
+    "id": "x2-078",
+    "raw_response": "rub_palms",
+    "seconds": 0.35464521986432374
+  },
+  {
+    "id": "x2-052",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4176071430556476
+  },
+  {
+    "id": "x2-024",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3238353109918535
+  },
+  {
+    "id": "x2-093",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3282275970559567
+  },
+  {
+    "id": "x2-074",
+    "raw_response": "rub_palms",
+    "seconds": 0.35898360586725175
+  },
+  {
+    "id": "x2-003",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4216377721168101
+  },
+  {
+    "id": "x2-094",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32513518794439733
+  },
+  {
+    "id": "x2-015",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41634917398914695
+  },
+  {
+    "id": "x2-067",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4164689250756055
+  },
+  {
+    "id": "x2-017",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32235073088668287
+  },
+  {
+    "id": "x2-007",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4205059199593961
+  },
+  {
+    "id": "x2-029",
+    "raw_response": "rub_thumb",
+    "seconds": 0.323495680000633
+  },
+  {
+    "id": "x2-090",
+    "raw_response": "rub_thumb",
+    "seconds": 0.33689615689218044
+  },
+  {
+    "id": "x2-088",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32398545811884105
+  },
+  {
+    "id": "x2-025",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32416913006454706
+  },
+  {
+    "id": "x2-039",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.41714956401847303
+  },
+  {
+    "id": "x2-002",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.385538473026827
+  },
+  {
+    "id": "x2-051",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41616610693745315
+  },
+  {
+    "id": "x2-016",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.416139256907627
+  },
+  {
+    "id": "x2-041",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.4161553701851517
+  },
+  {
+    "id": "x2-089",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3236401679459959
+  },
+  {
+    "id": "x2-045",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3366132080554962
+  },
+  {
+    "id": "x2-065",
+    "raw_response": "rub_palms",
+    "seconds": 0.3565340358763933
+  },
+  {
+    "id": "x2-020",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32586403004825115
+  },
+  {
+    "id": "x2-010",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4181162759196013
+  },
+  {
+    "id": "x2-008",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41571275400929153
+  },
+  {
+    "id": "x2-095",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3261228499468416
+  },
+  {
+    "id": "x2-079",
+    "raw_response": "rub_palms",
+    "seconds": 0.3555070071015507
+  },
+  {
+    "id": "x2-038",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3356783331837505
+  },
+  {
+    "id": "x2-070",
+    "raw_response": "rub_palms",
+    "seconds": 0.3556998330168426
+  },
+  {
+    "id": "x2-085",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32392595801502466
+  },
+  {
+    "id": "x2-050",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41706678085029125
+  },
+  {
+    "id": "x2-021",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32451054197736084
+  },
+  {
+    "id": "x2-004",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.39857300487346947
+  },
+  {
+    "id": "x2-048",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32515537086874247
+  },
+  {
+    "id": "x2-040",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41933484678156674
+  },
+  {
+    "id": "x2-026",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32502319291234016
+  },
+  {
+    "id": "x2-054",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.41836903104558587
+  },
+  {
+    "id": "x2-022",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3252840170171112
+  },
+  {
+    "id": "x2-036",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41589068714529276
+  },
+  {
+    "id": "x2-092",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4213505059015006
+  },
+  {
+    "id": "x2-075",
+    "raw_response": "rub_palms",
+    "seconds": 0.35419150721281767
+  },
+  {
+    "id": "x2-047",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.42928884201683104
+  },
+  {
+    "id": "x2-006",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3241183259524405
+  },
+  {
+    "id": "x2-091",
+    "raw_response": "rub_thumb",
+    "seconds": 0.33083032513968647
+  },
+  {
+    "id": "x2-049",
+    "raw_response": "rub_palms",
+    "seconds": 0.35432188701815903
+  },
+  {
+    "id": "x2-083",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32352371397428215
+  },
+  {
+    "id": "x2-062",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.4159712679684162
+  },
+  {
+    "id": "x2-077",
+    "raw_response": "rub_palms",
+    "seconds": 0.35447707399725914
+  },
+  {
+    "id": "x2-019",
+    "raw_response": "rub_thumb",
+    "seconds": 0.33065055520273745
+  },
+  {
+    "id": "x2-046",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32599474117159843
+  },
+  {
+    "id": "x2-056",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3284769270103425
+  },
+  {
+    "id": "x2-073",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4179725041612983
+  },
+  {
+    "id": "x2-071",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3859687549993396
+  },
+  {
+    "id": "x2-031",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32543276413343847
+  },
+  {
+    "id": "x2-053",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4164760580752045
+  },
+  {
+    "id": "x2-032",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.423241209005937
+  },
+  {
+    "id": "x2-068",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41546379192732275
+  },
+  {
+    "id": "x2-014",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4187647569924593
+  },
+  {
+    "id": "x2-012",
+    "raw_response": "rub_finger_backs",
+    "seconds": 0.4147849050350487
+  },
+  {
+    "id": "x2-023",
+    "raw_response": "rub_thumb",
+    "seconds": 0.33017229894176126
+  },
+  {
+    "id": "x2-035",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32605535606853664
+  },
+  {
+    "id": "x2-066",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3913448229432106
+  },
+  {
+    "id": "x2-001",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4214052171446383
+  },
+  {
+    "id": "x2-028",
+    "raw_response": "rub_thumb",
+    "seconds": 0.3256681391503662
+  },
+  {
+    "id": "x2-011",
+    "raw_response": "rub_palms",
+    "seconds": 0.355676397215575
+  },
+  {
+    "id": "x2-013",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3861575210466981
+  },
+  {
+    "id": "x2-086",
+    "raw_response": "rub_thumb",
+    "seconds": 0.33195646200329065
+  },
+  {
+    "id": "x2-044",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32598434505052865
+  },
+  {
+    "id": "x2-005",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.42024364904500544
+  }
+]

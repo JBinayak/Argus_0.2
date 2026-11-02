@@ -1,0 +1,67 @@
+{
+  "status": "completed",
+  "command": "smoke",
+  "arm": "language",
+  "started_utc": "2026-10-22T17:30:41.274229+00:00",
+  "runtime": {
+    "packet_manifest_sha256": "cc5c5b39b1bc44fabf32229a3af9cc73c4cf3a6f048771399a93621290056412",
+    "data_manifest_sha256": "401e08246faa6078afd5694f3e1d591bf9a03f73a07981e0991865bc0cdb9eb6",
+    "plan_sha256": "acc34467d4f1e09b784f5bd4be1ebd4ebed7ef5fc37ddafe1b60567df70c4785",
+    "python": "3.12.3",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.11.0",
+      "numpy": "2.2.6",
+      "Pillow": "11.3.0"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "free_gpu_bytes": 32251904000,
+    "total_gpu_bytes": 33687928832
+  },
+  "script_sha256": "9afd86ce5edf3523c4843540b9ad8eb1f7d44a86e0d50f2c32bb9d0bea93ac81",
+  "plan_sha256": "c90cffe7a2466791114fabff09d312dd1063ba324fb7319f70dfef0c93b09765",
+  "incumbent_adapter_sha256": "899db2fa5ce521118f6f6e481e8a14cf8f6a75d28b6a65a708e29ee942fc0ac4",
+  "v3_cpu_check_sha256": "59b3e542ba473453aa23ca55b05d93f3074c47512841fd32cf9caa8c9fe84d0c",
+  "reserved_test_accessed": false,
+  "result": {
+    "passed": true,
+    "stress_clip": "jhu-001",
+    "gradient_groups": {
+      "language_model": {
+        "gradient_tensors": 504,
+        "nonzero_tensors": 504
+      }
+    },
+    "saved_logits": [
+      23.375,
+      24.25,
+      30.125,
+      24.875,
+      24.875,
+      30.125,
+      34.25,
+      25.875,
+      25.5
+    ],
+    "reloaded_logits": [
+      23.375,
+      24.25,
+      30.125,
+      24.875,
+      24.875,
+      30.125,
+      34.25,
+      25.875,
+      25.5
+    ],
+    "loss": 0.1152140349149704
+  },
+  "completed_utc": "2026-10-22T17:30:55.165086+00:00",
+  "peak_allocated_bytes": 12267052544,
+  "peak_reserved_bytes": 14076084224
+}

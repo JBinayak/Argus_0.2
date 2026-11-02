@@ -1,0 +1,773 @@
+[
+  {
+    "epoch": 0,
+    "validation": {
+      "correct": 24,
+      "total": 57,
+      "accuracy": 0.42105263157894735,
+      "macro_f1": 0.5174897119341564,
+      "invalid_outputs": 0,
+      "per_class": {
+        "dry_hands": {
+          "support": 1,
+          "correct": 1,
+          "f1": 1.0
+        },
+        "insufficient_visibility": {
+          "support": 3,
+          "correct": 3,
+          "f1": 1.0
+        },
+        "rub_dorsum": {
+          "support": 11,
+          "correct": 7,
+          "f1": 0.5833333333333334
+        },
+        "rub_finger_backs": {
+          "support": 8,
+          "correct": 0,
+          "f1": 0.0
+        },
+        "rub_fingertips": {
+          "support": 6,
+          "correct": 2,
+          "f1": 0.4444444444444444
+        },
+        "rub_interlaced_palms": {
+          "support": 6,
+          "correct": 4,
+          "f1": 0.2962962962962963
+        },
+        "rub_palms": {
+          "support": 10,
+          "correct": 4,
+          "f1": 0.4
+        },
+        "rub_thumb": {
+          "support": 11,
+          "correct": 2,
+          "f1": 0.26666666666666666
+        },
+        "water_contact": {
+          "support": 1,
+          "correct": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "confusion_labels": [
+        "dry_hands",
+        "insufficient_visibility",
+        "rub_dorsum",
+        "rub_finger_backs",
+        "rub_fingertips",
+        "rub_interlaced_palms",
+        "rub_palms",
+        "rub_thumb",
+        "water_contact",
+        "invalid"
+      ],
+      "confusion": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          6,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "validation_loss": 1.9406961429417846
+  },
+  {
+    "epoch": 1,
+    "validation": {
+      "correct": 20,
+      "total": 57,
+      "accuracy": 0.3508771929824561,
+      "macro_f1": 0.38332929096935886,
+      "invalid_outputs": 0,
+      "per_class": {
+        "dry_hands": {
+          "support": 1,
+          "correct": 1,
+          "f1": 1.0
+        },
+        "insufficient_visibility": {
+          "support": 3,
+          "correct": 3,
+          "f1": 1.0
+        },
+        "rub_dorsum": {
+          "support": 11,
+          "correct": 8,
+          "f1": 0.5161290322580645
+        },
+        "rub_finger_backs": {
+          "support": 8,
+          "correct": 0,
+          "f1": 0.0
+        },
+        "rub_fingertips": {
+          "support": 6,
+          "correct": 1,
+          "f1": 0.2857142857142857
+        },
+        "rub_interlaced_palms": {
+          "support": 6,
+          "correct": 1,
+          "f1": 0.10526315789473684
+        },
+        "rub_palms": {
+          "support": 10,
+          "correct": 5,
+          "f1": 0.4
+        },
+        "rub_thumb": {
+          "support": 11,
+          "correct": 1,
+          "f1": 0.14285714285714285
+        },
+        "water_contact": {
+          "support": 1,
+          "correct": 0,
+          "f1": 0.0
+        }
+      },
+      "confusion_labels": [
+        "dry_hands",
+        "insufficient_visibility",
+        "rub_dorsum",
+        "rub_finger_backs",
+        "rub_fingertips",
+        "rub_interlaced_palms",
+        "rub_palms",
+        "rub_thumb",
+        "water_contact",
+        "invalid"
+      ],
+      "confusion": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          4,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0,
+          3,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "validation_loss": 2.2132549662673657,
+    "training_loss": 0.48914237111268555
+  },
+  {
+    "epoch": 2,
+    "validation": {
+      "correct": 27,
+      "total": 57,
+      "accuracy": 0.47368421052631576,
+      "macro_f1": 0.5503045492519177,
+      "invalid_outputs": 0,
+      "per_class": {
+        "dry_hands": {
+          "support": 1,
+          "correct": 1,
+          "f1": 1.0
+        },
+        "insufficient_visibility": {
+          "support": 3,
+          "correct": 3,
+          "f1": 1.0
+        },
+        "rub_dorsum": {
+          "support": 11,
+          "correct": 9,
+          "f1": 0.72
+        },
+        "rub_finger_backs": {
+          "support": 8,
+          "correct": 0,
+          "f1": 0.0
+        },
+        "rub_fingertips": {
+          "support": 6,
+          "correct": 2,
+          "f1": 0.5
+        },
+        "rub_interlaced_palms": {
+          "support": 6,
+          "correct": 2,
+          "f1": 0.19047619047619047
+        },
+        "rub_palms": {
+          "support": 10,
+          "correct": 4,
+          "f1": 0.42105263157894735
+        },
+        "rub_thumb": {
+          "support": 11,
+          "correct": 5,
+          "f1": 0.45454545454545453
+        },
+        "water_contact": {
+          "support": 1,
+          "correct": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "confusion_labels": [
+        "dry_hands",
+        "insufficient_visibility",
+        "rub_dorsum",
+        "rub_finger_backs",
+        "rub_fingertips",
+        "rub_interlaced_palms",
+        "rub_palms",
+        "rub_thumb",
+        "water_contact",
+        "invalid"
+      ],
+      "confusion": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          4,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          3,
+          1,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "validation_loss": 2.1144562692277744,
+    "training_loss": 0.34485241481463935
+  },
+  {
+    "epoch": 3,
+    "validation": {
+      "correct": 26,
+      "total": 57,
+      "accuracy": 0.45614035087719296,
+      "macro_f1": 0.5396487852628203,
+      "invalid_outputs": 0,
+      "per_class": {
+        "dry_hands": {
+          "support": 1,
+          "correct": 1,
+          "f1": 1.0
+        },
+        "insufficient_visibility": {
+          "support": 3,
+          "correct": 3,
+          "f1": 1.0
+        },
+        "rub_dorsum": {
+          "support": 11,
+          "correct": 9,
+          "f1": 0.6428571428571429
+        },
+        "rub_finger_backs": {
+          "support": 8,
+          "correct": 0,
+          "f1": 0.0
+        },
+        "rub_fingertips": {
+          "support": 6,
+          "correct": 2,
+          "f1": 0.5
+        },
+        "rub_interlaced_palms": {
+          "support": 6,
+          "correct": 2,
+          "f1": 0.18181818181818182
+        },
+        "rub_palms": {
+          "support": 10,
+          "correct": 4,
+          "f1": 0.4444444444444444
+        },
+        "rub_thumb": {
+          "support": 11,
+          "correct": 4,
+          "f1": 0.42105263157894735
+        },
+        "water_contact": {
+          "support": 1,
+          "correct": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "confusion_labels": [
+        "dry_hands",
+        "insufficient_visibility",
+        "rub_dorsum",
+        "rub_finger_backs",
+        "rub_fingertips",
+        "rub_interlaced_palms",
+        "rub_palms",
+        "rub_thumb",
+        "water_contact",
+        "invalid"
+      ],
+      "confusion": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          4,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          4,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          3,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "validation_loss": 2.656977505139167,
+    "training_loss": 0.26259376341913193
+  }
+]

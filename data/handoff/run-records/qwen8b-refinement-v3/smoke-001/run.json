@@ -1,0 +1,69 @@
+{
+  "status": "completed",
+  "command": "smoke",
+  "started_utc": "2026-10-21T18:40:10.460202+00:00",
+  "runtime": {
+    "packet_manifest_sha256": "cc5c5b39b1bc44fabf32229a3af9cc73c4cf3a6f048771399a93621290056412",
+    "data_manifest_sha256": "401e08246faa6078afd5694f3e1d591bf9a03f73a07981e0991865bc0cdb9eb6",
+    "plan_sha256": "acc34467d4f1e09b784f5bd4be1ebd4ebed7ef5fc37ddafe1b60567df70c4785",
+    "python": "3.12.3",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.11.0",
+      "numpy": "2.2.6",
+      "Pillow": "11.3.0"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "free_gpu_bytes": 32251904000,
+    "total_gpu_bytes": 33687928832
+  },
+  "script_sha256": "30ff5c51c71c7e3cd46f95c8e28f13f092dea0bf108ad226e76271d4954b1f79",
+  "plan_sha256": "c15017bbe64338718c4442a8bd154c43aaa4b9f3082c31803f25941746b3da64",
+  "option_token_ids": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "reserved_test_accessed": false,
+  "result": {
+    "passed": true,
+    "training_clip": "jhu-001",
+    "loss": 0.0291141290217638,
+    "saved_logits": [
+      24.375,
+      24.375,
+      26.25,
+      24.0,
+      24.125,
+      31.875,
+      36.75,
+      25.75,
+      31.25
+    ],
+    "reloaded_logits": [
+      24.375,
+      24.375,
+      26.25,
+      24.0,
+      24.125,
+      31.875,
+      36.75,
+      25.75,
+      31.25
+    ]
+  },
+  "completed_utc": "2026-10-21T18:40:24.298378+00:00",
+  "peak_allocated_bytes": 12267052544,
+  "peak_reserved_bytes": 14076084224
+}

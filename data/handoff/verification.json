@@ -1,0 +1,11 @@
+{
+  "verified_date_local": "2026-11-02",
+  "scope": "Clean-copy onboarding checks and artifact restoration; no new training or GPU inference",
+  "lightweight_tests_passed": 22,
+  "archive_members_restored_and_sha256_verified": 4021,
+  "restored_v2_examples_pixel_verified": 194,
+  "restored_approved_training_additions_pixel_verified": 32,
+  "selected_v4_adapter_sha256_matches_candidate": true,
+  "reserved_test_media_packaged": false,
+  "v5_result_verified": false
+}

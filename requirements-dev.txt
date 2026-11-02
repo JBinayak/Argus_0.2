@@ -1,0 +1,6 @@
+# Optional CPU tools for data review; no model weights or GPU runtime required.
+# Python 3.10+; the original local preparation environment uses Python 3.13.
+numpy==2.2.6
+Pillow==11.3.0
+av==16.0.1
+safetensors==0.8.0

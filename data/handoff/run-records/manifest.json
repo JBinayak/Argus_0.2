@@ -1,0 +1,380 @@
+{
+  "purpose": "Portable copies of recorded development results; no new inference or verification. Original full-snapshot verifiers additionally require the excluded historical adapter weights.",
+  "files": [
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/cpu-001/cpu-check.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/cpu-001/cpu-check.json",
+      "sha256": "59b3e542ba473453aa23ca55b05d93f3074c47512841fd32cf9caa8c9fe84d0c"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/cpu-001/plan.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/cpu-001/plan.json",
+      "sha256": "c15017bbe64338718c4442a8bd154c43aaa4b9f3082c31803f25941746b3da64"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/diagnostic-001/metrics.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/diagnostic-001/metrics.json",
+      "sha256": "b02f06fe0c90b2b1ccc9b71a649393bbc589a1a56d9e449a41b1364fa71b7c74"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/diagnostic-001/train_development-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/diagnostic-001/train_development-predictions.json",
+      "sha256": "a1ba463c09622f0b2e5d50e5cd108ba293cf5a22c03f25edf7177548aa19283d"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/diagnostic-001/validation_development-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/diagnostic-001/validation_development-predictions.json",
+      "sha256": "11d42b83e1f145df9b1dfb1213d0c094822c35d080dd2d733d453153c1b51059"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/diagnostic-001.log",
+      "source": "outputs/experiments/qwen8b-refinement-v3/diagnostic-001.log",
+      "sha256": "723c2d1427701f1c7095f456bfeabb5f31b49f1b8547a1535aeadb84bdc34336"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/pipeline-001.log",
+      "source": "outputs/experiments/qwen8b-refinement-v3/pipeline-001.log",
+      "sha256": "eb8b37a23fd237262801bab19d53e2d807b6799a7ece5a73b6dad257b054063a"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/replay-001/predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/replay-001/predictions.json",
+      "sha256": "c5e71473db43b663de59e4ef51d953c4fbd452752f951ddc7f969186becb8aa9"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/replay-001/replay.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/replay-001/replay.json",
+      "sha256": "2f335ee19930218b01da3504ab5da1d8eb4a4c2a7313a50a625f8773932caa5a"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/base-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/base-predictions.json",
+      "sha256": "723e6d81aa49ef2a84e7d6c979b0d43bd7e71e81a92d6494006532752f9d9d80"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/epoch-01-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/epoch-01-predictions.json",
+      "sha256": "ddf01dd59f78e1d8483303b7fdfd354ccb283e763562dc923b0700a7312da623"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/epoch-02-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/epoch-02-predictions.json",
+      "sha256": "71ef83533df4462dace7a74d3bebe0415c802b96d80ae293bd89b0c33527ef72"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/epoch-03-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/epoch-03-predictions.json",
+      "sha256": "9931332a751065b027a8307405a2dec24c6891e14937820fdaad35d9c699e2ba"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/epoch-04-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/epoch-04-predictions.json",
+      "sha256": "c9f40c8b77b54f037465527762632a5e121b027d3e7ef223d0dd65f4b1cffd0f"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/epoch-05-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/epoch-05-predictions.json",
+      "sha256": "e2ff236b8173eeacb234e01ebc3b7891c4873b0232bf6bdb7a49a3a7efcdb7d9"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/epoch-06-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/epoch-06-predictions.json",
+      "sha256": "c5e71473db43b663de59e4ef51d953c4fbd452752f951ddc7f969186becb8aa9"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/history.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/history.json",
+      "sha256": "afc43c476ac8acb76b19d3fc2422deb2b0036e00a8bf6a3f83393e16a1b1a2c4"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/metrics.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/metrics.json",
+      "sha256": "76adfa168fd7179eb572dac0ccc69c0f220b844f809ba814dd226e2b57661ac2"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/model.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/model.json",
+      "sha256": "4fcbd19749c91e045d5f483f74e586a1eb398419df650108aa214c4988837006"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/plan.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/plan.json",
+      "sha256": "c15017bbe64338718c4442a8bd154c43aaa4b9f3082c31803f25941746b3da64"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/run.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/run.json",
+      "sha256": "aeef08c5c352a0dc63c16f7dae5c3d495dfd77cca9b9069dc86be62a1c9ef6d2"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/selected-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/selected-predictions.json",
+      "sha256": "c5e71473db43b663de59e4ef51d953c4fbd452752f951ddc7f969186becb8aa9"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/run-001/selected-training-predictions.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/run-001/selected-training-predictions.json",
+      "sha256": "0bf08ccf2d0dbd70ba5c44e4e96fa1dff3ec68952ebfb91ef2b6b44c4d2e5151"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/smoke-001/model.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/smoke-001/model.json",
+      "sha256": "4fcbd19749c91e045d5f483f74e586a1eb398419df650108aa214c4988837006"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/smoke-001/plan.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/smoke-001/plan.json",
+      "sha256": "c15017bbe64338718c4442a8bd154c43aaa4b9f3082c31803f25941746b3da64"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3/smoke-001/run.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3/smoke-001/run.json",
+      "sha256": "576e3cdb9384d754bc9183c4c10005da3a762c209e589a7603e441ffc83cf082"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/comparison.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/comparison.json",
+      "sha256": "8cbb416bc9d620e96a361aa305d67b7c8753870170c0a1d4d54d8120c11a607d"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-replay-001/model.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-replay-001/model.json",
+      "sha256": "fe8a99cfa746aa35efd2fa06d0bbf5111ce7505aa8221cff5946c704da8f0c18"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-replay-001/plan.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-replay-001/plan.json",
+      "sha256": "c90cffe7a2466791114fabff09d312dd1063ba324fb7319f70dfef0c93b09765"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-replay-001/replayed-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-replay-001/replayed-predictions.json",
+      "sha256": "ced3c4e05d9e44a314c40a2b08525b9c2dd86e1d8c9cc398e5d0dd0a5c0a66be"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-replay-001/run.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-replay-001/run.json",
+      "sha256": "721939bfdae987f25648e0ed82ad6223937f1d8a028d0ee37bf88abf91470ae6"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-replay.log",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-replay.log",
+      "sha256": "5044c9b096bf52b74ab78215fc90069ec1eb39f3660e5820b4e981c8480108f3"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-smoke-001/model.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-smoke-001/model.json",
+      "sha256": "fe8a99cfa746aa35efd2fa06d0bbf5111ce7505aa8221cff5946c704da8f0c18"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-smoke-001/plan.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-smoke-001/plan.json",
+      "sha256": "c90cffe7a2466791114fabff09d312dd1063ba324fb7319f70dfef0c93b09765"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-smoke-001/run.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-smoke-001/run.json",
+      "sha256": "ba7506b096474f5490f46d8a691fd9af3c5440bba42c26fdc515716a754f146b"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-smoke.log",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-smoke.log",
+      "sha256": "23ca64b17efbf97197c45f8fb7e905cf3823baec1b8742c3f68b56e4f384a0d0"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/epoch-00-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/epoch-00-predictions.json",
+      "sha256": "c5e71473db43b663de59e4ef51d953c4fbd452752f951ddc7f969186becb8aa9"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/epoch-01-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/epoch-01-predictions.json",
+      "sha256": "ae5394a4aa9900067f95279bff32f7813e2c31fe239da308455b2d7d81aa3f37"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/epoch-02-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/epoch-02-predictions.json",
+      "sha256": "ced3c4e05d9e44a314c40a2b08525b9c2dd86e1d8c9cc398e5d0dd0a5c0a66be"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/epoch-03-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/epoch-03-predictions.json",
+      "sha256": "34cdc8e53bdd552c297d0828b005d86f79ec8240d892a8b7c5110f089026ca44"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/history.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/history.json",
+      "sha256": "eebb347953f29040e72535e81ce1a2ec571707d5eec9922a89f8ad472873873c"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/metrics.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/metrics.json",
+      "sha256": "7a2b2269fb52df29778ce389e15161d3c7e226f096427e6e20ff1548619b4220"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/model.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/model.json",
+      "sha256": "fe8a99cfa746aa35efd2fa06d0bbf5111ce7505aa8221cff5946c704da8f0c18"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/plan.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/plan.json",
+      "sha256": "c90cffe7a2466791114fabff09d312dd1063ba324fb7319f70dfef0c93b09765"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/run.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/run.json",
+      "sha256": "925a71b94981464c3e83ab736ff17de14173379bae795e274ba303f04653cadf"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/selected-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/selected-predictions.json",
+      "sha256": "ced3c4e05d9e44a314c40a2b08525b9c2dd86e1d8c9cc398e5d0dd0a5c0a66be"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train-001/selected-training-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train-001/selected-training-predictions.json",
+      "sha256": "8f2ad5a52a0ba8ba730ffa39e67675bd0fcd641e55abf2b728a782958ea7f44e"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/language-train.log",
+      "source": "outputs/experiments/qwen8b-vision-v4/language-train.log",
+      "sha256": "2bb74e32e2da5318e62efa913e5a6948d6506a9ffdb895f5ad367ead8d9ed80c"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-replay-001/model.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-replay-001/model.json",
+      "sha256": "9b93c497e426abcfec406a3a9bbeb390418a5fa696f6eb85e49622a888caaf5d"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-replay-001/plan.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-replay-001/plan.json",
+      "sha256": "5f4d390455c3cb44a0f91f138acbd3be5a070322bd25a65d77973d984781610f"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-replay-001/replayed-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-replay-001/replayed-predictions.json",
+      "sha256": "525697f696e352954ff032a7de861eb9f43a64d77b95756d6ffa257dfe72fb9f"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-replay-001/run.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-replay-001/run.json",
+      "sha256": "be73369e4cc624e6a33d8976f9df72c8603e185c59d46e22888aee1a8a42f1a2"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-replay.log",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-replay.log",
+      "sha256": "f9151c8ddd544861e5064d7987cefd89c1c635521c2e68c4757d0d31c2451404"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-smoke-001/model.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-smoke-001/model.json",
+      "sha256": "9b93c497e426abcfec406a3a9bbeb390418a5fa696f6eb85e49622a888caaf5d"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-smoke-001/plan.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-smoke-001/plan.json",
+      "sha256": "5f4d390455c3cb44a0f91f138acbd3be5a070322bd25a65d77973d984781610f"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-smoke-001/run.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-smoke-001/run.json",
+      "sha256": "3b35bae3b644961f4df29f3005611b10123508c3f4a33619d07a4b6d05c1fd7c"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-smoke.log",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-smoke.log",
+      "sha256": "2b95541a29eb05e5cc60896279dbefa778135fab8be674ef1ca8641e2b18cc2e"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/epoch-00-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/epoch-00-predictions.json",
+      "sha256": "c5e71473db43b663de59e4ef51d953c4fbd452752f951ddc7f969186becb8aa9"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/epoch-01-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/epoch-01-predictions.json",
+      "sha256": "9df98a8f0696f4c1b163dcfb00a170d059e0770cbffa5b728e00913d1bd0d1c9"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/epoch-02-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/epoch-02-predictions.json",
+      "sha256": "525697f696e352954ff032a7de861eb9f43a64d77b95756d6ffa257dfe72fb9f"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/epoch-03-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/epoch-03-predictions.json",
+      "sha256": "22925abdba2c12df20900fcd03087376019982a6c619167a2aedab13751ae245"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/history.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/history.json",
+      "sha256": "0c641b945daea8a9b24ecf54dbbc7774af9d7be706da0c1803faabe42dd0b7c7"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/metrics.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/metrics.json",
+      "sha256": "9ac1d0d9648e8443a4d407615c4e93aa768673b83c1da42fa68b2cffe99acc9c"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/model.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/model.json",
+      "sha256": "9b93c497e426abcfec406a3a9bbeb390418a5fa696f6eb85e49622a888caaf5d"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/plan.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/plan.json",
+      "sha256": "5f4d390455c3cb44a0f91f138acbd3be5a070322bd25a65d77973d984781610f"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/run.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/run.json",
+      "sha256": "def674b672b08a54e8f791ef9339623589bcbf254fe86962007ce5788e0949a1"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/selected-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/selected-predictions.json",
+      "sha256": "525697f696e352954ff032a7de861eb9f43a64d77b95756d6ffa257dfe72fb9f"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train-001/selected-training-predictions.json",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train-001/selected-training-predictions.json",
+      "sha256": "6b9025514e342f4d28942a3924083a455993a2e9e028fb6c94b1f0c423fb3bb1"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4/vision-train.log",
+      "source": "outputs/experiments/qwen8b-vision-v4/vision-train.log",
+      "sha256": "10898d082c782bf8f3f65d61bb838fd1dea7b255e0f617e01e3825ccc17956ef"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-data-v5-local-cpu-001/cpu-check.json",
+      "source": "outputs/experiments/qwen8b-data-v5-local-cpu-001/cpu-check.json",
+      "sha256": "ad299d3e49096e0f5235cff07a1aac87e16c6ea93d4819feae4f74b7816acaf8"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-data-v5-local-cpu-001/plan.json",
+      "source": "outputs/experiments/qwen8b-data-v5-local-cpu-001/plan.json",
+      "sha256": "a48959eee29e295b11e7263d518c4529c777cae25eab59e4b74bdd6d4e21f7bd"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-data-v5-local-cpu-001/result-manifest.json",
+      "source": "outputs/experiments/qwen8b-data-v5-local-cpu-001/result-manifest.json",
+      "sha256": "ad7a0e2b44d2a5d749ec608b7cedd665deaf728db586621358c83207fd9080a6"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-refinement-v3-ready.json",
+      "source": "outputs/experiments/qwen8b-refinement-v3-ready.json",
+      "sha256": "9e3ae32a94d03b98a064d278dbb29d745d113d8a0ca498f620498245416b8ad3"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-vision-v4-ready.json",
+      "source": "outputs/experiments/qwen8b-vision-v4-ready.json",
+      "sha256": "b0b5da6e2b972d414c62c92d64fa111ec058e64e7e201ca6bac75d2d3648a522"
+    },
+    {
+      "path": "data/handoff/run-records/qwen8b-train-v3-review-ready.json",
+      "source": "outputs/experiments/qwen8b-train-v3-review-ready.json",
+      "sha256": "58f80da3bc82de84b80e18d7459f382d212c7d0c7c9e2ab3fce77284d3e9e6a6"
+    }
+  ]
+}

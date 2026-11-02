@@ -2,9 +2,13 @@
 
 A new implementation of Argus focused on recognizing and guiding the WHO soap-and-water handwashing sequence. This repository starts independently of the earlier Argus prototype.
 
+## Joining the project
+
+Start with the [teammate onboarding guide](docs/teammate-onboarding.md). It covers local setup, the current work, where to find reports, and how to restore the prepared data and selected models from the private [handoff release](https://github.com/JBinayak/Argus_0.2/releases/tag/teammate-handoff-2026-11-02). Code, reports, labels, settings and portable run records are tracked in Git; large assets have a separate checksummed download.
+
 ## Current status
 
-The [matched training-data v5 comparison](docs/qwen8b-data-v5.md) is running on Hopper. It compares continued training on the original 137 clips against those clips plus [32 reviewed training-only additions](docs/pilot-training-additions-v3.md), with identical 54-update budgets and the same verified v4 starting adapter. Local and Hopper CPU proofs match for all 226 inputs; all original inputs are unchanged. V4 remains the selected development candidate until the new artifacts and improvement gate are verified.
+The latest recorded work is the [matched training-data v5 comparison](docs/qwen8b-data-v5.md), launched on Hopper on October 22, 2026. It compares continued training on the original 137 clips against those clips plus [32 reviewed training-only additions](docs/pilot-training-additions-v3.md), with identical 54-update budgets and the same verified v4 starting adapter. Local and Hopper CPU proofs match for all 226 inputs; all original inputs are unchanged. The saved launch record says running, but no completed v5 result has been verified locally; check Hopper before starting another run. V4 remains the selected development candidate until the new artifacts and improvement gate are verified.
 
 The [paired Qwen8B v4 refinement is complete and verified](docs/qwen8b-vision-v4-pair-001-review.md): **28/57 (49.1%) development-validation accuracy, macro F1 0.57387**, versus 27/57 for language-only continuation and 24/57 for the v3 incumbent. The visual-attention candidate passes the minimum development gate, with finger backs still only 1/8. Both arms fit 127/137 training clips and exactly replay all saved validation logits in fresh GPU processes. The adapter and exact nine-choice inference protocol are preserved as a development candidate; deployment accuracy remains insufficient. PAHO remains reserved.
 

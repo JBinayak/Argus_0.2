@@ -1,0 +1,401 @@
+{
+  "runtime": {
+    "packet_manifest_sha256": "cc5c5b39b1bc44fabf32229a3af9cc73c4cf3a6f048771399a93621290056412",
+    "data_manifest_sha256": "401e08246faa6078afd5694f3e1d591bf9a03f73a07981e0991865bc0cdb9eb6",
+    "plan_sha256": "acc34467d4f1e09b784f5bd4be1ebd4ebed7ef5fc37ddafe1b60567df70c4785",
+    "python": "3.12.3",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.11.0",
+      "numpy": "2.2.6",
+      "Pillow": "11.3.0"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "free_gpu_bytes": 32251904000,
+    "total_gpu_bytes": 33687928832
+  },
+  "adapter_sha256": "5f495d9098aa86dd9e6a8ae2d210f875b0f12e05492b881ee3c61da22a91cec2",
+  "reserved_test_accessed": false,
+  "train_development": {
+    "correct": 52,
+    "total": 137,
+    "accuracy": 0.3795620437956204,
+    "macro_f1": 0.412543230836949,
+    "invalid_outputs": 0,
+    "per_class": {
+      "dry_hands": {
+        "support": 1,
+        "correct": 1,
+        "f1": 1.0
+      },
+      "insufficient_visibility": {
+        "support": 4,
+        "correct": 4,
+        "f1": 1.0
+      },
+      "rub_dorsum": {
+        "support": 28,
+        "correct": 5,
+        "f1": 0.2631578947368421
+      },
+      "rub_finger_backs": {
+        "support": 22,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_fingertips": {
+        "support": 22,
+        "correct": 8,
+        "f1": 0.25806451612903225
+      },
+      "rub_interlaced_palms": {
+        "support": 10,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_palms": {
+        "support": 22,
+        "correct": 13,
+        "f1": 0.6666666666666666
+      },
+      "rub_thumb": {
+        "support": 25,
+        "correct": 21,
+        "f1": 0.525
+      },
+      "water_contact": {
+        "support": 3,
+        "correct": 0,
+        "f1": 0.0
+      }
+    },
+    "confusion_labels": [
+      "dry_hands",
+      "insufficient_visibility",
+      "rub_dorsum",
+      "rub_finger_backs",
+      "rub_fingertips",
+      "rub_interlaced_palms",
+      "rub_palms",
+      "rub_thumb",
+      "water_contact",
+      "invalid"
+    ],
+    "confusion": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        3,
+        14,
+        0,
+        3,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        19,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        8,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        5,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        7,
+        0,
+        13,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        21,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "validation_development": {
+    "correct": 16,
+    "total": 57,
+    "accuracy": 0.2807017543859649,
+    "macro_f1": 0.36009695332575586,
+    "invalid_outputs": 0,
+    "per_class": {
+      "dry_hands": {
+        "support": 1,
+        "correct": 1,
+        "f1": 1.0
+      },
+      "insufficient_visibility": {
+        "support": 3,
+        "correct": 3,
+        "f1": 1.0
+      },
+      "rub_dorsum": {
+        "support": 11,
+        "correct": 2,
+        "f1": 0.23529411764705882
+      },
+      "rub_finger_backs": {
+        "support": 8,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_fingertips": {
+        "support": 6,
+        "correct": 3,
+        "f1": 0.1935483870967742
+      },
+      "rub_interlaced_palms": {
+        "support": 6,
+        "correct": 0,
+        "f1": 0.0
+      },
+      "rub_palms": {
+        "support": 10,
+        "correct": 5,
+        "f1": 0.5263157894736842
+      },
+      "rub_thumb": {
+        "support": 11,
+        "correct": 2,
+        "f1": 0.2857142857142857
+      },
+      "water_contact": {
+        "support": 1,
+        "correct": 0,
+        "f1": 0.0
+      }
+    },
+    "confusion_labels": [
+      "dry_hands",
+      "insufficient_visibility",
+      "rub_dorsum",
+      "rub_finger_backs",
+      "rub_fingertips",
+      "rub_interlaced_palms",
+      "rub_palms",
+      "rub_thumb",
+      "water_contact",
+      "invalid"
+    ],
+    "confusion": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        5,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        3,
+        1,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        7,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "saved_validation_predictions_replayed": true
+}

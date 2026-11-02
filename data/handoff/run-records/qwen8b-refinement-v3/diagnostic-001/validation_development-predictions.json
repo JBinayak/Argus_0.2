@@ -1,0 +1,287 @@
+[
+  {
+    "id": "safe_hands-eval-001",
+    "raw_response": "rub_palms",
+    "seconds": 0.3559411989990622
+  },
+  {
+    "id": "safe_hands-eval-002",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4172752120066434
+  },
+  {
+    "id": "safe_hands-eval-003",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32558168983086944
+  },
+  {
+    "id": "edi-076",
+    "raw_response": "rub_palms",
+    "seconds": 0.35581070790067315
+  },
+  {
+    "id": "edi-078",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.46083332877606153
+  },
+  {
+    "id": "edi-084",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.44781076395884156
+  },
+  {
+    "id": "edi-080",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3901125891134143
+  },
+  {
+    "id": "edi-077",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4163322770036757
+  },
+  {
+    "id": "edi-088",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4300049701705575
+  },
+  {
+    "id": "edi-079",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.4476905460469425
+  },
+  {
+    "id": "edi-087",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4310887958854437
+  },
+  {
+    "id": "edi-074",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.4485374728683382
+  },
+  {
+    "id": "edi-083",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4295028941705823
+  },
+  {
+    "id": "edi-086",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4188798691611737
+  },
+  {
+    "id": "edi-082",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.45657561998814344
+  },
+  {
+    "id": "edi-085",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32562619796954095
+  },
+  {
+    "id": "edi-075",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.42255726805888116
+  },
+  {
+    "id": "edi-073",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.42207405995577574
+  },
+  {
+    "id": "edi-081",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.4523170171305537
+  },
+  {
+    "id": "x2-cdc-water-001",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4183272279333323
+  },
+  {
+    "id": "x2-cdc-dry-001",
+    "raw_response": "dry_hands",
+    "seconds": 0.35568610904738307
+  },
+  {
+    "id": "x2-hidden-001",
+    "raw_response": "insufficient_visibility",
+    "seconds": 0.35702313389629126
+  },
+  {
+    "id": "x2-hidden-002",
+    "raw_response": "insufficient_visibility",
+    "seconds": 0.35458001494407654
+  },
+  {
+    "id": "x2-hidden-003",
+    "raw_response": "insufficient_visibility",
+    "seconds": 0.3624584819190204
+  },
+  {
+    "id": "x2-107",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.38589353300631046
+  },
+  {
+    "id": "x2-122",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3938940390944481
+  },
+  {
+    "id": "x2-127",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41927110799588263
+  },
+  {
+    "id": "x2-116",
+    "raw_response": "rub_thumb",
+    "seconds": 0.32603776594623923
+  },
+  {
+    "id": "x2-098",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.38649067701771855
+  },
+  {
+    "id": "x2-139",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4159308299422264
+  },
+  {
+    "id": "x2-103",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41640174202620983
+  },
+  {
+    "id": "x2-142",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.416159677086398
+  },
+  {
+    "id": "x2-097",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41704754112288356
+  },
+  {
+    "id": "x2-136",
+    "raw_response": "rub_palms",
+    "seconds": 0.35529519291594625
+  },
+  {
+    "id": "x2-130",
+    "raw_response": "rub_palms",
+    "seconds": 0.36911260103806853
+  },
+  {
+    "id": "x2-131",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.3875066600739956
+  },
+  {
+    "id": "x2-138",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4259239512030035
+  },
+  {
+    "id": "x2-118",
+    "raw_response": "rub_palms",
+    "seconds": 0.3563287581782788
+  },
+  {
+    "id": "x2-134",
+    "raw_response": "rub_palms",
+    "seconds": 0.3562367018312216
+  },
+  {
+    "id": "x2-108",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.4496964339632541
+  },
+  {
+    "id": "x2-141",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.44891365617513657
+  },
+  {
+    "id": "x2-125",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4209068939089775
+  },
+  {
+    "id": "x2-140",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4184318729676306
+  },
+  {
+    "id": "x2-117",
+    "raw_response": "rub_dorsum",
+    "seconds": 0.38785526412539184
+  },
+  {
+    "id": "x2-100",
+    "raw_response": "rub_palms",
+    "seconds": 0.3542908711824566
+  },
+  {
+    "id": "x2-124",
+    "raw_response": "rub_palms",
+    "seconds": 0.36145971110090613
+  },
+  {
+    "id": "x2-137",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.44717436702921987
+  },
+  {
+    "id": "x2-119",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.43142458400689065
+  },
+  {
+    "id": "x2-132",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41718048392795026
+  },
+  {
+    "id": "x2-106",
+    "raw_response": "rub_interlaced_palms",
+    "seconds": 0.45931224897503853
+  },
+  {
+    "id": "x2-128",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4169266049284488
+  },
+  {
+    "id": "x2-104",
+    "raw_response": "rub_palms",
+    "seconds": 0.36403611209243536
+  },
+  {
+    "id": "x2-101",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41829817998223007
+  },
+  {
+    "id": "x2-115",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4176654340699315
+  },
+  {
+    "id": "x2-102",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4178524750750512
+  },
+  {
+    "id": "x2-113",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.41753556299954653
+  },
+  {
+    "id": "x2-105",
+    "raw_response": "rub_fingertips",
+    "seconds": 0.4187532770447433
+  }
+]
